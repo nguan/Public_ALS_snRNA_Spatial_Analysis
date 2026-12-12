@@ -1,0 +1,23 @@
+background: dynamic_auto_tad
+bigwigs: null
+clean: true
+cluster: false
+covariates: false
+epigenome:
+- DNase
+- H3K27ac
+fastqs: null
+gene_sets: !!python/tuple
+- /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt
+- /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt
+method: all
+model: true
+new_count_h5: null
+new_rp_h5: null
+only_newhdf5: false
+prefix: Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38
+random: true
+sample_number: 10
+species: hg38
+stat_background_num: 300
+web: true

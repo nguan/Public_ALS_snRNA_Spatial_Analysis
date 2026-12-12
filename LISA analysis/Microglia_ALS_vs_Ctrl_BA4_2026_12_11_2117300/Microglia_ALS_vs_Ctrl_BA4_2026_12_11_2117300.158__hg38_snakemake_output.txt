@@ -1,0 +1,2079 @@
++ source /project/dev/qqin/miniconda3/bin/activate lisa3
+++ _CONDA_ROOT=/project/dev/qqin/miniconda3
+++ . /project/dev/qqin/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/project/dev/qqin/miniconda3/bin/conda
++++ CONDA_EXE=/project/dev/qqin/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/project/dev/qqin/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/project/dev/qqin/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n x ']'
++++ '[' -n '' ']'
++++++ dirname /project/dev/qqin/miniconda3/bin/conda
+++++ dirname /project/dev/qqin/miniconda3/bin
++++ PATH=/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate lisa3
+++ '[' 2 -lt 1 ']'
+++ local cmd=activate
+++ shift
+++ case "$cmd" in
+++ __conda_activate activate lisa3
+++ '[' -n '' ']'
+++ local cmd=activate
+++ shift
+++ local ask_conda
+++ OLDPATH=/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ __add_sys_prefix_to_path
+++ '[' -n '' ']'
++++ dirname /project/dev/qqin/miniconda3/bin/conda
+++ SYSP=/project/dev/qqin/miniconda3/bin
++++ dirname /project/dev/qqin/miniconda3/bin
+++ SYSP=/project/dev/qqin/miniconda3
+++ '[' -n '' ']'
+++ PATH=/project/dev/qqin/miniconda3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
++++ PS1=
++++ /project/dev/qqin/miniconda3/bin/conda shell.posix activate lisa3
+++ ask_conda='PS1='\''(lisa3) '\''
+export PATH='\''/project/dev/qqin/miniconda3/envs/lisa3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/project/dev/qqin/miniconda3/envs/lisa3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''lisa3'\''
+export CONDA_PROMPT_MODIFIER='\''(lisa3) '\''
+export CONDA_EXE='\''/project/dev/qqin/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/project/dev/qqin/miniconda3/bin/python'\''
+. "/project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-binutils_linux-64.sh"
+. "/project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-gcc_linux-64.sh"
+. "/project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-gxx_linux-64.sh"'
+++ PATH=/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ eval 'PS1='\''(lisa3) '\''
+export PATH='\''/project/dev/qqin/miniconda3/envs/lisa3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/project/dev/qqin/miniconda3/envs/lisa3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''lisa3'\''
+export CONDA_PROMPT_MODIFIER='\''(lisa3) '\''
+export CONDA_EXE='\''/project/dev/qqin/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/project/dev/qqin/miniconda3/bin/python'\''
+. "/project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-binutils_linux-64.sh"
+. "/project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-gcc_linux-64.sh"
+. "/project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-gxx_linux-64.sh"'
++++ PS1='(lisa3) '
++++ export PATH=/project/dev/qqin/miniconda3/envs/lisa3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/project/dev/qqin/miniconda3/envs/lisa3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/project/dev/qqin/miniconda3/envs/lisa3
++++ CONDA_PREFIX=/project/dev/qqin/miniconda3/envs/lisa3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=lisa3
++++ CONDA_DEFAULT_ENV=lisa3
++++ export 'CONDA_PROMPT_MODIFIER=(lisa3) '
++++ CONDA_PROMPT_MODIFIER='(lisa3) '
++++ export CONDA_EXE=/project/dev/qqin/miniconda3/bin/conda
++++ CONDA_EXE=/project/dev/qqin/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/project/dev/qqin/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/project/dev/qqin/miniconda3/bin/python
++++ . /project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-binutils_linux-64.sh
+++++ '[' 0 = 1 ']'
+++++ grep powerpc
+++++ echo x86_64-conda_cos6-linux-gnu
+++++ GOLD_USED=ld.gold
+++++ _tc_activation activate host x86_64-conda_cos6-linux-gnu x86_64-conda_cos6-linux-gnu- addr2line ar as c++filt elfedit gprof ld ld.gold nm objcopy objdump ranlib readelf size strings strip
+++++ local act_nature=activate
+++++ shift
+++++ local tc_nature=host
+++++ shift
+++++ local tc_machine=x86_64-conda_cos6-linux-gnu
+++++ shift
+++++ local tc_prefix=x86_64-conda_cos6-linux-gnu-
+++++ shift
+++++ local thing
+++++ local newval
+++++ local from
+++++ local to
+++++ local pass
+++++ '[' activate = activate ']'
+++++ from=
+++++ to=CONDA_BACKUP_
+++++ for pass in check apply
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=x86_64-conda_cos6-linux-gnu
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=host
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-addr2line
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-addr2line -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ar
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ar -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-as
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-as -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++filt
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++filt -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-elfedit
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-elfedit -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gprof
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gprof -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld.gold
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld.gold -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-nm
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-nm -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objcopy
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objcopy -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objdump
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objdump -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ranlib
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ranlib -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-readelf
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-readelf -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-size
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-size -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strings
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strings -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strip
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strip -a check = check ']'
+++++ '[' check = apply ']'
+++++ for pass in check apply
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=x86_64-conda_cos6-linux-gnu
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=host
+++++ '[' apply = apply ']'
++++++ echo host
++++++ tr a-z+-. A-ZX__
+++++ thing=HOST
+++++ eval 'oldval=$HOST'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_HOST
+++++ '[' -n x86_64-conda_cos6-linux-gnu ']'
+++++ eval export ''\''HOST=x86_64-conda_cos6-linux-gnu'\'''
++++++ export HOST=x86_64-conda_cos6-linux-gnu
++++++ HOST=x86_64-conda_cos6-linux-gnu
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-addr2line
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-addr2line -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo addr2line
++++++ tr a-z+-. A-ZX__
+++++ thing=ADDR2LINE
+++++ eval 'oldval=$ADDR2LINE'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_ADDR2LINE
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-addr2line ']'
+++++ eval export ''\''ADDR2LINE=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-addr2line'\'''
++++++ export ADDR2LINE=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-addr2line
++++++ ADDR2LINE=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-addr2line
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ar
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ar -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo ar
++++++ tr a-z+-. A-ZX__
+++++ thing=AR
+++++ eval 'oldval=$AR'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_AR
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ar ']'
+++++ eval export ''\''AR=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ar'\'''
++++++ export AR=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ar
++++++ AR=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ar
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-as
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-as -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo as
++++++ tr a-z+-. A-ZX__
+++++ thing=AS
+++++ eval 'oldval=$AS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_AS
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-as ']'
+++++ eval export ''\''AS=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-as'\'''
++++++ export AS=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-as
++++++ AS=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-as
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++filt
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++filt -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo c++filt
++++++ tr a-z+-. A-ZX__
+++++ thing=CXXFILT
+++++ eval 'oldval=$CXXFILT'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_CXXFILT
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++filt ']'
+++++ eval export ''\''CXXFILT=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++filt'\'''
++++++ export CXXFILT=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++filt
++++++ CXXFILT=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++filt
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-elfedit
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-elfedit -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo elfedit
++++++ tr a-z+-. A-ZX__
+++++ thing=ELFEDIT
+++++ eval 'oldval=$ELFEDIT'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_ELFEDIT
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-elfedit ']'
+++++ eval export ''\''ELFEDIT=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-elfedit'\'''
++++++ export ELFEDIT=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-elfedit
++++++ ELFEDIT=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-elfedit
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gprof
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gprof -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo gprof
++++++ tr a-z+-. A-ZX__
+++++ thing=GPROF
+++++ eval 'oldval=$GPROF'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_GPROF
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gprof ']'
+++++ eval export ''\''GPROF=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gprof'\'''
++++++ export GPROF=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gprof
++++++ GPROF=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gprof
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo ld
++++++ tr a-z+-. A-ZX__
+++++ thing=LD
+++++ eval 'oldval=$LD'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_LD
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld ']'
+++++ eval export ''\''LD=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld'\'''
++++++ export LD=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld
++++++ LD=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld.gold
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld.gold -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo ld.gold
++++++ tr a-z+-. A-ZX__
+++++ thing=LD_GOLD
+++++ eval 'oldval=$LD_GOLD'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_LD_GOLD
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld.gold ']'
+++++ eval export ''\''LD_GOLD=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld.gold'\'''
++++++ export LD_GOLD=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld.gold
++++++ LD_GOLD=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ld.gold
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-nm
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-nm -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo nm
++++++ tr a-z+-. A-ZX__
+++++ thing=NM
+++++ eval 'oldval=$NM'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_NM
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-nm ']'
+++++ eval export ''\''NM=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-nm'\'''
++++++ export NM=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-nm
++++++ NM=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-nm
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objcopy
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objcopy -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo objcopy
++++++ tr a-z+-. A-ZX__
+++++ thing=OBJCOPY
+++++ eval 'oldval=$OBJCOPY'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_OBJCOPY
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objcopy ']'
+++++ eval export ''\''OBJCOPY=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objcopy'\'''
++++++ export OBJCOPY=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objcopy
++++++ OBJCOPY=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objcopy
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objdump
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objdump -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo objdump
++++++ tr a-z+-. A-ZX__
+++++ thing=OBJDUMP
+++++ eval 'oldval=$OBJDUMP'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_OBJDUMP
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objdump ']'
+++++ eval export ''\''OBJDUMP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objdump'\'''
++++++ export OBJDUMP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objdump
++++++ OBJDUMP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-objdump
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ranlib
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ranlib -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo ranlib
++++++ tr a-z+-. A-ZX__
+++++ thing=RANLIB
+++++ eval 'oldval=$RANLIB'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_RANLIB
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ranlib ']'
+++++ eval export ''\''RANLIB=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ranlib'\'''
++++++ export RANLIB=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ranlib
++++++ RANLIB=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-ranlib
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-readelf
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-readelf -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo readelf
++++++ tr a-z+-. A-ZX__
+++++ thing=READELF
+++++ eval 'oldval=$READELF'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_READELF
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-readelf ']'
+++++ eval export ''\''READELF=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-readelf'\'''
++++++ export READELF=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-readelf
++++++ READELF=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-readelf
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-size
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-size -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo size
++++++ tr a-z+-. A-ZX__
+++++ thing=SIZE
+++++ eval 'oldval=$SIZE'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_SIZE
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-size ']'
+++++ eval export ''\''SIZE=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-size'\'''
++++++ export SIZE=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-size
++++++ SIZE=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-size
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strings
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strings -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo strings
++++++ tr a-z+-. A-ZX__
+++++ thing=STRINGS
+++++ eval 'oldval=$STRINGS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_STRINGS
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strings ']'
+++++ eval export ''\''STRINGS=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strings'\'''
++++++ export STRINGS=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strings
++++++ STRINGS=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strings
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strip
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strip -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo strip
++++++ tr a-z+-. A-ZX__
+++++ thing=STRIP
+++++ eval 'oldval=$STRIP'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_STRIP
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strip ']'
+++++ eval export ''\''STRIP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strip'\'''
++++++ export STRIP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strip
++++++ STRIP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-strip
+++++ return 0
+++++ '[' 0 -ne 0 ']'
+++++ '[' 0 = 1 ']'
++++ . /project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-gcc_linux-64.sh
+++++ '[' 0 = 1 ']'
+++++ CFLAGS_USED='-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ DEBUG_CFLAGS_USED='-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ CPPFLAGS_USED='-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ DEBUG_CPPFLAGS_USED='-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ LDFLAGS_USED='-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
+++++ CMAKE_PREFIX_PATH_USED=:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
+++++ '[' 0 = 1 ']'
+++++ _CONDA_PYTHON_SYSCONFIGDATA_NAME_USED=_sysconfigdata_x86_64_conda_cos6_linux_gnu
+++++ '[' -n _sysconfigdata_x86_64_conda_cos6_linux_gnu ']'
+++++ '[' -n '' ']'
+++++ _tc_activation activate host x86_64-conda_cos6-linux-gnu x86_64-conda_cos6-linux-gnu- cc cpp gcc gcc-ar gcc-nm gcc-ranlib 'CPPFLAGS,-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' 'CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' 'LDFLAGS,-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib' 'DEBUG_CPPFLAGS,-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' 'DEBUG_CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' CMAKE_PREFIX_PATH,:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr _CONDA_PYTHON_SYSCONFIGDATA_NAME,_sysconfigdata_x86_64_conda_cos6_linux_gnu
+++++ local act_nature=activate
+++++ shift
+++++ local tc_nature=host
+++++ shift
+++++ local tc_machine=x86_64-conda_cos6-linux-gnu
+++++ shift
+++++ local tc_prefix=x86_64-conda_cos6-linux-gnu-
+++++ shift
+++++ local thing
+++++ local newval
+++++ local from
+++++ local to
+++++ local pass
+++++ '[' activate = activate ']'
+++++ from=
+++++ to=CONDA_BACKUP_
+++++ for pass in check apply
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=x86_64-conda_cos6-linux-gnu
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=host
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cc
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cc -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cpp
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cpp -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ar
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ar -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-nm
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-nm -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'CPPFLAGS,-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'CPPFLAGS,-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=CPPFLAGS
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=CFLAGS
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'LDFLAGS,-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
++++++ echo 'LDFLAGS,-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=LDFLAGS
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'DEBUG_CPPFLAGS,-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'DEBUG_CPPFLAGS,-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=DEBUG_CPPFLAGS
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'DEBUG_CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'DEBUG_CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=DEBUG_CFLAGS
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo CMAKE_PREFIX_PATH,:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
++++++ echo CMAKE_PREFIX_PATH,:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=CMAKE_PREFIX_PATH
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo _CONDA_PYTHON_SYSCONFIGDATA_NAME,_sysconfigdata_x86_64_conda_cos6_linux_gnu
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=_sysconfigdata_x86_64_conda_cos6_linux_gnu
++++++ echo _CONDA_PYTHON_SYSCONFIGDATA_NAME,_sysconfigdata_x86_64_conda_cos6_linux_gnu
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=_CONDA_PYTHON_SYSCONFIGDATA_NAME
+++++ '[' check = apply ']'
+++++ for pass in check apply
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=x86_64-conda_cos6-linux-gnu
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=host
+++++ '[' apply = apply ']'
++++++ echo host
++++++ tr a-z+- A-ZX_
+++++ thing=HOST
+++++ eval 'oldval=$HOST'
++++++ oldval=x86_64-conda_cos6-linux-gnu
+++++ '[' -n x86_64-conda_cos6-linux-gnu ']'
+++++ eval export 'CONDA_BACKUP_'\''HOST'\''="x86_64-conda_cos6-linux-gnu"'
++++++ export CONDA_BACKUP_HOST=x86_64-conda_cos6-linux-gnu
++++++ CONDA_BACKUP_HOST=x86_64-conda_cos6-linux-gnu
+++++ '[' -n x86_64-conda_cos6-linux-gnu ']'
+++++ eval export ''\''HOST=x86_64-conda_cos6-linux-gnu'\'''
++++++ export HOST=x86_64-conda_cos6-linux-gnu
++++++ HOST=x86_64-conda_cos6-linux-gnu
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cc
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cc -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo cc
++++++ tr a-z+- A-ZX_
+++++ thing=CC
+++++ eval 'oldval=$CC'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_CC
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cc ']'
+++++ eval export ''\''CC=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cc'\'''
++++++ export CC=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cc
++++++ CC=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cc
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cpp
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cpp -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo cpp
++++++ tr a-z+- A-ZX_
+++++ thing=CPP
+++++ eval 'oldval=$CPP'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_CPP
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cpp ']'
+++++ eval export ''\''CPP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cpp'\'''
++++++ export CPP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cpp
++++++ CPP=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-cpp
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo gcc
++++++ tr a-z+- A-ZX_
+++++ thing=GCC
+++++ eval 'oldval=$GCC'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_GCC
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc ']'
+++++ eval export ''\''GCC=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc'\'''
++++++ export GCC=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc
++++++ GCC=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ar
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ar -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo gcc-ar
++++++ tr a-z+- A-ZX_
+++++ thing=GCC_AR
+++++ eval 'oldval=$GCC_AR'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_GCC_AR
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ar ']'
+++++ eval export ''\''GCC_AR=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ar'\'''
++++++ export GCC_AR=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ar
++++++ GCC_AR=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ar
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-nm
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-nm -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo gcc-nm
++++++ tr a-z+- A-ZX_
+++++ thing=GCC_NM
+++++ eval 'oldval=$GCC_NM'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_GCC_NM
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-nm ']'
+++++ eval export ''\''GCC_NM=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-nm'\'''
++++++ export GCC_NM=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-nm
++++++ GCC_NM=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-nm
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo gcc-ranlib
++++++ tr a-z+- A-ZX_
+++++ thing=GCC_RANLIB
+++++ eval 'oldval=$GCC_RANLIB'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_GCC_RANLIB
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib ']'
+++++ eval export ''\''GCC_RANLIB=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib'\'''
++++++ export GCC_RANLIB=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib
++++++ GCC_RANLIB=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'CPPFLAGS,-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'CPPFLAGS,-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=CPPFLAGS
+++++ '[' apply = apply ']'
++++++ echo CPPFLAGS
++++++ tr a-z+- A-ZX_
+++++ thing=CPPFLAGS
+++++ eval 'oldval=$CPPFLAGS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_CPPFLAGS
+++++ '[' -n '-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' ']'
+++++ eval export ''\''CPPFLAGS=-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'\'''
++++++ export 'CPPFLAGS=-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ CPPFLAGS='-DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=CFLAGS
+++++ '[' apply = apply ']'
++++++ echo CFLAGS
++++++ tr a-z+- A-ZX_
+++++ thing=CFLAGS
+++++ eval 'oldval=$CFLAGS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_CFLAGS
+++++ '[' -n '-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' ']'
+++++ eval export ''\''CFLAGS=-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'\'''
++++++ export 'CFLAGS=-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ CFLAGS='-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'LDFLAGS,-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
++++++ echo 'LDFLAGS,-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=LDFLAGS
+++++ '[' apply = apply ']'
++++++ echo LDFLAGS
++++++ tr a-z+- A-ZX_
+++++ thing=LDFLAGS
+++++ eval 'oldval=$LDFLAGS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_LDFLAGS
+++++ '[' -n '-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib' ']'
+++++ eval export ''\''LDFLAGS=-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'\'''
++++++ export 'LDFLAGS=-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
++++++ LDFLAGS='-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,-rpath,/project/dev/qqin/miniconda3/envs/lisa3/lib -Wl,-rpath-link,/project/dev/qqin/miniconda3/envs/lisa3/lib -L/project/dev/qqin/miniconda3/envs/lisa3/lib'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'DEBUG_CPPFLAGS,-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'DEBUG_CPPFLAGS,-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=DEBUG_CPPFLAGS
+++++ '[' apply = apply ']'
++++++ echo DEBUG_CPPFLAGS
++++++ tr a-z+- A-ZX_
+++++ thing=DEBUG_CPPFLAGS
+++++ eval 'oldval=$DEBUG_CPPFLAGS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_DEBUG_CPPFLAGS
+++++ '[' -n '-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' ']'
+++++ eval export ''\''DEBUG_CPPFLAGS=-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'\'''
++++++ export 'DEBUG_CPPFLAGS=-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ DEBUG_CPPFLAGS='-D_DEBUG -D_FORTIFY_SOURCE=2 -Og -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'DEBUG_CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'DEBUG_CFLAGS,-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=DEBUG_CFLAGS
+++++ '[' apply = apply ']'
++++++ echo DEBUG_CFLAGS
++++++ tr a-z+- A-ZX_
+++++ thing=DEBUG_CFLAGS
+++++ eval 'oldval=$DEBUG_CFLAGS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_DEBUG_CFLAGS
+++++ '[' -n '-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' ']'
+++++ eval export ''\''DEBUG_CFLAGS=-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'\'''
++++++ export 'DEBUG_CFLAGS=-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ DEBUG_CFLAGS='-march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo CMAKE_PREFIX_PATH,:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
++++++ echo CMAKE_PREFIX_PATH,:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=CMAKE_PREFIX_PATH
+++++ '[' apply = apply ']'
++++++ echo CMAKE_PREFIX_PATH
++++++ tr a-z+- A-ZX_
+++++ thing=CMAKE_PREFIX_PATH
+++++ eval 'oldval=$CMAKE_PREFIX_PATH'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_CMAKE_PREFIX_PATH
+++++ '[' -n :/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr ']'
+++++ eval export ''\''CMAKE_PREFIX_PATH=:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr'\'''
++++++ export CMAKE_PREFIX_PATH=:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
++++++ CMAKE_PREFIX_PATH=:/project/dev/qqin/miniconda3/envs/lisa3:/project/dev/qqin/miniconda3/envs/lisa3/x86_64-conda_cos6-linux-gnu/sysroot/usr
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo _CONDA_PYTHON_SYSCONFIGDATA_NAME,_sysconfigdata_x86_64_conda_cos6_linux_gnu
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=_sysconfigdata_x86_64_conda_cos6_linux_gnu
++++++ echo _CONDA_PYTHON_SYSCONFIGDATA_NAME,_sysconfigdata_x86_64_conda_cos6_linux_gnu
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=_CONDA_PYTHON_SYSCONFIGDATA_NAME
+++++ '[' apply = apply ']'
++++++ echo _CONDA_PYTHON_SYSCONFIGDATA_NAME
++++++ tr a-z+- A-ZX_
+++++ thing=_CONDA_PYTHON_SYSCONFIGDATA_NAME
+++++ eval 'oldval=$_CONDA_PYTHON_SYSCONFIGDATA_NAME'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP__CONDA_PYTHON_SYSCONFIGDATA_NAME
+++++ '[' -n _sysconfigdata_x86_64_conda_cos6_linux_gnu ']'
+++++ eval export ''\''_CONDA_PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata_x86_64_conda_cos6_linux_gnu'\'''
++++++ export _CONDA_PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata_x86_64_conda_cos6_linux_gnu
++++++ _CONDA_PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata_x86_64_conda_cos6_linux_gnu
+++++ return 0
+++++ '[' 0 -ne 0 ']'
+++++ '[' 0 = 1 ']'
++++ . /project/dev/qqin/miniconda3/envs/lisa3/etc/conda/activate.d/activate-gxx_linux-64.sh
+++++ '[' 0 = 1 ']'
+++++ CXXFLAGS_USED='-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ DEBUG_CXXFLAGS_USED='-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ '[' 0 = 1 ']'
+++++ _tc_activation activate host x86_64-conda_cos6-linux-gnu x86_64-conda_cos6-linux-gnu- c++ g++ 'CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' 'DEBUG_CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ local act_nature=activate
+++++ shift
+++++ local tc_nature=host
+++++ shift
+++++ local tc_machine=x86_64-conda_cos6-linux-gnu
+++++ shift
+++++ local tc_prefix=x86_64-conda_cos6-linux-gnu-
+++++ shift
+++++ local thing
+++++ local newval
+++++ local from
+++++ local to
+++++ local pass
+++++ '[' activate = activate ']'
+++++ from=
+++++ to=CONDA_BACKUP_
+++++ for pass in check apply
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=x86_64-conda_cos6-linux-gnu
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=host
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++ -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-g++
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-g++ -a check = check ']'
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=CXXFLAGS
+++++ '[' check = apply ']'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'DEBUG_CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'DEBUG_CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=DEBUG_CXXFLAGS
+++++ '[' check = apply ']'
+++++ for pass in check apply
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval=x86_64-conda_cos6-linux-gnu
++++++ echo host,x86_64-conda_cos6-linux-gnu
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=host
+++++ '[' apply = apply ']'
++++++ echo host
++++++ tr a-z+- A-ZX_
+++++ thing=HOST
+++++ eval 'oldval=$HOST'
++++++ oldval=x86_64-conda_cos6-linux-gnu
+++++ '[' -n x86_64-conda_cos6-linux-gnu ']'
+++++ eval export 'CONDA_BACKUP_'\''HOST'\''="x86_64-conda_cos6-linux-gnu"'
++++++ export CONDA_BACKUP_HOST=x86_64-conda_cos6-linux-gnu
++++++ CONDA_BACKUP_HOST=x86_64-conda_cos6-linux-gnu
+++++ '[' -n x86_64-conda_cos6-linux-gnu ']'
+++++ eval export ''\''HOST=x86_64-conda_cos6-linux-gnu'\'''
++++++ export HOST=x86_64-conda_cos6-linux-gnu
++++++ HOST=x86_64-conda_cos6-linux-gnu
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++ -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo c++
++++++ tr a-z+- A-ZX_
+++++ thing=CXX
+++++ eval 'oldval=$CXX'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_CXX
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++ ']'
+++++ eval export ''\''CXX=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++'\'''
++++++ export CXX=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++
++++++ CXX=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-c++
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
+++++ newval=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-g++
+++++ '[' '!' -x /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-g++ -a apply = check ']'
+++++ '[' apply = apply ']'
++++++ echo g++
++++++ tr a-z+- A-ZX_
+++++ thing=GXX
+++++ eval 'oldval=$GXX'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_GXX
+++++ '[' -n /project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-g++ ']'
+++++ eval export ''\''GXX=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-g++'\'''
++++++ export GXX=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-g++
++++++ GXX=/project/dev/qqin/miniconda3/envs/lisa3/bin/x86_64-conda_cos6-linux-gnu-g++
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=CXXFLAGS
+++++ '[' apply = apply ']'
++++++ echo CXXFLAGS
++++++ tr a-z+- A-ZX_
+++++ thing=CXXFLAGS
+++++ eval 'oldval=$CXXFLAGS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_CXXFLAGS
+++++ '[' -n '-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' ']'
+++++ eval export ''\''CXXFLAGS=-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'\'''
++++++ export 'CXXFLAGS=-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ CXXFLAGS='-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ for thing in $tc_nature,$tc_machine "$@"
+++++ case "${thing}" in
++++++ echo 'DEBUG_CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^[^\,]*\,\(.*\),\1,'
+++++ newval='-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ echo 'DEBUG_CXXFLAGS,-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ sed 's,^\([^\,]*\)\,.*,\1,'
+++++ thing=DEBUG_CXXFLAGS
+++++ '[' apply = apply ']'
++++++ echo DEBUG_CXXFLAGS
++++++ tr a-z+- A-ZX_
+++++ thing=DEBUG_CXXFLAGS
+++++ eval 'oldval=$DEBUG_CXXFLAGS'
++++++ oldval=
+++++ '[' -n '' ']'
+++++ eval unset '${to}${thing}'
++++++ unset CONDA_BACKUP_DEBUG_CXXFLAGS
+++++ '[' -n '-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include' ']'
+++++ eval export ''\''DEBUG_CXXFLAGS=-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'\'''
++++++ export 'DEBUG_CXXFLAGS=-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
++++++ DEBUG_CXXFLAGS='-fvisibility-inlines-hidden -std=c++17 -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-all -fno-plt -Og -g -Wall -Wextra -fvar-tracking-assignments -ffunction-sections -pipe -isystem /project/dev/qqin/miniconda3/envs/lisa3/include'
+++++ return 0
+++++ '[' 0 -ne 0 ']'
+++++ '[' 0 = 1 ']'
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ export THEANO_FLAGS=linker=py,cxx=
++ THEANO_FLAGS=linker=py,cxx=
++ outdir=Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38
++ mkdir -p /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38
++ cd /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38
++ nice -n 15 lisa model --clean=True --method=all --web=True --new_rp_h5=None --new_count_h5=None --species hg38 --epigenome '[u'\''DNase'\'',u'\''H3K27ac'\'']' --cluster=False --covariates=False --random=True --prefix Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38 --background=dynamic_auto_tad --stat_background_number=300 --threads 4 /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 4
+Rules claiming more threads will be scaled down.
+Job counts:
+	count	jobs
+	1	all
+	2	lisa_combine_chipseq_ranks
+	2	lisa_combine_motif_ranks
+	2	lisa_direct_beta
+	4	lisa_in_silico_knockout_motif_99
+	4	lisa_in_silico_knockout_tf_chipseqpeak
+	4	lisa_regress
+	2	lisa_select_background
+	21
+
+[Fri Dec 11 21:17:40 2026]
+Job 19: lisa selecting background genes...
+
+
+[Fri Dec 11 21:17:40 2026]
+Job 20: lisa selecting background genes...
+
+[Fri Dec 11 21:17:55 2026]
+Finished job 20.
+1 of 21 steps (5%) done
+[Fri Dec 11 21:17:55 2026]
+Finished job 19.
+2 of 21 steps (10%) done
+
+[Fri Dec 11 21:17:55 2026]
+Job 4: lisa regression steps...
+Downstream jobs will be updated after completion.
+
+
+[Fri Dec 11 21:17:55 2026]
+Job 2: lisa regression steps...
+Downstream jobs will be updated after completion.
+
+
+[Fri Dec 11 21:17:55 2026]
+Job 1: lisa regression steps...
+Downstream jobs will be updated after completion.
+
+
+[Fri Dec 11 21:17:55 2026]
+Job 5: lisa rank TF from peak directly...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+         species factor factor_type cell_line     cell_type       tissue  qc
+id                                                                          
+1   Homo sapiens  BTAF1          tf      HeLa    Epithelium       Cervix   0
+2   Homo sapiens  GAPDH    not sure      HeLa    Epithelium       Cervix   0
+4   Homo sapiens   EGR1          tf      K562  Erythroblast  Bone Marrow   0
+6   Homo sapiens   TCF4          tf    LS174T    Epithelium        Colon   0
+8   Homo sapiens   TCF4          tf    LS174T    Epithelium        Colon   0
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+         species factor factor_type cell_line     cell_type       tissue  qc
+id                                                                          
+1   Homo sapiens  BTAF1          tf      HeLa    Epithelium       Cervix   0
+2   Homo sapiens  GAPDH    not sure      HeLa    Epithelium       Cervix   0
+4   Homo sapiens   EGR1          tf      K562  Erythroblast  Bone Marrow   0
+6   Homo sapiens   TCF4          tf    LS174T    Epithelium        Colon   0
+8   Homo sapiens   TCF4          tf    LS174T    Epithelium        Colon   0
+         species factor factor_type cell_line     cell_type       tissue  qc
+id                                                                          
+1   Homo sapiens  BTAF1          tf      HeLa    Epithelium       Cervix   0
+2   Homo sapiens  GAPDH    not sure      HeLa    Epithelium       Cervix   0
+4   Homo sapiens   EGR1          tf      K562  Erythroblast  Bone Marrow   0
+6   Homo sapiens   TCF4          tf    LS174T    Epithelium        Colon   0
+8   Homo sapiens   TCF4          tf    LS174T    Epithelium        Colon   0
+Updating job 7 (lisa_in_silico_knockout_motif_99).
+Updating job 11 (lisa_in_silico_knockout_tf_chipseqpeak).
+Updating job 0 (all).
+[Fri Dec 11 21:18:07 2026]
+Finished job 1.
+3 of 21 steps (14%) done
+
+[Fri Dec 11 21:18:07 2026]
+Job 3: lisa regression steps...
+Downstream jobs will be updated after completion.
+
+Updating job 8 (lisa_in_silico_knockout_motif_99).
+Updating job 12 (lisa_in_silico_knockout_tf_chipseqpeak).
+Updating job 0 (all).
+[Fri Dec 11 21:18:09 2026]
+Finished job 2.
+4 of 21 steps (19%) done
+Updating job 10 (lisa_in_silico_knockout_motif_99).
+Updating job 14 (lisa_in_silico_knockout_tf_chipseqpeak).
+Updating job 0 (all).
+[Fri Dec 11 21:18:09 2026]
+Finished job 4.
+5 of 21 steps (24%) done
+
+[Fri Dec 11 21:18:09 2026]
+Job 12: lisa In silico Knockout chip-seq ...
+
+
+[Fri Dec 11 21:18:09 2026]
+Job 6: lisa rank TF from peak directly...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/sklearn/linear_model/logistic.py:432: FutureWarning: Default solver will be changed to 'lbfgs' in 0.22. Specify a solver to silence this warning.
+  FutureWarning)
+         species factor factor_type cell_line     cell_type       tissue  qc
+id                                                                          
+1   Homo sapiens  BTAF1          tf      HeLa    Epithelium       Cervix   0
+2   Homo sapiens  GAPDH    not sure      HeLa    Epithelium       Cervix   0
+4   Homo sapiens   EGR1          tf      K562  Erythroblast  Bone Marrow   0
+6   Homo sapiens   TCF4          tf    LS174T    Epithelium        Colon   0
+8   Homo sapiens   TCF4          tf    LS174T    Epithelium        Colon   0
+Updating job 9 (lisa_in_silico_knockout_motif_99).
+Updating job 13 (lisa_in_silico_knockout_tf_chipseqpeak).
+Updating job 0 (all).
+[Fri Dec 11 21:18:17 2026]
+Finished job 3.
+6 of 21 steps (29%) done
+
+[Fri Dec 11 21:18:17 2026]
+Job 8: lisa In silico Knockout motif...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+[Fri Dec 11 21:18:41 2026]
+Finished job 5.
+7 of 21 steps (33%) done
+
+[Fri Dec 11 21:18:41 2026]
+Job 11: lisa In silico Knockout chip-seq ...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+[Fri Dec 11 21:18:45 2026]
+Finished job 6.
+8 of 21 steps (38%) done
+
+[Fri Dec 11 21:18:45 2026]
+Job 7: lisa In silico Knockout motif...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+[Fri Dec 11 21:21:08 2026]
+Finished job 8.
+9 of 21 steps (43%) done
+
+[Fri Dec 11 21:21:08 2026]
+Job 10: lisa In silico Knockout motif...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+[Fri Dec 11 21:21:21 2026]
+Finished job 7.
+10 of 21 steps (48%) done
+
+[Fri Dec 11 21:21:21 2026]
+Job 15: combine p values of TF from motif
+
+                        pval  ...                                               pssm
+MS00339|TEF     2.212409e-08  ...  [[[0.150, 0.292, 0.237, 0.321], [0.488, 0.093,...
+MS00139|POU3F1  2.547810e-08  ...  [[[0.524, 0.117, 0.088, 0.271], [0.139, 0.074,...
+MC00520|MEIS1   4.078431e-08  ...  [[[0.168, 0.009, 0.015, 0.808], [0.077, 0.015,...
+MS00537|LHX2    5.037677e-08  ...  [[[0.019, 0.398, 0.020, 0.563], [0.773, 0.150,...
+M01480|Obox5    6.353172e-08  ...  [[[0.280, 0.190, 0.140, 0.390], [0.340, 0.040,...
+
+[5 rows x 29 columns]
+                        pval  ...      TF
+MS00339|TEF     2.212409e-08  ...     TEF
+MS00139|POU3F1  2.547810e-08  ...  POU3F1
+MC00520|MEIS1   4.078431e-08  ...   MEIS1
+MS00537|LHX2    5.037677e-08  ...    LHX2
+M01480|Obox5    6.353172e-08  ...   Obox5
+
+[5 rows x 30 columns]
+                        pval  ...                                               pssm
+MC00232|MEF2A   1.921206e-10  ...  [[[0.314, 0.211, 0.202, 0.274], [0.285, 0.140,...
+MS00139|POU3F1  4.899237e-10  ...  [[[0.524, 0.117, 0.088, 0.271], [0.139, 0.074,...
+M01480|Obox5    1.488606e-09  ...  [[[0.280, 0.190, 0.140, 0.390], [0.340, 0.040,...
+MS00317|HLF     3.613802e-09  ...  [[[0.201, 0.344, 0.177, 0.278], [0.387, 0.240,...
+UP00078|ARID3A  5.437999e-09  ...  [[[0.180, 0.267, 0.383, 0.170], [0.210, 0.218,...
+
+[5 rows x 29 columns]
+                        pval  ...      TF
+MC00232|MEF2A   1.921206e-10  ...   MEF2A
+MS00139|POU3F1  4.899237e-10  ...  POU3F1
+M01480|Obox5    1.488606e-09  ...   Obox5
+MS00317|HLF     3.613802e-09  ...     HLF
+UP00078|ARID3A  5.437999e-09  ...  ARID3A
+
+[5 rows x 30 columns]
+pval_x
+edition_x
+source_x
+sourcefile_x
+status_x
+numseqs_x
+pmid_x
+dbd_x
+family_x
+description_x
+species_x
+cellline_x
+entrez_x
+symbol_x
+synonym_x
+refseq_x
+cluster_x
+comment2_x
+comment2.1_x
+comment3_x
+comment4_x
+comment5_x
+datasetid_x
+zscore_x
+seqfactors_x
+seqdbds_x
+seqdatasetid_x
+nmotifs_x
+pssm_x
+pval_y
+edition_y
+source_y
+sourcefile_y
+status_y
+numseqs_y
+pmid_y
+dbd_y
+family_y
+description_y
+species_y
+cellline_y
+entrez_y
+symbol_y
+synonym_y
+refseq_y
+cluster_y
+comment2_y
+comment2.1_y
+comment3_y
+comment4_y
+comment5_y
+datasetid_y
+zscore_y
+seqfactors_y
+seqdbds_y
+seqdatasetid_y
+nmotifs_y
+pssm_y
+                        pval  ...                                               pssm
+MC00232|MEF2A   3.841849e-10  ...  [[[0.314, 0.211, 0.202, 0.274], [0.285, 0.140,...
+MS00139|POU3F1  9.613613e-10  ...  [[[0.524, 0.117, 0.088, 0.271], [0.139, 0.074,...
+M01480|Obox5    2.909051e-09  ...  [[[0.280, 0.190, 0.140, 0.390], [0.340, 0.040,...
+MS00317|HLF     7.222754e-09  ...  [[[0.201, 0.344, 0.177, 0.278], [0.387, 0.240,...
+UP00078|ARID3A  1.085224e-08  ...  [[[0.180, 0.267, 0.383, 0.170], [0.210, 0.218,...
+
+[5 rows x 29 columns]
+                        pval  ...      TF
+MC00232|MEF2A   3.841849e-10  ...   MEF2A
+MS00139|POU3F1  9.613613e-10  ...  POU3F1
+M01480|Obox5    2.909051e-09  ...   Obox5
+MS00317|HLF     7.222754e-09  ...     HLF
+UP00078|ARID3A  1.085224e-08  ...  ARID3A
+
+[5 rows x 30 columns]
+                           0
+MS00139|POU3F1  4.983221e-16
+M01480|Obox5    3.584074e-15
+MC00232|MEF2A   9.291275e-15
+MS00339|TEF     1.972488e-14
+MC00520|MEIS1   2.208783e-14
+                           0      TF
+MS00139|POU3F1  4.983221e-16  POU3F1
+M01480|Obox5    3.584074e-15   Obox5
+MC00232|MEF2A   9.291275e-15   MEF2A
+MS00339|TEF     1.972488e-14     TEF
+MC00520|MEIS1   2.208783e-14   MEIS1
+[Fri Dec 11 21:21:24 2026]
+Finished job 15.
+11 of 21 steps (52%) done
+
+[Fri Dec 11 21:21:24 2026]
+Job 14: lisa In silico Knockout chip-seq ...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+[Fri Dec 11 21:22:59 2026]
+Finished job 10.
+12 of 21 steps (57%) done
+
+[Fri Dec 11 21:22:59 2026]
+Job 13: lisa In silico Knockout chip-seq ...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+[Fri Dec 11 21:27:11 2026]
+Finished job 12.
+13 of 21 steps (62%) done
+
+[Fri Dec 11 21:27:11 2026]
+Job 9: lisa In silico Knockout motif...
+
+/project/dev/qqin/miniconda3/envs/lisa3/lib/python3.6/site-packages/theano/configdefaults.py:560: UserWarning: DeprecationWarning: there is no c++ compiler.This is deprecated and with Theano 0.11 a c++ compiler will be mandatory
+  warnings.warn("DeprecationWarning: there is no c++ compiler."
+WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+[Fri Dec 11 21:27:15 2026]
+Finished job 14.
+14 of 21 steps (67%) done
+[Fri Dec 11 21:27:37 2026]
+Finished job 11.
+15 of 21 steps (71%) done
+
+[Fri Dec 11 21:27:37 2026]
+Job 17: combine p values of TF from ChIP-seq
+
+                     pval       species  ...      tissue qc
+54134|CEBPB  3.832792e-23  Homo sapiens  ...        None  1
+54133|CEBPB  9.631369e-22  Homo sapiens  ...        None  1
+71746|SOX4   4.641298e-19  Homo sapiens  ...  Fetal Lung  1
+71748|SOX4   6.925731e-18  Homo sapiens  ...  Fetal Lung  1
+52682|FOXA2  1.141050e-17  Homo sapiens  ...      Embryo  1
+
+[5 rows x 8 columns]
+                           pval       species  ... qc           TF
+54134|CEBPB        3.832792e-23  Homo sapiens  ...  1        CEBPB
+71746|SOX4         4.641298e-19  Homo sapiens  ...  1         SOX4
+52682|FOXA2        1.141050e-17  Homo sapiens  ...  1        FOXA2
+72703|NUP98-HOXA9  1.264267e-16  Homo sapiens  ...  1  NUP98-HOXA9
+74345|OTX2         1.428771e-16  Homo sapiens  ...  1         OTX2
+
+[5 rows x 9 columns]
+                      pval       species  ...            tissue qc
+52683|FOXA2   6.206881e-07  Homo sapiens  ...            Embryo  1
+42637|CREBBP  3.299482e-06  Homo sapiens  ...  Embryonic Kidney  1
+71747|SOX4    3.647467e-06  Homo sapiens  ...        Fetal Lung  1
+71746|SOX4    9.244422e-06  Homo sapiens  ...        Fetal Lung  1
+71748|SOX4    1.137642e-05  Homo sapiens  ...        Fetal Lung  1
+
+[5 rows x 8 columns]
+                      pval       species  factor  ...            tissue qc      TF
+52683|FOXA2   6.206881e-07  Homo sapiens   FOXA2  ...            Embryo  1   FOXA2
+42637|CREBBP  3.299482e-06  Homo sapiens  CREBBP  ...  Embryonic Kidney  1  CREBBP
+71747|SOX4    3.647467e-06  Homo sapiens    SOX4  ...        Fetal Lung  1    SOX4
+74571|MAZ     1.628297e-05  Homo sapiens     MAZ  ...              None  1     MAZ
+70097|TET2    1.923561e-05  Homo sapiens    TET2  ...              None  1    TET2
+
+[5 rows x 9 columns]
+                      pval       species  ...            tissue qc
+71747|SOX4    3.201707e-09  Homo sapiens  ...        Fetal Lung  1
+71746|SOX4    4.719349e-08  Homo sapiens  ...        Fetal Lung  1
+52683|FOXA2   4.871454e-08  Homo sapiens  ...            Embryo  1
+42637|CREBBP  8.057191e-08  Homo sapiens  ...  Embryonic Kidney  1
+49606|TRIM28  1.343344e-07  Homo sapiens  ...            Embryo  0
+
+[5 rows x 8 columns]
+                      pval       species  factor  ...            tissue qc      TF
+71747|SOX4    3.201707e-09  Homo sapiens    SOX4  ...        Fetal Lung  1    SOX4
+52683|FOXA2   4.871454e-08  Homo sapiens   FOXA2  ...            Embryo  1   FOXA2
+42637|CREBBP  8.057191e-08  Homo sapiens  CREBBP  ...  Embryonic Kidney  1  CREBBP
+49606|TRIM28  1.343344e-07  Homo sapiens  TRIM28  ...            Embryo  0  TRIM28
+45996|MYC     1.448912e-07  Homo sapiens     MYC  ...            Breast  1     MYC
+
+[5 rows x 9 columns]
+pval_x
+species_x
+factor_x
+factor_type_x
+cell_line_x
+cell_type_x
+tissue_x
+qc_x
+pval_y
+species_y
+factor_y
+factor_type_y
+cell_line_y
+cell_type_y
+tissue_y
+qc_y
+pval
+species
+factor
+factor_type
+cell_line
+cell_type
+tissue
+qc
+                                                          pval  ... qc
+54134|CEBPB  0.00000000000000000000011498375885039960548501...  ...  1
+54133|CEBPB  0.00000000000000000000288941059881801466601367...  ...  1
+71746|SOX4   0.00000000000000000139238942380173795157745903...  ...  1
+71748|SOX4   0.00000000000000002077719345154306942733604647...  ...  1
+52682|FOXA2  0.00000000000000003423148547747355620074204908...  ...  1
+
+[5 rows x 8 columns]
+                                                                pval  ...           TF
+54134|CEBPB        0.00000000000000000000011498375885039960548501...  ...        CEBPB
+71746|SOX4         0.00000000000000000139238942380173795157745903...  ...         SOX4
+52682|FOXA2        0.00000000000000003423148547747355620074204908...  ...        FOXA2
+72703|NUP98-HOXA9  0.00000000000000037928006189742662265971268289...  ...  NUP98-HOXA9
+74345|OTX2         0.00000000000000042863137486597515456044859284...  ...         OTX2
+
+[5 rows x 9 columns]
+                        0
+71746|SOX4   5.202196e-28
+71748|SOX4   2.951018e-26
+52683|FOXA2  3.339934e-26
+71747|SOX4   2.676610e-25
+54134|CEBPB  5.882573e-25
+                        0     TF
+71746|SOX4   5.202196e-28   SOX4
+52683|FOXA2  3.339934e-26  FOXA2
+54134|CEBPB  5.882573e-25  CEBPB
+68975|PR     1.805291e-21     PR
+45996|MYC    6.707325e-21    MYC
+[Fri Dec 11 21:27:41 2026]
+Finished job 17.
+16 of 21 steps (76%) done
+[Fri Dec 11 21:28:35 2026]
+Finished job 9.
+17 of 21 steps (81%) done
+
+[Fri Dec 11 21:28:35 2026]
+Job 16: combine p values of TF from motif
+
+                       pval  ...                                               pssm
+MC00180|Sfpi1  3.355994e-10  ...  [[[0.009, 0.834, 0.143, 0.014], [0.926, 0.016,...
+MC00506|Spi1   3.355994e-10  ...  [[[0.009, 0.834, 0.143, 0.014], [0.926, 0.016,...
+MC00395|Sfpi1  3.355994e-10  ...  [[[0.009, 0.834, 0.143, 0.014], [0.926, 0.016,...
+MC00151|SPI1   5.939504e-10  ...  [[[0.585, 0.041, 0.347, 0.027], [0.904, 0.012,...
+MC00513|SFPI1  1.195196e-08  ...  [[[0.112, 0.101, 0.103, 0.684], [0.111, 0.300,...
+
+[5 rows x 29 columns]
+                       pval  ...     TF
+MC00180|Sfpi1  3.355994e-10  ...  Sfpi1
+MC00506|Spi1   3.355994e-10  ...   Spi1
+MC00151|SPI1   5.939504e-10  ...   SPI1
+MC00513|SFPI1  1.195196e-08  ...  SFPI1
+MS00041|Spic   2.593510e-08  ...   Spic
+
+[5 rows x 30 columns]
+                   pval  ...                                               pssm
+M01733|MZF1    0.000003  ...  [[[0.125, 0.063, 0.188, 0.624], [0.010, 0.010,...
+M01709|MAFA    0.000011  ...  [[[0.100, 0.010, 0.010, 0.880], [0.050, 0.790,...
+MS00084|MEIS3  0.000025  ...  [[[0.260, 0.010, 0.250, 0.480], [0.056, 0.046,...
+MS00336|NFE2   0.000042  ...  [[[0.297, 0.382, 0.282, 0.039], [0.915, 0.010,...
+M00749|SREBF1  0.000103  ...  [[[0.010, 0.970, 0.010, 0.010], [0.970, 0.010,...
+
+[5 rows x 29 columns]
+                   pval  ...      TF
+M01733|MZF1    0.000003  ...    MZF1
+M01709|MAFA    0.000011  ...    MAFA
+MS00084|MEIS3  0.000025  ...   MEIS3
+MS00336|NFE2   0.000042  ...    NFE2
+M00749|SREBF1  0.000103  ...  SREBF1
+
+[5 rows x 30 columns]
+pval_x
+edition_x
+source_x
+sourcefile_x
+status_x
+numseqs_x
+pmid_x
+dbd_x
+family_x
+description_x
+species_x
+cellline_x
+entrez_x
+symbol_x
+synonym_x
+refseq_x
+cluster_x
+comment2_x
+comment2.1_x
+comment3_x
+comment4_x
+comment5_x
+datasetid_x
+zscore_x
+seqfactors_x
+seqdbds_x
+seqdatasetid_x
+nmotifs_x
+pssm_x
+pval_y
+edition_y
+source_y
+sourcefile_y
+status_y
+numseqs_y
+pmid_y
+dbd_y
+family_y
+description_y
+species_y
+cellline_y
+entrez_y
+symbol_y
+synonym_y
+refseq_y
+cluster_y
+comment2_y
+comment2.1_y
+comment3_y
+comment4_y
+comment5_y
+datasetid_y
+zscore_y
+seqfactors_y
+seqdbds_y
+seqdatasetid_y
+nmotifs_y
+pssm_y
+                       pval  ...                                               pssm
+MC00180|Sfpi1  6.711987e-10  ...  [[[0.009, 0.834, 0.143, 0.014], [0.926, 0.016,...
+MC00506|Spi1   6.711987e-10  ...  [[[0.009, 0.834, 0.143, 0.014], [0.926, 0.016,...
+MC00395|Sfpi1  6.711987e-10  ...  [[[0.009, 0.834, 0.143, 0.014], [0.926, 0.016,...
+MC00151|SPI1   1.187900e-09  ...  [[[0.585, 0.041, 0.347, 0.027], [0.904, 0.012,...
+MC00513|SFPI1  2.390203e-08  ...  [[[0.112, 0.101, 0.103, 0.684], [0.111, 0.300,...
+
+[5 rows x 29 columns]
+                       pval  ...     TF
+MC00180|Sfpi1  6.711987e-10  ...  Sfpi1
+MC00506|Spi1   6.711987e-10  ...   Spi1
+MC00151|SPI1   1.187900e-09  ...   SPI1
+MC00513|SFPI1  2.390203e-08  ...  SFPI1
+MS00041|Spic   5.186994e-08  ...   Spic
+
+[5 rows x 30 columns]
+                          0
+MC00180|Sfpi1  1.376301e-11
+MC00506|Spi1   1.376301e-11
+MC00395|Sfpi1  1.376301e-11
+MC00151|SPI1   1.513345e-11
+MC00513|SFPI1  5.073783e-11
+                          0     TF
+MC00180|Sfpi1  1.376301e-11  Sfpi1
+MC00506|Spi1   1.376301e-11   Spi1
+MC00151|SPI1   1.513345e-11   SPI1
+MC00513|SFPI1  5.073783e-11  SFPI1
+MS00041|Spic   3.204781e-09   Spic
+[Fri Dec 11 21:28:38 2026]
+Finished job 16.
+18 of 21 steps (86%) done
+[Fri Dec 11 21:29:16 2026]
+Finished job 13.
+19 of 21 steps (90%) done
+
+[Fri Dec 11 21:29:16 2026]
+Job 18: combine p values of TF from ChIP-seq
+
+                    pval       species factor  ...   cell_type tissue qc
+67928|SPI1  4.426342e-35  Homo sapiens   SPI1  ...  Macrophage  Blood  1
+67929|SPI1  2.041089e-34  Homo sapiens   SPI1  ...  Macrophage  Blood  1
+67927|SPI1  2.767044e-34  Homo sapiens   SPI1  ...  Macrophage  Blood  1
+50365|SPI1  1.740060e-33  Homo sapiens   SPI1  ...    Monocyte   None  1
+67926|SPI1  1.869965e-32  Homo sapiens   SPI1  ...  Macrophage  Blood  1
+
+[5 rows x 8 columns]
+                    pval       species factor  ...  tissue qc     TF
+67928|SPI1  4.426342e-35  Homo sapiens   SPI1  ...   Blood  1   SPI1
+8447|SMAD1  8.080583e-32  Homo sapiens  SMAD1  ...  Pleura  1  SMAD1
+53306|LMO2  5.360879e-28  Homo sapiens   LMO2  ...    None  1   LMO2
+59002|LYL1  2.332882e-26  Homo sapiens   LYL1  ...   Blood  1   LYL1
+41301|IRF1  2.620045e-26  Homo sapiens   IRF1  ...   Blood  1   IRF1
+
+[5 rows x 9 columns]
+                    pval       species factor  ...   cell_type tissue qc
+34565|SPI1  3.669182e-17  Homo sapiens   SPI1  ...  Macrophage   None  0
+50365|SPI1  2.951181e-16  Homo sapiens   SPI1  ...    Monocyte   None  1
+50367|SPI1  2.445358e-15  Homo sapiens   SPI1  ...    Monocyte   None  1
+53306|LMO2  4.256017e-15  Homo sapiens   LMO2  ...        None   None  1
+34929|SPI1  1.530162e-14  Homo sapiens   SPI1  ...    Monocyte   None  1
+
+[5 rows x 8 columns]
+                       pval       species   factor  ... tissue qc       TF
+34565|SPI1     3.669182e-17  Homo sapiens     SPI1  ...   None  0     SPI1
+53306|LMO2     4.256017e-15  Homo sapiens     LMO2  ...   None  1     LMO2
+59002|LYL1     2.641618e-14  Homo sapiens     LYL1  ...  Blood  1     LYL1
+59006|JMJD1C   1.661357e-12  Homo sapiens   JMJD1C  ...  Blood  1   JMJD1C
+39784|RUNX1T1  1.692444e-12  Homo sapiens  RUNX1T1  ...  Blood  1  RUNX1T1
+
+[5 rows x 9 columns]
+                     pval       species factor  ...      cell_type tissue qc
+53306|LMO2   8.701969e-11  Homo sapiens   LMO2  ...           None   None  1
+58055|NR3C1  7.241671e-10  Homo sapiens  NR3C1  ...           None   Bone  1
+59002|LYL1   4.241896e-08  Homo sapiens   LYL1  ...  Promyeloblast  Blood  1
+39783|RUNX1  5.027847e-08  Homo sapiens  RUNX1  ...     Myeloblast  Blood  1
+34565|SPI1   6.412575e-08  Homo sapiens   SPI1  ...     Macrophage   None  0
+
+[5 rows x 8 columns]
+                     pval       species factor  ... tissue qc     TF
+53306|LMO2   8.701969e-11  Homo sapiens   LMO2  ...   None  1   LMO2
+58055|NR3C1  7.241671e-10  Homo sapiens  NR3C1  ...   Bone  1  NR3C1
+59002|LYL1   4.241896e-08  Homo sapiens   LYL1  ...  Blood  1   LYL1
+39783|RUNX1  5.027847e-08  Homo sapiens  RUNX1  ...  Blood  1  RUNX1
+34565|SPI1   6.412575e-08  Homo sapiens   SPI1  ...   None  0   SPI1
+
+[5 rows x 9 columns]
+pval_x
+species_x
+factor_x
+factor_type_x
+cell_line_x
+cell_type_x
+tissue_x
+qc_x
+pval_y
+species_y
+factor_y
+factor_type_y
+cell_line_y
+cell_type_y
+tissue_y
+qc_y
+pval
+species
+factor
+factor_type
+cell_line
+cell_type
+tissue
+qc
+                                                         pval  ... qc
+67928|SPI1  0.00000000000000000000000000000000013279027264...  ...  1
+67929|SPI1  0.00000000000000000000000000000000061232675323...  ...  1
+67927|SPI1  0.00000000000000000000000000000000083011307855...  ...  1
+50365|SPI1  0.00000000000000000000000000000000522017926417...  ...  1
+67926|SPI1  0.00000000000000000000000000000005609895673183...  ...  1
+
+[5 rows x 8 columns]
+                                                         pval  ...     TF
+67928|SPI1  0.00000000000000000000000000000000013279027264...  ...   SPI1
+8447|SMAD1  0.00000000000000000000000000000024241747984987...  ...  SMAD1
+53306|LMO2  0.00000000000000000000000000160826359586545670...  ...   LMO2
+59002|LYL1  0.00000000000000000000000006998646994988033381...  ...   LYL1
+41301|IRF1  0.00000000000000000000000007860135115341795193...  ...   IRF1
+
+[5 rows x 9 columns]
+                       0
+50365|SPI1  1.126328e-50
+34565|SPI1  7.218868e-50
+50367|SPI1  4.201172e-49
+53306|LMO2  1.430774e-48
+67929|SPI1  6.779765e-45
+                         0      TF
+50365|SPI1    1.126328e-50    SPI1
+53306|LMO2    1.430774e-48    LMO2
+59002|LYL1    1.532042e-43    LYL1
+8447|SMAD1    2.175833e-40   SMAD1
+59006|JMJD1C  3.855881e-40  JMJD1C
+[Fri Dec 11 21:29:19 2026]
+Finished job 18.
+20 of 21 steps (95%) done
+
+[Fri Dec 11 21:29:19 2026]
+localrule all:
+    input: /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.coefs.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.coefs.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.coefs.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.coefs.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.lisa_predicted_rp.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.lisa_predicted_rp.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.lisa_predicted_rp.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.lisa_predicted_rp.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.3000.lisa_direct.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.3000.lisa_direct.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.motif99.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.motif99.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.motif99.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.motif99.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.chipseq.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.chipseq.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.chipseq.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.chipseq.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_motif_cauchy_combine_dedup.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_motif_cauchy_combine_dedup.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_chipseq_cauchy_combine_dedup.csv, /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_chipseq_cauchy_combine_dedup.csv
+    jobid: 0
+
+[Fri Dec 11 21:29:19 2026]
+Finished job 0.
+21 of 21 steps (100%) done
+Complete log: /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38/.snakemake/log/2026-12-11T211739.503979.snakemake.log
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 1
+Rules claiming more threads will be scaled down.
+Job counts:
+	count	jobs
+	1	clean
+	1
+
+[Fri Dec 11 21:29:23 2026]
+rule clean:
+    jobid: 0
+
+[33mJob counts:
+	count	jobs
+	1	clean
+	1[0m
+/project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.benchmark.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.coefs.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.log
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.chipseq.p_value_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.lisa_predicted_rp.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.foreground_gene
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.log
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.gene_set.performance
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_motif_cauchy_combine_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.chipseq.p_value_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_chipseq_fisher_combine_raw.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.3000.lisa_direct.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.log
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.motif99.p_value_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_motif_fisher_combine_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.background_gene.1
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.roc_curve.json
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.lisa_predicted_rp.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.motif99.p_value_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_motif_cauchy_combine_raw.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.3000.lisa_target_peak_rp.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.chipseq.knockout.benchmark.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.lisa_direct.benchmark.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.motif99.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.motif99.target.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.background_gene.3000
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_chipseq_cauchy_combine_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_motif_fisher_combine_raw.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.chipseq.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.motif99.target.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.motif99.knockout.benchmark.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.background_gene.1000
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.chipseq.target.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.motif99.p_value.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.motif99.p_value.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.3000.lisa_direct_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_chipseq_cauchy_combine_raw.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.chipseq.p_value.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.benchmark.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.chipseq.knockout.benchmark.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.chipseq.p_value.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.background_gene.benchmark.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.coefs.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.chipseq.target.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_chipseq_fisher_combine_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.chipseq.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.3000.lisa_peak_rp.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.roc_curve.json
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.motif99.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.H3K27ac.gene_set.performance
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt.DNase.motif99.knockout.benchmark.txt
+/project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.motif99.target.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.roc_curve.json
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.motif99.p_value.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_motif_fisher_combine_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.chipseq.p_value.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_motif_fisher_combine_raw.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.chipseq.p_value_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.3000.lisa_direct.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.motif99.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.lisa_predicted_rp.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.lisa_direct.benchmark.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.chipseq.target.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.gene_set.performance
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.chipseq.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.motif99.p_value_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.log
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.lisa_predicted_rp.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_chipseq_fisher_combine_raw.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_motif_cauchy_combine_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.3000.lisa_direct_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.benchmark.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.foreground_gene
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.background_gene.1
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.chipseq.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.coefs.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.background_gene.3000
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_chipseq_cauchy_combine_raw.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.motif99.knockout.benchmark.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.gene_set.performance
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.chipseq.p_value_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_chipseq_fisher_combine_dedup.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.chipseq.knockout.benchmark.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.chipseq.target.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.log
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.log
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.background_gene.1000
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.benchmark.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_motif_cauchy_combine_raw.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.3000.lisa_target_peak_rp.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.background_gene.benchmark.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.motif99.knockout.benchmark.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.coefs.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.motif99.p_value.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.motif99.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.motif99.p_value_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_chipseq_cauchy_combine_dedup.csv
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.H3K27ac.chipseq.p_value.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.chipseq.knockout.benchmark.txt
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.3000.lisa_peak_rp.csv
+clean up /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.roc_curve.json
+preserve /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt.DNase.motif99.target.csv
+[Fri Dec 11 21:32:00 2026]
+Finished job 0.
+1 of 1 steps (100%) done
+Complete log: /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38/.snakemake/log/2026-12-11T212922.643929.snakemake.log
++ echo 'accomplished!!..'
+accomplished!!..
++ sleep 1

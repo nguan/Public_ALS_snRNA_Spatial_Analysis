@@ -1,0 +1,1317 @@
+,pval,species,factor,factor_type,cell_line,cell_type,tissue,qc,TF
+67928|SPI1,4.4263424216274545e-35,Homo sapiens,SPI1,predicted transcription factor,None,Macrophage,Blood,1,SPI1
+8447|SMAD1,8.080582661662626e-32,Homo sapiens,SMAD1,predicted transcription factor,U937,None,Pleura,1,SMAD1
+53306|LMO2,5.360878652885531e-28,Homo sapiens,LMO2,not sure,TSU-1621-MT,None,None,1,LMO2
+59002|LYL1,2.332882331664738e-26,Homo sapiens,LYL1,predicted transcription factor,HL-60,Promyeloblast,Blood,1,LYL1
+41301|IRF1,2.6200450384472654e-26,Homo sapiens,IRF1,tf,None,Monocyte,Blood,1,IRF1
+41289|STAT1,1.008181374356192e-25,Homo sapiens,STAT1,tf,None,Monocyte,Blood,1,STAT1
+59006|JMJD1C,2.112367678991425e-25,Homo sapiens,JMJD1C,predicted chromatin regulator,THP-1,Monocyte,Blood,1,JMJD1C
+2809|PML,4.4546837804245845e-24,Homo sapiens,PML,tf,UPR9,Promyelocytic cell,Bone Marrow,1,PML
+70967|MED12,1.0027785317107563e-23,Homo sapiens,MED12,predicted transcription factor,None,Progenitor Cells,None,1,MED12
+37055|FLI1,2.4161010508165105e-23,Homo sapiens,FLI1,tf,NB4,Promyelocytic cell,Blood,1,FLI1
+39783|RUNX1,3.834223467982301e-23,Homo sapiens,RUNX1,tf,Kasumi-1,Myeloblast,Blood,1,RUNX1
+39784|RUNX1T1,4.876528026350293e-23,Homo sapiens,RUNX1T1,tf,Kasumi-1,Myeloblast,Blood,1,RUNX1T1
+53309|TAL1,5.669239708920303e-23,Homo sapiens,TAL1,tf,TSU-1621-MT,None,None,1,TAL1
+34564|CEBPB,6.572912336001373e-22,Homo sapiens,CEBPB,tf,None,Macrophage,None,1,CEBPB
+69767|BRD4,3.5187421165391935e-21,Homo sapiens,BRD4,cr,MV4;11,Leukemia Cell,Blood,1,BRD4
+50246|NR3C1,4.098136230824346e-20,Homo sapiens,NR3C1,tf,None,Monocyte,None,1,NR3C1
+73707|KMT2A,6.149562834534191e-20,Homo sapiens,KMT2A,not sure,None,Monocyte,Bone Marrow,1,KMT2A
+74648|ETV6,1.7009176143619875e-19,Homo sapiens,ETV6,tf,GM12878,B Lymphocyte,Blood,1,ETV6
+76927|CD74,2.2429902226081036e-19,Homo sapiens,CD74,other,None,B Lymphocyte,None,1,CD74
+37583|ERG,3.3203113898759486e-19,Homo sapiens,ERG,other,ME-1,Leukemia Cell,None,1,ERG
+8444|CEBPA,8.978326708140379e-19,Homo sapiens,CEBPA,tf,U937,None,Pleura,1,CEBPA
+48638|SPIB,3.7630585894113176e-18,Homo sapiens,SPIB,tf,OCI-Ly3,B Lymphocyte,Bone Marrow,1,SPIB
+72366|TCF4,4.814582875895832e-18,Homo sapiens,TCF4,tf,Gen2.2,Plasmacytoid dendritic cell,None,1,TCF4
+2811|RARA,5.124910196950048e-18,Homo sapiens,RARA,tf,UPR9,Promyelocytic cell,Bone Marrow,1,RARA
+53419|NCOR1,2.81803430762813e-17,Homo sapiens,NCOR1,cr,Kasumi-1,Myeloblast,Blood,1,NCOR1
+68310|NR4A1,5.003353111637167e-16,Homo sapiens,NR4A1,tf,Kasumi-1,Acute myeloid leukemia,None,1,NR4A1
+73238|IKZF1,1.049711585848039e-15,Homo sapiens,IKZF1,tf,None,B cell precursor,None,1,IKZF1
+2813|RXRG,1.9653726945818046e-14,Homo sapiens,RXRG,tf,UPR9,Promyelocytic cell,Bone Marrow,1,RXRG
+73721|CREBBP,3.4237202547751495e-14,Homo sapiens,CREBBP,cr,None,B Lymphocyte,Tonsil,1,CREBBP
+35525|NCOR2,3.758257153676962e-14,Homo sapiens,NCOR2,cr,OCI-Ly1,B cell lymphoma,Bone Marrow,1,NCOR2
+52158|FAIRE,7.400144684111237e-14,Homo sapiens,FAIRE,other,None,Macrophage,None,1,FAIRE
+51245|BCL6,1.6318366935179832e-13,Homo sapiens,BCL6,predicted transcription factor,None,Pre-B Lymphocyte,None,1,BCL6
+57165|CDK8,2.7910292085020396e-13,Homo sapiens,CDK8,tf,MOLM-14,Myeloid Cell,None,1,CDK8
+55491|STAT5,3.828303749274105e-13,Homo sapiens,STAT5,tf,MV4-11,Macrophage,Blood,1,STAT5
+5882|PPARG,3.8917997471849813e-13,Homo sapiens,PPARG,tf,THP-1,Monocyte,Blood,1,PPARG
+73454|T,6.195018260996213e-13,Homo sapiens,T,tf,None,Th1,None,1,T
+49697|DEK,2.2461528362994743e-12,Homo sapiens,DEK,predicted chromatin regulator,U937,None,Pleura,1,DEK
+68119|KDM1A,2.5921273743428546e-12,Homo sapiens,KDM1A,cr,SKNO-1,Myeloblast,Bone Marrow,1,KDM1A
+4943|RELA,2.6663865640107205e-12,Homo sapiens,RELA,tf,GM18505,Lymphoblastoid,Blood,1,RELA
+8417|TCF7L2,5.469236019294159e-12,Homo sapiens,TCF7L2,tf,None,Haematopoietic Progenitor Cell,Blood,1,TCF7L2
+55585|MEF2B,1.1542897751537154e-11,Homo sapiens,MEF2B,tf,None,B Lymphocyte,None,1,MEF2B
+76403|RELB,1.4894932009476508e-11,Homo sapiens,RELB,tf,GM12878,Lymphoblastoid,None,1,RELB
+58300|FOXO1,1.612953585667646e-11,Homo sapiens,FOXO1,tf,None,B Lymphocyte,Tonsil,1,FOXO1
+39350|KLF1,1.6815305887404906e-11,Homo sapiens,KLF1,predicted transcription factor,None,Erythroid Cell,None,1,KLF1
+74652|ZMYM3,1.8610128147710974e-11,Homo sapiens,ZMYM3,,GM12878,B Lymphocyte,Blood,1,ZMYM3
+65128|ZNF436,2.2840243802111266e-11,Homo sapiens,ZNF436,,HEK293,Epithelium,Embryonic Kidney,1,ZNF436
+38174|EBNA3,2.6645670312529306e-11,Homo sapiens,EBNA3,other,Mutu III,B Lymphocyte,None,1,EBNA3
+46129|EBF1,3.159411853851309e-11,Homo sapiens,EBF1,tf,GM12878,B Lymphocyte,Blood,1,EBF1
+50381|NFE2,3.773274998941786e-11,Homo sapiens,NFE2,tf,None,Proerythroblast,Fetal Liver,1,NFE2
+68819|GATA2,4.6176964714664276e-11,Homo sapiens,GATA2,tf,None,Erythroid progenitor,Bone Marrow,1,GATA2
+35308|TCF12,9.005475982054722e-11,Homo sapiens,TCF12,tf,Kasumi-1,Myeloblast,Blood,1,TCF12
+52087|TRIM28,9.894045575624652e-11,Homo sapiens,TRIM28,cr,None,Hematopoietic Stem Cell,None,1,TRIM28
+46012|MAX,1.0431617540056426e-10,Homo sapiens,MAX,tf,NB4,Promyelocytic cell,Blood,1,MAX
+37603|CBFB,1.0533165221990896e-10,Homo sapiens,CBFB,predicted transcription factor,U937,None,Pleura,1,CBFB
+4585|STAT4,1.2301341657659977e-10,Homo sapiens,STAT4,tf,None,Lymphocyte,Blood,0,STAT4
+53304|FUS,1.3271206565870088e-10,Homo sapiens,FUS,other,TSU-1621-MT,None,None,1,FUS
+33679|GATA3,1.3760335216659507e-10,Homo sapiens,GATA3,tf,None,Th1,None,1,GATA3
+64780|JUNB,1.694321569702861e-10,Homo sapiens,JUNB,tf,GM12878,B Lymphocyte,Blood,1,JUNB
+49482|ZNF92,2.5962738363810057e-10,Homo sapiens,ZNF92,tf,None,Retinal pigment cell,None,1,ZNF92
+59447|FOXP1,3.053386254796076e-10,Homo sapiens,FOXP1,tf,None,B Lymphocyte,None,1,FOXP1
+59347|RBPJ,4.577600239002645e-10,Homo sapiens,RBPJ,tf,LCL,Lymphoblastoid,Blood,1,RBPJ
+77449|NFKB2,4.6336971420961005e-10,Homo sapiens,NFKB2,tf,L1236,Hodgkin Lymphoma Cell,None,1,NFKB2
+33440|SMARCA4,4.699916945091057e-10,Homo sapiens,SMARCA4,cr,None,Hematopoietic Stem Cell,Blood,1,SMARCA4
+9194|TCF7L1,6.0891498680494e-10,Homo sapiens,TCF7L1,tf,RPMI-8402,T cell leukemia,Blood,1,TCF7L1
+58806|MYB,1.0909809342877179e-09,Homo sapiens,MYB,tf,None,Th2,None,1,MYB
+46135|SP1,1.6111685973405789e-09,Homo sapiens,SP1,predicted chromatin regulator,GM12878,B Lymphocyte,Blood,1,SP1
+73701|KDM2B,1.646497751556701e-09,Homo sapiens,KDM2B,cr,SEM,B Lymphocyte,None,1,KDM2B
+42552|CTCF,2.072267376135234e-09,Homo sapiens,CTCF,tf,GM2630,Lymphoblastoid,Blood,1,CTCF
+71969|ESR1,2.596726330146753e-09,Homo sapiens,ESR1,tf,U2OS,None,Bone,1,ESR1
+39577|BACH2,3.995639298618228e-09,Homo sapiens,BACH2,tf,OCI-Ly7,B cell lymphoma,Blood,1,BACH2
+76401|NFKB1,4.604889946508205e-09,Homo sapiens,NFKB1,tf,GM12878,Lymphoblastoid,None,1,NFKB1
+33199|MED1,4.765764842484362e-09,Homo sapiens,MED1,predicted transcription factor,P493-6,B cell lymphoma,None,1,MED1
+38227|AFF4,5.833793635248594e-09,Homo sapiens,AFF4,tf,HEK293T,Epithelium,Embryonic Kidney,0,AFF4
+48097|AR,7.69736606510904e-09,Homo sapiens,AR,tf,PC-3,Epithelium,Prostate,1,AR
+43364|EBNA3C,9.05576352279665e-09,Homo sapiens,EBNA3C,other,None,B Lymphocyte,None,1,EBNA3C
+39777|REPIN1,1.426661379013286e-08,Homo sapiens,REPIN1,predicted transcription factor,Kasumi-1,Myeloblast,Blood,1,REPIN1
+64776|SMARCA5,2.0558859122949357e-08,Homo sapiens,SMARCA5,cr,K562,Erythroblast,Bone Marrow,1,SMARCA5
+34476|PAX5,3.1122030051889485e-08,Homo sapiens,PAX5,tf,Namalwa,B Lymphocyte,None,1,PAX5
+42462|STAG1,3.2079155884078104e-08,Homo sapiens,STAG1,not sure,GM19238,Lymphoblastoid,Blood,1,STAG1
+1740|FOS,3.254897378657012e-08,Homo sapiens,FOS,tf,None,Endothelial Cell,Umbilical Vein,1,FOS
+35315|GRHL2,3.4276165748578435e-08,Homo sapiens,GRHL2,tf,None,Epithelium,Bronchia,1,GRHL2
+46150|RAD21,5.128844837931231e-08,Homo sapiens,RAD21,not sure,GM12878,B Lymphocyte,Blood,1,RAD21
+74645|USF2,5.446669526073507e-08,Homo sapiens,USF2,tf,GM12878,B Lymphocyte,Blood,1,USF2
+62964|EED,5.813152958383376e-08,Homo sapiens,EED,cr,GM12878,B Lymphocyte,Blood,1,EED
+72353|HDAC2,6.846861271507143e-08,Homo sapiens,HDAC2,cr,Kasumi-1,Acute myeloid leukemia,None,1,HDAC2
+56817|NR2F1,8.653056160237438e-08,Homo sapiens,NR2F1,tf,None,Neural crest cell,Cranial,1,NR2F1
+39367|VDR,9.237519928567287e-08,Homo sapiens,VDR,tf,LX2,Hepatic Stellate Cell,None,1,VDR
+46151|BCL11A,9.322292647505033e-08,Homo sapiens,BCL11A,predicted transcription factor,GM12878,B Lymphocyte,Blood,1,BCL11A
+660|JUND,9.507360501714766e-08,Homo sapiens,JUND,tf,GM12878,B Lymphocyte,Blood,1,JUND
+46011|MYC,9.837497315012187e-08,Homo sapiens,MYC,tf,NB4,Promyelocytic cell,Blood,1,MYC
+47414|GABPA,1.1513732973353319e-07,Homo sapiens,GABPA,tf,Jurkat,T Lymphocyte,Blood,1,GABPA
+9322|MEIS1,1.2961215353335545e-07,Homo sapiens,MEIS1,tf,SEM,Pre-B Lymphocyte,None,1,MEIS1
+52241|ZTA,1.3383118118249182e-07,Homo sapiens,ZTA,other,Akata,B Lymphocyte,None,1,ZTA
+76813|NEUROG2,1.567700778187851e-07,Homo sapiens,NEUROG2,tf,None,Fibroblast,Fetal Lung,1,NEUROG2
+45632|BHLHE40,1.635120715562076e-07,Homo sapiens,BHLHE40,predicted transcription factor,GM12878,B Lymphocyte,Blood,1,BHLHE40
+39365|SMAD3,1.6527104165103346e-07,Homo sapiens,SMAD3,tf,LX2,Hepatic Stellate Cell,None,1,SMAD3
+4597|STAT6,1.8542927389071764e-07,Homo sapiens,STAT6,tf,None,T Lymphocyte,Cord blood,1,STAT6
+62626|FOSL2,2.157176346870423e-07,Homo sapiens,FOSL2,tf,A549,Epithelium,Lung,1,FOSL2
+75045|FOSL1,2.607936449738903e-07,Homo sapiens,FOSL1,tf,MDA-MB-231,None,Breast,1,FOSL1
+50971|TERF2,2.6581497557095136e-07,Homo sapiens,TERF2,predicted chromatin regulator,WI-38,Fibroblast,Lung,1,TERF2
+56633|JUN,3.030721481014226e-07,Homo sapiens,JUN,tf,MDA-MB-231,Epithelium,Breast,1,JUN
+76279|CALU,3.1495776096732924e-07,Homo sapiens,CALU,other,Calu-3,None,Lung,1,CALU
+64376|TBX21,3.1826486826176804e-07,Homo sapiens,TBX21,tf,GM12878,B Lymphocyte,Blood,1,TBX21
+53629|STAT5B,3.43227027878256e-07,Homo sapiens,STAT5B,tf,None,T Lymphocyte,Blood,1,STAT5B
+54660|HNF4A,3.590532656124004e-07,Homo sapiens,HNF4A,tf,HCT-116,None,Colon,1,HNF4A
+56558|SMC1A,3.758124514162458e-07,Homo sapiens,SMC1A,predicted chromatin regulator,HuCCT1,None,None,1,SMC1A
+64564|BCOR,5.148170704199883e-07,Homo sapiens,BCOR,both predicted transcription factor and chromatin regulator,K562,Erythroblast,Bone Marrow,1,BCOR
+64975|H3F3A,5.446911854656523e-07,Homo sapiens,H3F3A,,DOHH-2,None,None,1,H3F3A
+46110|NFATC1,5.904589914327631e-07,Homo sapiens,NFATC1,tf,GM12878,B Lymphocyte,Blood,1,NFATC1
+52638|NOTCH1,6.370054856779711e-07,Homo sapiens,NOTCH1,both predicted transcription factor and chromatin regulator,None,Haematopoietic Progenitor Cell,None,0,NOTCH1
+55543|RAG2,6.69852088597911e-07,Homo sapiens,RAG2,cr,None,Thymocyte,None,1,RAG2
+47100|CBFA2T3,7.239344713979962e-07,Homo sapiens,CBFA2T3,tf,CAL-1,Dendritic Cell,None,1,CBFA2T3
+52786|CIITA,7.520484661785903e-07,Homo sapiens,CIITA,predicted transcription factor,Raji,B Lymphocyte,Blood,1,CIITA
+64374|ZNF740,7.875850836245394e-07,Homo sapiens,ZNF740,,K562,Erythroblast,Bone Marrow,1,ZNF740
+38173|SND1,8.592046008271181e-07,Homo sapiens,SND1,tf,Mutu III,B Lymphocyte,None,1,SND1
+74304|CDK9,8.917727152096441e-07,Homo sapiens,CDK9,tf,MV4;11,Acute myeloid leukemia,None,1,CDK9
+35473|FOXA1,9.184538538200396e-07,Homo sapiens,FOXA1,tf,NCI-H3122,None,Lung,1,FOXA1
+71028|TP63,1.0438136842261226e-06,Homo sapiens,TP63,predicted transcription factor,HaCaT,Keratinocyte,None,1,TP63
+47582|SMAD4,1.159612455436904e-06,Homo sapiens,SMAD4,predicted transcription factor,NCI-H441,Epithelium,Lung,1,SMAD4
+62731|ZNF366,1.1825833766741535e-06,Homo sapiens,ZNF366,,HEK293,Epithelium,Embryonic Kidney,1,ZNF366
+50972|NR2F2,1.1868145267868978e-06,Homo sapiens,NR2F2,tf,WI-38,Fibroblast,Lung,1,NR2F2
+46127|ELF1,1.2834903900213443e-06,Homo sapiens,ELF1,tf,GM12878,B Lymphocyte,Blood,1,ELF1
+74683|ZBTB2,1.8223358764945042e-06,Homo sapiens,ZBTB2,tf,GM12878,B Lymphocyte,Blood,1,ZBTB2
+34236|STAT3,2.027024800675377e-06,Homo sapiens,STAT3,tf,MCF-10A,Epithelium,Breast,1,STAT3
+64556|IKZF2,2.0329001421127608e-06,Homo sapiens,IKZF2,tf,HEK293,Epithelium,Embryonic Kidney,1,IKZF2
+64425|KLF16,2.067872159504733e-06,Homo sapiens,KLF16,,K562,Erythroblast,Bone Marrow,1,KLF16
+43097|ETS1,2.2866900280566312e-06,Homo sapiens,ETS1,tf,CUTLL1,T Lymphocyte,Blood,1,ETS1
+56821|TFAP2A,2.382036329947176e-06,Homo sapiens,TFAP2A,predicted transcription factor,None,Neural crest cell,Cranial,1,TFAP2A
+77261|ZNF597,2.4848929514380084e-06,Homo sapiens,ZNF597,tf,GM12878,B Lymphocyte,Blood,1,ZNF597
+48636|IRF4,2.5260916009251987e-06,Homo sapiens,IRF4,predicted transcription factor,OCI-Ly3,B Lymphocyte,Bone Marrow,1,IRF4
+64542|HES2,2.543984885793404e-06,Homo sapiens,HES2,tf,A549,Epithelium,Lung,1,HES2
+47088|EPAS1,2.912415448916765e-06,Homo sapiens,EPAS1,tf,None,Macrophage,None,1,EPAS1
+45618|TBP,3.057018568460493e-06,Homo sapiens,TBP,tf,GM12878,B Lymphocyte,Blood,1,TBP
+62879|SMARCE1,3.1022574481722117e-06,Homo sapiens,SMARCE1,,K562,Erythroblast,Bone Marrow,1,SMARCE1
+46109|BATF,3.1086544987758063e-06,Homo sapiens,BATF,predicted transcription factor,GM12878,B Lymphocyte,Blood,1,BATF
+35715|PIAS4,3.366901032150284e-06,Homo sapiens,PIAS4,other,WI-38,Fibroblast,Lung,1,PIAS4
+46123|MEF2A,3.421404615983748e-06,Homo sapiens,MEF2A,tf,GM12878,B Lymphocyte,Blood,1,MEF2A
+64544|YBX1,3.6564217820472524e-06,Homo sapiens,YBX1,tf,HepG2,Epithelium,Liver,1,YBX1
+33571|PR,3.713163606621512e-06,Homo sapiens,PR,predicted transcription factor,AB32,Epithelium,Mammary Gland,1,PR
+46130|BCL3,4.0782516580669945e-06,Homo sapiens,BCL3,tf,GM12878,B Lymphocyte,Blood,1,BCL3
+45615|CUX1,4.331946634665158e-06,Homo sapiens,CUX1,tf,GM12878,B Lymphocyte,Blood,1,CUX1
+62763|ZNF24,4.734006512042978e-06,Homo sapiens,ZNF24,,K562,Erythroblast,Bone Marrow,1,ZNF24
+46126|EGR1,4.983895421243006e-06,Homo sapiens,EGR1,tf,GM12878,B Lymphocyte,Blood,1,EGR1
+73709|AFF1,5.076069989735429e-06,Homo sapiens,AFF1,tf,None,None,Spleen,1,AFF1
+65118|ZNF768,5.644597246205758e-06,Homo sapiens,ZNF768,,HEK293,Epithelium,Embryonic Kidney,1,ZNF768
+65186|EGR3,5.9733931136522985e-06,Homo sapiens,EGR3,,HEK293,Epithelium,Embryonic Kidney,1,EGR3
+64620|TRIM22,6.831116961562003e-06,Homo sapiens,TRIM22,,GM12878,B Lymphocyte,Blood,1,TRIM22
+47433|GATA6,7.988013235013094e-06,Homo sapiens,GATA6,tf,LS174T,Epithelium,Colon,1,GATA6
+4589|STAT5A,8.088012129892591e-06,Homo sapiens,STAT5A,tf,None,Lymphocyte,Blood,0,STAT5A
+46131|RUNX3,9.159978715193794e-06,Homo sapiens,RUNX3,tf,GM12878,B Lymphocyte,Blood,1,RUNX3
+43063|JMJD6,9.238248515692964e-06,Homo sapiens,JMJD6,cr,HEK293T,Epithelium,Embryonic Kidney,1,JMJD6
+3274|GATA1,9.830611484857763e-06,Homo sapiens,GATA1,tf,None,Megakaryocyte,Cord blood,1,GATA1
+5452|RXRA,1.0799102839695394e-05,Homo sapiens,RXRA,tf,LS180,Epithelium,Colon,1,RXRA
+5455|BCAT1,1.123244233437962e-05,Homo sapiens,BCAT1,not sure,LS180,Epithelium,Colon,1,BCAT1
+46141|CREB1,1.1360525603460425e-05,Homo sapiens,CREB1,tf,GM12878,B Lymphocyte,Blood,1,CREB1
+62682|ZNF16,1.1937216835120388e-05,Homo sapiens,ZNF16,,HEK293,Epithelium,Embryonic Kidney,1,ZNF16
+64077|ATF3,1.1994984317998107e-05,Homo sapiens,ATF3,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,ATF3
+47774|LDB1,1.2206886487210927e-05,Homo sapiens,LDB1,not sure,None,Erythroid Progenitor Cell,Blood,1,LDB1
+63333|LEF1,1.2664480117366651e-05,Homo sapiens,LEF1,tf,K562,Erythroblast,Bone Marrow,1,LEF1
+50695|GTF2I,1.2968947320179895e-05,Homo sapiens,GTF2I,tf,None,Fibroblast,None,1,GTF2I
+57111|EPO,1.3105733267995725e-05,Homo sapiens,EPO,not sure,RL95-2,None,Uterus,1,EPO
+73462|MLLT3,1.3570464274626347e-05,Homo sapiens,MLLT3,not sure,THP-1,AML cell line,None,1,MLLT3
+9506|FOXK1,1.3619203470857272e-05,Homo sapiens,FOXK1,tf,HeLa,Epithelium,Cervix,1,FOXK1
+62980|ZBED1,1.3721740767412096e-05,Homo sapiens,ZBED1,,GM12878,B Lymphocyte,Blood,1,ZBED1
+77149|ZNF282,1.4548978682671615e-05,Homo sapiens,ZNF282,tf,293T,None,None,1,ZNF282
+44098|FOXP3,1.4734206388014594e-05,Homo sapiens,FOXP3,tf,None,T Lymphocyte,Blood,1,FOXP3
+73854|LMO1,1.6070544908909956e-05,Homo sapiens,LMO1,not sure,Jurkat,T Lymphocyte,Blood,1,LMO1
+63687|SMC3,1.8432377810492366e-05,Homo sapiens,SMC3,predicted chromatin regulator,A549,Epithelium,Lung,1,SMC3
+67859|EBNA2,2.244714393817084e-05,Homo sapiens,EBNA2,other,GM12878,B Lymphocyte,Blood,0,EBNA2
+74650|DRAP1,2.621526788593616e-05,Homo sapiens,DRAP1,tf,GM12878,B Lymphocyte,Blood,1,DRAP1
+65179|EGR2,2.7164681665032627e-05,Homo sapiens,EGR2,tf,HEK293,Epithelium,Embryonic Kidney,1,EGR2
+49617|RARG,2.8192704211580237e-05,Homo sapiens,RARG,tf,MCF-7,Epithelium,Breast,1,RARG
+74909|POLR3D,2.9950203857574616e-05,Homo sapiens,POLR3D,tf,THP-1,Monocyte,None,0,POLR3D
+56542|TEAD1,3.06379904737472e-05,Homo sapiens,TEAD1,tf,HuCCT1,None,None,1,TEAD1
+76526|BRD9,3.3110284363514865e-05,Homo sapiens,BRD9,other,NOMO-1,Acute myeloid leukemia,None,1,BRD9
+35228|HSF1,3.475921100838113e-05,Homo sapiens,HSF1,tf,M0-91,Leukemia Cell,None,1,HSF1
+77027|ZNF808,3.70418001510292e-05,Homo sapiens,ZNF808,other,293T,None,None,1,ZNF808
+74315|MLLT1,3.892472363136156e-05,Homo sapiens,MLLT1,not sure,MV4;11,Acute myeloid leukemia,None,1,MLLT1
+44875|5HMC,4.8108741179135245e-05,Homo sapiens,5HMC,other,None,Erythroid Cell,None,1,5HMC
+7060|YY1,5.7982064330103454e-05,Homo sapiens,YY1,tf,GM12878,B Lymphocyte,Blood,1,YY1
+52573|CHRM2,6.311636313249353e-05,Homo sapiens,CHRM2,predicted chromatin regulator,None,Stromal Cell,Endometrium,1,CHRM2
+41625|MAFK,6.381515346984997e-05,Homo sapiens,MAFK,tf,OCI-Ly7,B cell lymphoma,Blood,1,MAFK
+47490|ZBTB17,6.419535128529429e-05,Homo sapiens,ZBTB17,tf,U2OS,None,Bone,1,ZBTB17
+41391|TEAD4,6.438478864211087e-05,Homo sapiens,TEAD4,tf,SNU216,Epithelium,None,1,TEAD4
+72354|HDAC1,7.14488526105734e-05,Homo sapiens,HDAC1,cr,Kasumi-1,Acute myeloid leukemia,None,1,HDAC1
+46108|TAF1,7.213925342573047e-05,Homo sapiens,TAF1,tf,GM12878,B Lymphocyte,Blood,1,TAF1
+62588|MCM7,8.287624922978287e-05,Homo sapiens,MCM7,,K562,Erythroblast,Bone Marrow,1,MCM7
+54104|DAXX,8.516948913919754e-05,Homo sapiens,DAXX,not sure,PC-3,Epithelium,Prostate,1,DAXX
+64300|NR2F6,8.55096983458277e-05,Homo sapiens,NR2F6,tf,K562,Erythroblast,Bone Marrow,1,NR2F6
+63844|ZBTB33,8.892771552269468e-05,Homo sapiens,ZBTB33,tf,HEK293,Epithelium,Embryonic Kidney,1,ZBTB33
+9510|TFAP2C,9.223702349846923e-05,Homo sapiens,TFAP2C,predicted transcription factor,SKBR-3,None,Mammary Gland,1,TFAP2C
+62566|ZNF623,9.283261596871044e-05,Homo sapiens,ZNF623,,HEK293,Epithelium,Embryonic Kidney,1,ZNF623
+39906|FOXO3,9.462086414829837e-05,Homo sapiens,FOXO3,tf,DLD-1,Epithelium,Colon,1,FOXO3
+64947|TRIM24,9.51608131392126e-05,Homo sapiens,TRIM24,both predicted transcription factor and chromatin regulator,K562,Erythroblast,Bone Marrow,1,TRIM24
+45661|MAZ,9.772557544114866e-05,Homo sapiens,MAZ,tf,GM12878,B Lymphocyte,Blood,1,MAZ
+35291|BRDU,0.0001109605489306668,Homo sapiens,BRDU,other,HeLa-S3,Epithelium,Cervix,1,BRDU
+42906|KMT2B,0.00011132513237457824,Homo sapiens,KMT2B,cr,HCT-116,None,Colon,1,KMT2B
+6546|TP73,0.00011806335866694121,Homo sapiens,TP73,predicted transcription factor,Saos-2,Osteosarcoma cell,Bone,1,TP73
+49467|598-SKD,0.00012894151278284024,Homo sapiens,598-SKD,other,MCF-7,Epithelium,Breast,1,598-SKD
+63872|ZNF138,0.00013367979979779626,Homo sapiens,ZNF138,,HEK293,Epithelium,Embryonic Kidney,1,ZNF138
+63061|DPF2,0.0001397953829982084,Homo sapiens,DPF2,,MCF-7,Epithelium,Breast,1,DPF2
+74388|IL1B,0.00014588922815080666,Homo sapiens,IL1B,other,MCF-7,None,Breast,1,IL1B
+47084|HIF1A,0.00015015316965586494,Homo sapiens,HIF1A,predicted chromatin regulator,None,Macrophage,None,1,HIF1A
+54116|AGO2,0.00016183096395687514,Homo sapiens,AGO2,other,K562,Erythroblast,Bone Marrow,0,AGO2
+54675|YAP1,0.00016306994754130758,Homo sapiens,YAP1,other,NCI-H2052,Epithelium,Lung,1,YAP1
+54255|NR3C2,0.00016709903496116068,Homo sapiens,NR3C2,tf,None,None,Kidney,1,NR3C2
+46144|MEF2C,0.00018340898326223973,Homo sapiens,MEF2C,predicted transcription factor,GM12878,B Lymphocyte,Blood,1,MEF2C
+70762|HDAC4,0.00023094179263845278,Homo sapiens,HDAC4,cr,MM1.S,B Lymphocyte,Blood,1,HDAC4
+68102|CRY1,0.0002338859929271164,Homo sapiens,CRY1,not sure,U2OS,None,Bone,1,CRY1
+57662|BAHD1,0.000240674683936513,Homo sapiens,BAHD1,both predicted transcription factor and chromatin regulator,HEK293,Epithelium,Embryonic Kidney,1,BAHD1
+50412|KLF11,0.00024687911502322167,Homo sapiens,KLF11,tf,hMADS-3,Adipocyte,Adipose,1,KLF11
+44762|TP53,0.0002532147956679386,Homo sapiens,TP53,predicted transcription factor,None,Keratinocyte,Foreskin,1,TP53
+46111|NFIC,0.0002728019686579002,Homo sapiens,NFIC,tf,GM12878,B Lymphocyte,Blood,1,NFIC
+35725|SUMO2,0.0003059524256016975,Homo sapiens,SUMO2,other,WI-38,Fibroblast,Lung,1,SUMO2
+45634|ZNF384,0.0003216488275221024,Homo sapiens,ZNF384,tf,GM12878,B Lymphocyte,Blood,1,ZNF384
+63049|ZNF292,0.0003281938561241536,Homo sapiens,ZNF292,,HEK293,Epithelium,Embryonic Kidney,1,ZNF292
+64053|CEBPG,0.0003288616193671357,Homo sapiens,CEBPG,tf,K562,Erythroblast,Bone Marrow,1,CEBPG
+45625|NFYB,0.000330005540010609,Homo sapiens,NFYB,tf,GM12878,B Lymphocyte,Blood,1,NFYB
+37589|MYH11,0.00033025652730736543,Homo sapiens,MYH11,not sure,None,Hematopoietic Cell,None,0,MYH11
+65127|ZNF281,0.0003356749531019583,Homo sapiens,ZNF281,tf,HEK293,Epithelium,Embryonic Kidney,1,ZNF281
+65062|ZNF467,0.0003411753270895938,Homo sapiens,ZNF467,,HEK293,Epithelium,Embryonic Kidney,1,ZNF467
+62818|ZFP3,0.0003414650409209747,Homo sapiens,ZFP3,,HEK293,Epithelium,Embryonic Kidney,1,ZFP3
+77262|HMG20A,0.0003415733710825132,Homo sapiens,HMG20A,tf,GM12878,B Lymphocyte,Blood,1,HMG20A
+32856|TERC,0.0003510352242494794,Homo sapiens,TERC,other,HeLa,Epithelium,Cervix,1,TERC
+4125|HDAC3,0.00035356647774124314,Homo sapiens,HDAC3,cr,None,T Lymphocyte,Blood,1,HDAC3
+45660|TBL1XR1,0.00035712070185377507,Homo sapiens,TBL1XR1,predicted chromatin regulator,GM12878,B Lymphocyte,Blood,1,TBL1XR1
+63364|ZNF318,0.00035844890286632666,Homo sapiens,ZNF318,,K562,Erythroblast,Bone Marrow,1,ZNF318
+74215|SUZ12,0.00037543760798134377,Homo sapiens,SUZ12,cr,SF8628,None,Pontine,1,SUZ12
+50517|NIPBL,0.00037958626926165237,Homo sapiens,NIPBL,not sure,Ramos,B Lymphocyte,None,1,NIPBL
+58337|PAF1,0.0003837948730373608,Homo sapiens,PAF1,not sure,LNCaP-abl,Epithelium,Prostate,0,PAF1
+42851|HOXC11,0.0003837948730373608,Homo sapiens,HOXC11,tf,LoVo,None,Colon,0,HOXC11
+37768|TALE,0.0003837948730373608,Homo sapiens,TALE,other,K562,Erythroblast,Bone Marrow,0,TALE
+38855|SRF,0.0003837948730373608,Homo sapiens,SRF,tf,LoVo,None,Colon,0,SRF
+8524|HNRNPL,0.0003837948730373608,Homo sapiens,HNRNPL,predicted transcription factor,HeLa,Epithelium,Cervix,0,HNRNPL
+76411|ESCO2,0.0003837948730373608,Homo sapiens,ESCO2,other,None,None,None,1,ESCO2
+72425|ORC2,0.0003837948730373608,Homo sapiens,ORC2,tf,K562,Erythroblast,Bone Marrow,0,ORC2
+69799|NR1H3,0.0004008887686213837,Homo sapiens,NR1H3,tf,HT29,colorectal adenocarcinoma,None,1,NR1H3
+63920|HDGF,0.000404460440913036,Homo sapiens,HDGF,,K562,Erythroblast,Bone Marrow,1,HDGF
+45638|CHD2,0.0004064686596675083,Homo sapiens,CHD2,cr,GM12878,B Lymphocyte,Blood,1,CHD2
+64441|ZSCAN20,0.0004210953060963919,Homo sapiens,ZSCAN20,,HEK293,Epithelium,Embryonic Kidney,1,ZSCAN20
+69626|PSMA7,0.00042697927209253814,Homo sapiens,PSMA7,other,None,Hematopoietic stem and progenitor cell,None,1,PSMA7
+36810|GREB1,0.00045346850587226346,Homo sapiens,GREB1,not sure,MCF-7,Epithelium,Breast,1,GREB1
+63763|ZNF48,0.0004694289938650459,Homo sapiens,ZNF48,,HEK293,Epithelium,Embryonic Kidney,1,ZNF48
+75366|CDX2,0.0005084287651609844,Homo sapiens,CDX2,tf,LS174T,Goblet Cell,None,1,CDX2
+48353|PRKDC,0.0005116178459709447,Homo sapiens,PRKDC,other,None,Fibroblast,None,1,PRKDC
+9321|HOXA9,0.0005307785401850937,Homo sapiens,HOXA9,tf,SEM,Pre-B Lymphocyte,None,1,HOXA9
+55293|WWTR1,0.0005566173597980308,Homo sapiens,WWTR1,other,MDA-MB-231,Epithelium,Breast,1,WWTR1
+38790|KLF3,0.0005849481535512875,Homo sapiens,KLF3,tf,LoVo,None,Colon,1,KLF3
+48801|RCOR1,0.0005871736143767268,Homo sapiens,RCOR1,both predicted transcription factor and chromatin regulator,None,Keratinocyte,Foreskin,1,RCOR1
+2158|ZNF263,0.0005926626178395202,Homo sapiens,ZNF263,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,ZNF263
+63213|MTA2,0.0005989549977969669,Homo sapiens,MTA2,tf,GM12878,B Lymphocyte,Blood,1,MTA2
+63582|ADNP,0.0006021570427322205,Homo sapiens,ADNP,tf,K562,Erythroblast,Bone Marrow,1,ADNP
+35719|SUMO1,0.0006084275335893728,Homo sapiens,SUMO1,other,WI-38,Fibroblast,Lung,1,SUMO1
+64950|SNRNP70,0.0006235159940351423,Homo sapiens,SNRNP70,,HepG2,Epithelium,Liver,0,SNRNP70
+77263|NFIA,0.0006584141317957841,Homo sapiens,NFIA,tf,K562,Erythroblast,Bone Marrow,1,NFIA
+45411|PHF8,0.0006655677150617709,Homo sapiens,PHF8,cr,K562,Erythroblast,Bone Marrow,1,PHF8
+46295|ZBTB7A,0.0006667030306178267,Homo sapiens,ZBTB7A,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,ZBTB7A
+64045|HINFP,0.000689286209479668,Homo sapiens,HINFP,tf,K562,Erythroblast,Bone Marrow,1,HINFP
+74646|TSC22D4,0.0006944995165204732,Homo sapiens,TSC22D4,,GM12878,B Lymphocyte,Blood,1,TSC22D4
+38854|DLX2,0.0007017402809949581,Homo sapiens,DLX2,tf,LoVo,None,Colon,1,DLX2
+42880|ZBTB4,0.0007429749435973367,Homo sapiens,ZBTB4,tf,LoVo,None,Colon,0,ZBTB4
+63515|PYGO2,0.0007523974255450809,Homo sapiens,PYGO2,,K562,Erythroblast,Bone Marrow,1,PYGO2
+74651|BATF3,0.0007644241609583343,Homo sapiens,BATF3,tf,GM12878,B Lymphocyte,Blood,1,BATF3
+69218|BIRA,0.000803293794330853,Homo sapiens,BIRA,not sure,BJAB,GCB DLBCL cells,None,1,BIRA
+49463|552-SKD,0.0008206546512799412,Homo sapiens,552-SKD,other,MCF-7,Epithelium,Breast,1,552-SKD
+45629|ZNF143,0.0008371797257906311,Homo sapiens,ZNF143,predicted transcription factor,GM12878,B Lymphocyte,Blood,1,ZNF143
+63089|PRPF4,0.000853974188054009,Homo sapiens,PRPF4,,HepG2,Epithelium,Liver,1,PRPF4
+36821|KLF4,0.0008888946310535631,Homo sapiens,KLF4,tf,MCF-7,Epithelium,Breast,1,KLF4
+65084|SP2,0.0009263843347469976,Homo sapiens,SP2,predicted chromatin regulator,HEK293,Epithelium,Embryonic Kidney,1,SP2
+77504|None,0.0009297726127074678,Homo sapiens,None,None,None,Patient,None,1,None
+52495|TCF21,0.0009372357307431732,Homo sapiens,TCF21,tf,None,None,Coronary artery smooth muscle,1,TCF21
+67613|HNF1B,0.0009498337443135783,Homo sapiens,HNF1B,tf,CFPAC-1,None,Pancreatic ductal,0,HNF1B
+49725|ASCL1,0.0009533274032095153,Homo sapiens,ASCL1,tf,NCI-H1755,Epithelium,Lung,1,ASCL1
+64575|MAFG,0.0009558800634108113,Homo sapiens,MAFG,tf,K562,Erythroblast,Bone Marrow,1,MAFG
+48304|REST,0.0009816179978525802,Homo sapiens,REST,tf,GM12878,B Lymphocyte,Blood,1,REST
+63270|DROSHA,0.0009828219615948973,Homo sapiens,DROSHA,,HepG2,Epithelium,Liver,1,DROSHA
+63203|ZNF354C,0.0010244792194152664,Homo sapiens,ZNF354C,,HEK293,Epithelium,Embryonic Kidney,1,ZNF354C
+48337|SNAI2,0.0010336109961514828,Homo sapiens,SNAI2,tf,None,Keratinocyte,None,1,SNAI2
+8397|NR1H2,0.001062074889361967,Homo sapiens,NR1H2,tf,THP-1,Monocyte,Blood,0,NR1H2
+62771|CDC5L,0.001110940801924171,Homo sapiens,CDC5L,not sure,K562,Erythroblast,Bone Marrow,1,CDC5L
+54657|TLX1,0.001131396074212599,Homo sapiens,TLX1,tf,ALL-SIL,T Lymphocyte,Blood,1,TLX1
+38908|NFE2L2,0.0011459055778159262,Homo sapiens,NFE2L2,tf,"GM06993, GM12872",Lymphoblastoid,Blood,0,NFE2L2
+67615|ELF3,0.0011538437850909715,Homo sapiens,ELF3,tf,CFPAC-1,None,Pancreatic ductal,1,ELF3
+45747|PRDM1,0.0012417260299060575,Homo sapiens,PRDM1,tf,HeLa-S3,Epithelium,Cervix,1,PRDM1
+77019|ZNF90,0.0012624694319440914,Homo sapiens,ZNF90,tf,293T,None,None,0,ZNF90
+63523|TARDBP,0.0012646655550189454,Homo sapiens,TARDBP,,GM12878,B Lymphocyte,Blood,1,TARDBP
+63977|ZNF512,0.0013202402245973616,Homo sapiens,ZNF512,,K562,Erythroblast,Bone Marrow,1,ZNF512
+44387|PPARD,0.0013417854620693893,Homo sapiens,PPARD,tf,None,Endothelial Cell,Umbilical Vein,0,PPARD
+53338|NELFE,0.0013622071059404262,Homo sapiens,NELFE,not sure,H9,Embryonic Stem Cell,Embryo,0,NELFE
+50379|EZH2,0.0014394601258409813,Homo sapiens,EZH2,cr,None,Proerythroblast,Fetal Liver,1,EZH2
+38575|HSF2,0.0014413481753722695,Homo sapiens,HSF2,tf,K562,Erythroblast,Bone Marrow,0,HSF2
+48609|AGO1,0.001603247226852561,Homo sapiens,AGO1,other,None,Epithelium,None,0,AGO1
+77457|SON,0.0016226851721822034,Homo sapiens,SON,,K562,Leukemia,None,1,SON
+47593|KLF5,0.0016322439508813743,Homo sapiens,KLF5,tf,YCC3,Epithelium,None,1,KLF5
+52054|HJURP,0.001640430161633149,Homo sapiens,HJURP,predicted chromatin regulator,SW480,None,Colon,0,HJURP
+77036|ZNF789,0.0016419817080161369,Homo sapiens,ZNF789,other,293T,None,None,1,ZNF789
+65207|MZF1,0.0016463403681557956,Homo sapiens,MZF1,tf,HEK293,Epithelium,Embryonic Kidney,1,MZF1
+38589|E2F7,0.0017009426735284355,Homo sapiens,E2F7,tf,IMR90,Fibroblast,Lung,1,E2F7
+77097|ZNF540,0.0017224317239363995,Homo sapiens,ZNF540,tf,293T,None,None,1,ZNF540
+63038|ZNF121,0.0018317508241604203,Homo sapiens,ZNF121,,HEK293,Epithelium,Embryonic Kidney,1,ZNF121
+38759|ETV5,0.0018505101461984196,Homo sapiens,ETV5,tf,LoVo,None,Colon,1,ETV5
+47273|KDM5B,0.0018767793527921445,Homo sapiens,KDM5B,cr,T47D,Epithelium,Mammary Gland,1,KDM5B
+76282|EHF,0.0019081086413051728,Homo sapiens,EHF,tf,None,Epithelium,None,1,EHF
+64839|NONO,0.001923477063062352,Homo sapiens,NONO,,MCF-7,Epithelium,Breast,1,NONO
+63176|ETV1,0.0020071089039229283,Homo sapiens,ETV1,tf,K562,Erythroblast,Bone Marrow,1,ETV1
+64313|ZNF664,0.0021085445523577,Homo sapiens,ZNF664,,HEK293,Epithelium,Embryonic Kidney,1,ZNF664
+37185|IRF5,0.002160033140378083,Homo sapiens,IRF5,tf,None,Monocyte,Blood,1,IRF5
+65165|ZNF449,0.002166416334677504,Homo sapiens,ZNF449,,HEK293,Epithelium,Embryonic Kidney,1,ZNF449
+63015|TSHZ1,0.002283695030674872,Homo sapiens,TSHZ1,tf,HEK293,Epithelium,Embryonic Kidney,1,TSHZ1
+41756|ZMYND11,0.0022891361157344105,Homo sapiens,ZMYND11,predicted chromatin regulator,U2OS,None,Bone,1,ZMYND11
+77184|ZKSCAN3,0.0023067350037254317,Homo sapiens,ZKSCAN3,tf,293T,None,None,1,ZKSCAN3
+59413|MBD3,0.002323300134578297,Homo sapiens,MBD3,cr,MDA-MB-231,Epithelium,Breast,1,MBD3
+62652|RAD51,0.00236329532504157,Homo sapiens,RAD51,predicted chromatin regulator,HepG2,Epithelium,Liver,1,RAD51
+65040|DNMT1,0.0023639098769833227,Homo sapiens,DNMT1,cr,K562,Erythroblast,Bone Marrow,1,DNMT1
+77098|ZNF534,0.0023778024332654444,Homo sapiens,ZNF534,tf,293T,None,None,1,ZNF534
+42737|NFAT5,0.002395118451135297,Homo sapiens,NFAT5,tf,LoVo,None,Colon,0,NFAT5
+74687|GRHL3,0.0024011715596220762,Homo sapiens,GRHL3,predicted transcription factor,NHEK,Keratinocyte,Skin,1,GRHL3
+74566|CHD1,0.002537309393229161,Homo sapiens,CHD1,predicted chromatin regulator,None,None,Prostate,1,CHD1
+58809|MAF,0.00256545597910392,Homo sapiens,MAF,tf,None,Th2,None,1,MAF
+73979|ZFP57,0.0026058871541595717,Homo sapiens,ZFP57,tf,293T,None,None,1,ZFP57
+43825|TERF1,0.0026259612787259768,Homo sapiens,TERF1,predicted chromatin regulator,LCL,Lymphoblastoid,Blood,1,TERF1
+55660|NR0B2,0.0026288754417913875,Homo sapiens,NR0B2,tf,HCT-116,None,Colon,1,NR0B2
+63640|ZNF140,0.0026773339311999323,Homo sapiens,ZNF140,,HEK293,Epithelium,Embryonic Kidney,1,ZNF140
+4127|HDAC6,0.0027588830269268433,Homo sapiens,HDAC6,cr,None,T Lymphocyte,Blood,0,HDAC6
+70175|DNMT3A,0.002768611845989572,Homo sapiens,DNMT3A,cr,None,Keratinocyte,Foreskin,1,DNMT3A
+65164|ZNF770,0.002787255179735891,Homo sapiens,ZNF770,,HEK293,Epithelium,Embryonic Kidney,1,ZNF770
+56126|APOBEC3B,0.0028038047919079394,Homo sapiens,APOBEC3B,other,MCF-7,Epithelium,Breast,1,APOBEC3B
+65192|ZBTB6,0.0028474214529013073,Homo sapiens,ZBTB6,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB6
+5365|SMAD2,0.0031031033751704323,Homo sapiens,SMAD2,predicted transcription factor,H9,Embryonic Stem Cell,Embryo,1,SMAD2
+63679|ZNF423,0.0031060301990983572,Homo sapiens,ZNF423,,HEK293,Epithelium,Embryonic Kidney,1,ZNF423
+44357|ERCC6,0.003106817632720912,Homo sapiens,ERCC6,predicted chromatin regulator,None,Fibroblast,None,1,ERCC6
+72947|GATA4,0.003116128851073855,Homo sapiens,GATA4,tf,None,Cardiomyocyte,None,1,GATA4
+55771|CTCFL,0.003228673904889568,Homo sapiens,CTCFL,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,CTCFL
+56666|HOXB13,0.003229063329278045,Homo sapiens,HOXB13,tf,LHSAR,Epithelium,Prostate,1,HOXB13
+54630|NCAPG2,0.0032342469265012608,Homo sapiens,NCAPG2,predicted chromatin regulator,MCF-7,Epithelium,Breast,0,NCAPG2
+5517|ARNT,0.003247847101079451,Homo sapiens,ARNT,predicted transcription factor,786-O,Epithelium,Kidney,1,ARNT
+63737|ZNF654,0.0033540376500194122,Homo sapiens,ZNF654,,HEK293,Epithelium,Embryonic Kidney,1,ZNF654
+45653|NR2C2,0.003384079193760677,Homo sapiens,NR2C2,tf,GM12878,B Lymphocyte,Blood,1,NR2C2
+62762|PKNOX1,0.003443867033472665,Homo sapiens,PKNOX1,tf,K562,Erythroblast,Bone Marrow,1,PKNOX1
+65216|ZNF563,0.0034613877345493343,Homo sapiens,ZNF563,,HEK293,Epithelium,Embryonic Kidney,1,ZNF563
+62568|ZNF592,0.0035109824225993823,Homo sapiens,ZNF592,,MCF-7,Epithelium,Breast,1,ZNF592
+62672|HES1,0.0035268205589893296,Homo sapiens,HES1,tf,K562,Erythroblast,Bone Marrow,1,HES1
+45901|GTF3C2,0.003589894629722613,Homo sapiens,GTF3C2,tf,K562,Erythroblast,Bone Marrow,1,GTF3C2
+32852|HOTAIR,0.003732068735558743,Homo sapiens,HOTAIR,other,MDA-231,Epithelium,Mammary Gland,1,HOTAIR
+49240|ELK4,0.003772725981121712,Homo sapiens,ELK4,tf,DU145,Epithelium,Prostate,1,ELK4
+53399|CHD8,0.0038860657151259326,Homo sapiens,CHD8,cr,T47D,Epithelium,Mammary Gland,1,CHD8
+43739|CDK7,0.00395996971985581,Homo sapiens,CDK7,predicted transcription factor,MM1.S,B Lymphocyte,Blood,1,CDK7
+53653|CTNNB1,0.003965344841961549,Homo sapiens,CTNNB1,tf,None,Embryonic Stem Cell,None,1,CTNNB1
+46297|E2F6,0.004220581827454074,Homo sapiens,E2F6,tf,K562,Erythroblast,Bone Marrow,1,E2F6
+62487|ZNF202,0.0044418912156475076,Homo sapiens,ZNF202,,HEK293,Epithelium,Embryonic Kidney,1,ZNF202
+44056|ARRB1,0.004467072332049384,Homo sapiens,ARRB1,tf,A549,Epithelium,Lung,0,ARRB1
+64879|ZBTB1,0.004467399105655655,Homo sapiens,ZBTB1,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB1
+32823|DNMT3B,0.004520654590235206,Homo sapiens,DNMT3B,cr,NCCIT,None,Embryo,0,DNMT3B
+73943|ZNF547,0.004563495123606329,Homo sapiens,ZNF547,,293T,None,None,1,ZNF547
+48356|PCGF2,0.004644044289693936,Homo sapiens,PCGF2,cr,None,Fibroblast,None,1,PCGF2
+72120|SMARCC1,0.004749962533688378,Homo sapiens,SMARCC1,cr,BT-16,None,Brain,1,SMARCC1
+65019|ZNF18,0.004820154493758287,Homo sapiens,ZNF18,,HEK293,Epithelium,Embryonic Kidney,1,ZNF18
+77134|ZNF33B,0.004860131096589703,Homo sapiens,ZNF33B,tf,293T,None,None,0,ZNF33B
+58186|BANF1,0.004882610048112548,Homo sapiens,BANF1,other,None,Keratinocyte,None,1,BANF1
+64060|CSDE1,0.004887538611330718,Homo sapiens,CSDE1,,K562,Erythroblast,Bone Marrow,1,CSDE1
+65163|ZNF667,0.00495340783435367,Homo sapiens,ZNF667,,HEK293,Epithelium,Embryonic Kidney,1,ZNF667
+74052|NKX2-1,0.004975057280280166,Homo sapiens,NKX2-1,tf,A549,Epithelium,Lung,1,NKX2-1
+56849|KRAB,0.005081740678001159,Homo sapiens,KRAB,other,K562,Erythroblast,Bone Marrow,1,KRAB
+50112|MAFB,0.005249555087637857,Homo sapiens,MAFB,tf,None,Keratinocyte,Foreskin,1,MAFB
+50176|HIRA,0.0052980754686545685,Homo sapiens,HIRA,predicted transcription factor,IMR90,Fibroblast,Lung,1,HIRA
+64978|WT1,0.0055968419403684645,Homo sapiens,WT1,tf,HEK293,Epithelium,Embryonic Kidney,1,WT1
+65214|GLIS1,0.005956082233120761,Homo sapiens,GLIS1,tf,HEK293,Epithelium,Embryonic Kidney,1,GLIS1
+42723|HOXB4,0.005988315427263122,Homo sapiens,HOXB4,tf,LoVo,None,Colon,0,HOXB4
+41828|JARID2,0.0059939218353861285,Homo sapiens,JARID2,cr,None,iPSC,None,1,JARID2
+65108|OSR2,0.006013158283995199,Homo sapiens,OSR2,,HEK293,Epithelium,Embryonic Kidney,1,OSR2
+64674|ZNF707,0.006141835393013502,Homo sapiens,ZNF707,,HEK293,Epithelium,Embryonic Kidney,1,ZNF707
+77537|REL,0.006155256215719718,Homo sapiens,REL,tf,GM12878,Lymphoblastoid,None,1,REL
+63895|NFE2L1,0.006156329340656396,Homo sapiens,NFE2L1,tf,K562,Erythroblast,Bone Marrow,1,NFE2L1
+34004|LMNB1,0.0062165582944814545,Homo sapiens,LMNB1,not sure,IMR90,Fibroblast,Lung,0,LMNB1
+42696|MYF6,0.006370971859108334,Homo sapiens,MYF6,tf,LoVo,None,Colon,1,MYF6
+38084|SSRP1,0.0064666278134364215,Homo sapiens,SSRP1,cr,HT1080,None,Connective Tissue,1,SSRP1
+39347|USP49,0.006472837611446529,Homo sapiens,USP49,predicted chromatin regulator,HCT-116,None,Colon,1,USP49
+77173|ZNF141,0.00663306093319059,Homo sapiens,ZNF141,tf,293T,None,None,1,ZNF141
+9237|CBX3,0.006644130745191393,Homo sapiens,CBX3,cr,HCT-116,None,Colon,1,CBX3
+64547|HNF1A,0.006663275998723396,Homo sapiens,HNF1A,tf,HepG2,Epithelium,Liver,1,HNF1A
+45893|RFX5,0.006845861779355827,Homo sapiens,RFX5,tf,K562,Erythroblast,Bone Marrow,1,RFX5
+74485|PROX1,0.006867198920448485,Homo sapiens,PROX1,tf,None,Endothelial Cell,Umbilical Vein,1,PROX1
+74432|TFAP4,0.006926223299460916,Homo sapiens,TFAP4,,SNU175,Colorectal cancer cell line,None,1,TFAP4
+77170|ZNF169,0.006943121928765578,Homo sapiens,ZNF169,tf,293T,None,None,1,ZNF169
+1143|ELL2,0.007144233666472245,Homo sapiens,ELL2,predicted chromatin regulator,HCT-116,None,Colon,1,ELL2
+33220|NR5A2,0.007155694769725147,Homo sapiens,NR5A2,tf,MCF-7,Epithelium,Breast,1,NR5A2
+43084|7SK,0.007500003889937733,Homo sapiens,7SK,other,HEK293T,Epithelium,Embryonic Kidney,0,7SK
+65076|ZNF382,0.007593540321105364,Homo sapiens,ZNF382,,HEK293,Epithelium,Embryonic Kidney,1,ZNF382
+75838|MYOG,0.007598851990000419,Homo sapiens,MYOG,tf,Rh4,rhabdomyosarcoma,None,1,MYOG
+64317|ETV4,0.007663032073662855,Homo sapiens,ETV4,tf,HepG2,Epithelium,Liver,1,ETV4
+74119|OLFM2,0.007783076888476819,Homo sapiens,OLFM2,other,MCF7-LTED,None,None,1,OLFM2
+38721|CREB3L4,0.008199283184661758,Homo sapiens,CREB3L4,tf,LoVo,None,Colon,1,CREB3L4
+64414|HMBOX1,0.008212859577320748,Homo sapiens,HMBOX1,,K562,Erythroblast,Bone Marrow,1,HMBOX1
+69514|INO80,0.008383266694112101,Homo sapiens,INO80,predicted chromatin regulator,None,Melanocyte,None,1,INO80
+54624|NCAPG,0.008392806155394955,Homo sapiens,NCAPG,predicted chromatin regulator,MCF-7,Epithelium,Breast,0,NCAPG
+65100|ZNF669,0.00839624872592504,Homo sapiens,ZNF669,,HEK293,Epithelium,Embryonic Kidney,1,ZNF669
+76849|EBF3,0.008397421473512674,Homo sapiens,EBF3,tf,SK-N-SH,Neuroblastoma cell,Brain,1,EBF3
+8801|SIRT6,0.009019764757578685,Homo sapiens,SIRT6,cr,K562,Erythroblast,Bone Marrow,1,SIRT6
+73987|CD34,0.009159824188297245,Homo sapiens,CD34,other,None,None,Thymus,1,CD34
+76885|TERT,0.009279601674920352,Homo sapiens,TERT,other,P493,None,None,1,TERT
+65121|ZBTB26,0.009288654036394131,Homo sapiens,ZBTB26,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB26
+2279|E2F1,0.009294716851915623,Homo sapiens,E2F1,tf,MCF-7,Epithelium,Breast,1,E2F1
+56132|H2AFX,0.009624844277503932,Homo sapiens,H2AFX,predicted chromatin regulator,MCF-7,Epithelium,Breast,1,H2AFX
+50897|MITF,0.009781051294453384,Homo sapiens,MITF,tf,6540 cells,Epithelium,None,1,MITF
+63580|ZNF239,0.00982401005736282,Homo sapiens,ZNF239,,HEK293,Epithelium,Embryonic Kidney,1,ZNF239
+38787|TBX3,0.009854032631393018,Homo sapiens,TBX3,tf,LoVo,None,Colon,0,TBX3
+62913|FOXK2,0.00993114706122458,Homo sapiens,FOXK2,predicted transcription factor,HepG2,Epithelium,Liver,1,FOXK2
+50896|OTX2,0.010119969455882859,Homo sapiens,OTX2,tf,6540 cells,Epithelium,None,1,OTX2
+77049|ZNF74,0.010190709384180732,Homo sapiens,ZNF74,tf,293T,None,None,0,ZNF74
+65072|KLF15,0.010430253819856357,Homo sapiens,KLF15,tf,HEK293,Epithelium,Embryonic Kidney,1,KLF15
+63554|MIER1,0.010582659771879712,Homo sapiens,MIER1,,K562,Erythroblast,Bone Marrow,1,MIER1
+63133|PBX2,0.010655494127192529,Homo sapiens,PBX2,tf,K562,Erythroblast,Bone Marrow,1,PBX2
+71021|CLOCK,0.010682097203274772,Homo sapiens,CLOCK,tf,U2OS,Osteosarcoma cell,None,1,CLOCK
+45633|MXI1,0.010782913136529177,Homo sapiens,MXI1,tf,GM12878,B Lymphocyte,Blood,1,MXI1
+65129|ZNF341,0.011056968330837582,Homo sapiens,ZNF341,,HEK293,Epithelium,Embryonic Kidney,1,ZNF341
+77117|ZNF445,0.0111110996652794,Homo sapiens,ZNF445,tf,293T,None,None,1,ZNF445
+64714|ZNF800,0.011121214733867294,Homo sapiens,ZNF800,,HEK293,Epithelium,Embryonic Kidney,1,ZNF800
+45978|ZNF217,0.011252305258841536,Homo sapiens,ZNF217,predicted transcription factor,MCF-7,Epithelium,Breast,1,ZNF217
+38678|HOXA13,0.011370235110536331,Homo sapiens,HOXA13,tf,LoVo,None,Colon,1,HOXA13
+38816|IRX3,0.011906106334709048,Homo sapiens,IRX3,tf,LoVo,None,Colon,0,IRX3
+46121|PBX3,0.012186289704989086,Homo sapiens,PBX3,tf,GM12878,B Lymphocyte,Blood,1,PBX3
+62558|PLRG1,0.012213367148073898,Homo sapiens,PLRG1,,HepG2,Epithelium,Liver,1,PLRG1
+64370|MYNN,0.012284092166098142,Homo sapiens,MYNN,tf,K562,Erythroblast,Bone Marrow,1,MYNN
+46112|ATF2,0.012344637230595208,Homo sapiens,ATF2,predicted transcription factor,GM12878,B Lymphocyte,Blood,1,ATF2
+50378|EZH1,0.012434032931941813,Homo sapiens,EZH1,cr,None,Proerythroblast,Fetal Liver,1,EZH1
+38680|JDP2,0.01244443056992963,Homo sapiens,JDP2,tf,LoVo,None,Colon,0,JDP2
+46279|USF1,0.012609589024458369,Homo sapiens,USF1,tf,K562,Erythroblast,Bone Marrow,1,USF1
+2109|POLR3A,0.01268306757368808,Homo sapiens,POLR3A,tf,K562,Erythroblast,Bone Marrow,1,POLR3A
+45896|POLR3G,0.01268306757368808,Homo sapiens,POLR3G,tf,K562,Erythroblast,Bone Marrow,1,POLR3G
+43558|CBX8,0.01279776997823985,Homo sapiens,CBX8,cr,None,Epithelium,Mammary Gland,1,CBX8
+77128|ZNF425,0.01294959077813496,Homo sapiens,ZNF425,other,293T,None,None,1,ZNF425
+74685|NFIL3,0.013022218369200613,Homo sapiens,NFIL3,tf,HepG2,Epithelium,Liver,1,NFIL3
+63357|ZFP41,0.013039963929108844,Homo sapiens,ZFP41,,HEK293,Epithelium,Embryonic Kidney,1,ZFP41
+5662|POLR2M,0.013205448913870509,Homo sapiens,POLR2M,tf,IMR90,Fibroblast,Lung,1,POLR2M
+74116|RUNX2,0.013643535875668505,Homo sapiens,RUNX2,tf,MCF-7,None,None,1,RUNX2
+43050|BRD3,0.01377623326314313,Homo sapiens,BRD3,predicted chromatin regulator,MM1.S,B Lymphocyte,Blood,1,BRD3
+63592|TCF7,0.013878888989782713,Homo sapiens,TCF7,tf,HepG2,Epithelium,Liver,1,TCF7
+62957|SREBF1,0.013879331687140796,Homo sapiens,SREBF1,tf,MCF-7,Epithelium,Breast,1,SREBF1
+64165|ELK1,0.0139390124411651,Homo sapiens,ELK1,tf,IMR90,Fibroblast,Lung,0,ELK1
+64420|PRDM12,0.013958791932353656,Homo sapiens,PRDM12,,HEK293,Epithelium,Embryonic Kidney,1,PRDM12
+45921|BRF2,0.01424428038134199,Homo sapiens,BRF2,tf,K562,Erythroblast,Bone Marrow,0,BRF2
+76518|ZBTB16,0.014293711455637763,Homo sapiens,ZBTB16,tf,None,Stromal Cell,None,1,ZBTB16
+77533|H2AK119ub,0.015007382717098788,Homo sapiens,H2AK119ub,,None,Fibroblast,None,1,H2AK119ub
+52218|EBNA3A,0.015007382717098788,Homo sapiens,EBNA3A,other,HEK293T,Epithelium,Embryonic Kidney,0,EBNA3A
+65130|ZFP64,0.015007382717098788,Homo sapiens,ZFP64,,HEK293,Epithelium,Embryonic Kidney,0,ZFP64
+46134|FOXM1,0.015043507085751766,Homo sapiens,FOXM1,tf,GM12878,B Lymphocyte,Blood,1,FOXM1
+42873|TOE1,0.015068498412854509,Homo sapiens,TOE1,not sure,LoVo,None,Colon,0,TOE1
+50008|SCML2,0.015068498412854509,Homo sapiens,SCML2,tf,293T-Rex,None,None,0,SCML2
+42817|CDX1,0.015068498412854509,Homo sapiens,CDX1,tf,LoVo,None,Colon,0,CDX1
+42875|WHSC1,0.015068498412854509,Homo sapiens,WHSC1,cr,LoVo,None,Colon,0,WHSC1
+38776|TFDP2,0.015068498412854509,Homo sapiens,TFDP2,tf,LoVo,None,Colon,0,TFDP2
+40328|SIRT3,0.015068498412854509,Homo sapiens,SIRT3,cr,U2OS,None,Bone,0,SIRT3
+52207|IL1RN,0.015068498412854509,Homo sapiens,IL1RN,other,HEK293T,Epithelium,Embryonic Kidney,0,IL1RN
+63719|ZC3H8,0.015070157775948813,Homo sapiens,ZC3H8,tf,K562,Erythroblast,Bone Marrow,1,ZC3H8
+36075|MYOD1,0.01510126337613286,Homo sapiens,MYOD1,tf,None,Myoblast,None,1,MYOD1
+37366|FOXA2,0.015244488932825963,Homo sapiens,FOXA2,tf,A549,Epithelium,Lung,1,FOXA2
+33865|SMARCB1,0.016234271201702528,Homo sapiens,SMARCB1,cr,NCCIT,None,Embryo,1,SMARCB1
+77066|ZNF671,0.016253455813619408,Homo sapiens,ZNF671,tf,293T,None,None,1,ZNF671
+43557|CBX7,0.016284448741105368,Homo sapiens,CBX7,cr,None,Epithelium,Mammary Gland,1,CBX7
+64322|ZNF362,0.01641368356828909,Homo sapiens,ZNF362,,HEK293,Epithelium,Embryonic Kidney,1,ZNF362
+45961|UBTF,0.0164775460974606,Homo sapiens,UBTF,tf,K562,Erythroblast,Bone Marrow,1,UBTF
+71925|GTF2B,0.01657784498372034,Homo sapiens,GTF2B,tf,K562,None,Haematopoietic and lymphoid,1,GTF2B
+45871|ATF1,0.01706657100104581,Homo sapiens,ATF1,tf,K562,Erythroblast,Bone Marrow,1,ATF1
+62995|TRIM25,0.017471111903007562,Homo sapiens,TRIM25,,K562,Erythroblast,Bone Marrow,1,TRIM25
+45626|NFYA,0.01750010483249174,Homo sapiens,NFYA,tf,GM12878,B Lymphocyte,Blood,1,NFYA
+62509|ZEB2,0.017566577074075863,Homo sapiens,ZEB2,,K562,Erythroblast,Bone Marrow,1,ZEB2
+51360|PSIP1,0.017773295675479226,Homo sapiens,PSIP1,predicted transcription factor,None,T Lymphocyte,None,1,PSIP1
+65110|SP4,0.01841913567277792,Homo sapiens,SP4,tf,HEK293,Epithelium,Embryonic Kidney,1,SP4
+53493|SOX9,0.018444263560353905,Homo sapiens,SOX9,tf,HT29,Epithelium,Colon,1,SOX9
+62639|RNF2,0.018555326984121923,Homo sapiens,RNF2,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,RNF2
+65139|ZBTB42,0.01858275540949305,Homo sapiens,ZBTB42,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB42
+63525|ZFP2,0.018605824076957336,Homo sapiens,ZFP2,,HEK293,Epithelium,Embryonic Kidney,1,ZFP2
+73941|ZNF549,0.018756797271070144,Homo sapiens,ZNF549,,293T,None,None,1,ZNF549
+56010|CDK12,0.018884806332478625,Homo sapiens,CDK12,tf,Jurkat,T Lymphocyte,Blood,1,CDK12
+72942|TBX5,0.01897998164528925,Homo sapiens,TBX5,tf,None,Cardiomyocyte,None,1,TBX5
+77100|ZNF529,0.01902459159176073,Homo sapiens,ZNF529,tf,293T,None,None,1,ZNF529
+64454|AEBP2,0.019082855933127002,Homo sapiens,AEBP2,tf,HEK293,Epithelium,Embryonic Kidney,1,AEBP2
+45931|BRF1,0.019441031907613645,Homo sapiens,BRF1,tf,K562,Erythroblast,Bone Marrow,0,BRF1
+38835|DLX6,0.019452529897274036,Homo sapiens,DLX6,tf,LoVo,None,Colon,0,DLX6
+62862|ZNF584,0.019872075925158602,Homo sapiens,ZNF584,,K562,Erythroblast,Bone Marrow,1,ZNF584
+73975|ZNF12,0.019956378428410332,Homo sapiens,ZNF12,predicted transcription factor,293T,None,None,1,ZNF12
+58467|ARID2,0.0201498757947828,Homo sapiens,ARID2,predicted transcription factor,HepG2,Epithelium,Liver,0,ARID2
+45805|CEBPZ,0.020234517545754185,Homo sapiens,CEBPZ,tf,HepG2,Epithelium,Liver,1,CEBPZ
+40348|CHD5,0.020377303639924613,Homo sapiens,CHD5,cr,SH-SY5Y,None,Bone Marrow,1,CHD5
+73971|ZNF197,0.020549865640227902,Homo sapiens,ZNF197,,293T,None,None,1,ZNF197
+77110|ZNF483,0.020701453081671845,Homo sapiens,ZNF483,tf,293T,None,None,1,ZNF483
+64872|ZBTB49,0.021182919160602925,Homo sapiens,ZBTB49,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB49
+53472|SVIL,0.02121716119229926,Homo sapiens,SVIL,other,SH-SY5Y,None,Bone Marrow,1,SVIL
+65137|ZBTB18,0.022151290355957292,Homo sapiens,ZBTB18,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB18
+62713|ZNF175,0.022711001055429208,Homo sapiens,ZNF175,,HEK293,Epithelium,Embryonic Kidney,1,ZNF175
+42767|ID2,0.023588603925586524,Homo sapiens,ID2,tf,LoVo,None,Colon,0,ID2
+73755|FOXD3,0.023612586524920827,Homo sapiens,FOXD3,tf,A549,Epithelium,Lung,0,FOXD3
+55661|LEO1,0.023719979383404383,Homo sapiens,LEO1,predicted chromatin regulator,HCT-116,None,Colon,1,LEO1
+64201|ZNF792,0.02392185711054425,Homo sapiens,ZNF792,,HEK293,Epithelium,Embryonic Kidney,1,ZNF792
+64311|PRDM2,0.02408137080904575,Homo sapiens,PRDM2,,HEK293,Epithelium,Embryonic Kidney,1,PRDM2
+54635|HECTD1,0.02419447858009168,Homo sapiens,HECTD1,predicted chromatin regulator,MCF-7,Epithelium,Breast,0,HECTD1
+54240|PGR,0.02429865201033852,Homo sapiens,PGR,tf,None,Stromal Cell,Endometrium,1,PGR
+41724|TFAM,0.02433410649839808,Homo sapiens,TFAM,tf,HeLa,Epithelium,Cervix,1,TFAM
+77183|ZKSCAN5,0.024662978999175782,Homo sapiens,ZKSCAN5,tf,293T,None,None,1,ZKSCAN5
+63455|GATAD2B,0.026707627330193013,Homo sapiens,GATAD2B,,MCF-7,Epithelium,Breast,1,GATAD2B
+71760|NANOG,0.02686992716040116,Homo sapiens,NANOG,tf,LNCaP,Epithelium,Prostate,1,NANOG
+75571|HAP1,0.02689368892561573,Homo sapiens,HAP1,other,None,None,None,1,HAP1
+64307|ZNF837,0.027031188116552102,Homo sapiens,ZNF837,,HEK293,Epithelium,Embryonic Kidney,1,ZNF837
+64874|IRF9,0.027050629203137264,Homo sapiens,IRF9,tf,K562,Erythroblast,Bone Marrow,1,IRF9
+64887|NCOA1,0.027489717452630544,Homo sapiens,NCOA1,cr,K562,Erythroblast,Bone Marrow,1,NCOA1
+77166|ZNF181,0.027735510506402498,Homo sapiens,ZNF181,tf,293T,None,None,0,ZNF181
+62637|KLF9,0.02787929432038149,Homo sapiens,KLF9,tf,HEK293,Epithelium,Embryonic Kidney,1,KLF9
+45895|CCNT2,0.02789538894130093,Homo sapiens,CCNT2,tf,K562,Erythroblast,Bone Marrow,1,CCNT2
+45648|ZZZ3,0.028164514725916294,Homo sapiens,ZZZ3,predicted transcription factor,GM12878,B Lymphocyte,Blood,1,ZZZ3
+65119|PATZ1,0.028177310231799983,Homo sapiens,PATZ1,tf,HEK293,Epithelium,Embryonic Kidney,1,PATZ1
+280|BRD7,0.028602980270575774,Homo sapiens,BRD7,tf,BJ,Fibroblast,Skin,1,BRD7
+65211|ZFP28,0.028792787672632124,Homo sapiens,ZFP28,,HEK293,Epithelium,Embryonic Kidney,1,ZFP28
+45609|IRF3,0.02890048990227773,Homo sapiens,IRF3,tf,GM12878,B Lymphocyte,Blood,1,IRF3
+62647|MCM5,0.029106630708310863,Homo sapiens,MCM5,,K562,Erythroblast,Bone Marrow,1,MCM5
+77106|ZNF492,0.029113872017894542,Homo sapiens,ZNF492,tf,293T,None,None,0,ZNF492
+53704|TAT,0.02915851006620305,Homo sapiens,TAT,not sure,Jurkat,T Lymphocyte,Blood,1,TAT
+62986|ZNF391,0.02956495265703912,Homo sapiens,ZNF391,,HEK293,Epithelium,Embryonic Kidney,1,ZNF391
+77176|ZNF132,0.029619132913151856,Homo sapiens,ZNF132,tf,293T,None,None,1,ZNF132
+77070|ZNF626,0.030129638777857036,Homo sapiens,ZNF626,other,293T,None,None,0,ZNF626
+49267|BMI1,0.03097262590338305,Homo sapiens,BMI1,cr,293T-Rex,None,None,1,BMI1
+64011|KLF7,0.031264812550752176,Homo sapiens,KLF7,,HEK293,Epithelium,Embryonic Kidney,1,KLF7
+65061|ZNF554,0.03133519068013263,Homo sapiens,ZNF554,,HEK293,Epithelium,Embryonic Kidney,1,ZNF554
+42707|ARNT2,0.03153935585076436,Homo sapiens,ARNT2,tf,LoVo,None,Colon,1,ARNT2
+63202|LARP7,0.031801141164448495,Homo sapiens,LARP7,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,LARP7
+46239|HNF4G,0.031958620567214394,Homo sapiens,HNF4G,predicted transcription factor,HepG2,Epithelium,Liver,1,HNF4G
+38638|ZFHX3,0.031975020969157344,Homo sapiens,ZFHX3,tf,LoVo,None,Colon,0,ZFHX3
+77191|ZFP14,0.0321106158950558,Homo sapiens,ZFP14,tf,293T,None,None,1,ZFP14
+5563|CARM1,0.0321818307354834,Homo sapiens,CARM1,cr,H3396,Epithelium,Mammary Gland,0,CARM1
+45742|KAT2B,0.032439537648076215,Homo sapiens,KAT2B,predicted chromatin regulator,HeLa-S3,Epithelium,Cervix,1,KAT2B
+71951|BANP,0.03252899393863964,Homo sapiens,BANP,tf,HCT-116,Human colorectal carcinoma,None,0,BANP
+64209|ZNF207,0.03306468831249166,Homo sapiens,ZNF207,,HepG2,Epithelium,Liver,1,ZNF207
+35049|SPDEF,0.033169467205212765,Homo sapiens,SPDEF,tf,MCF-7,Epithelium,Breast,0,SPDEF
+56281|BRD1,0.034018596507540105,Homo sapiens,BRD1,cr,HEK293T,Epithelium,Embryonic Kidney,0,BRD1
+58829|CD59,0.03436617231544085,Homo sapiens,CD59,other,Raji,B Lymphocyte,Blood,0,CD59
+63598|GFI1B,0.03438953647010376,Homo sapiens,GFI1B,predicted transcription factor,HEK293,Epithelium,Embryonic Kidney,1,GFI1B
+5754|POU5F1,0.034605295439209066,Homo sapiens,POU5F1,tf,H9,Embryonic Stem Cell,Embryo,1,POU5F1
+52434|WDR5,0.034962766236449894,Homo sapiens,WDR5,cr,HEK293,Epithelium,Embryonic Kidney,0,WDR5
+42783|SOX2,0.03541656947165809,Homo sapiens,SOX2,tf,LoVo,None,Colon,0,SOX2
+36814|TLE3,0.03554425280031091,Homo sapiens,TLE3,not sure,MCF-7,Epithelium,Breast,1,TLE3
+73966|ZNF257,0.0359008667733462,Homo sapiens,ZNF257,,293T,None,None,1,ZNF257
+45919|ZMIZ1,0.03597467274826853,Homo sapiens,ZMIZ1,not sure,K562,Erythroblast,Bone Marrow,1,ZMIZ1
+54139|ATF4,0.03611745506349126,Homo sapiens,ATF4,tf,None,Mesenchymal Stem Cell,None,1,ATF4
+65132|ZNF350,0.03628750826105829,Homo sapiens,ZNF350,,HEK293,Epithelium,Embryonic Kidney,1,ZNF350
+77109|ZNF484,0.03654777284379174,Homo sapiens,ZNF484,tf,293T,None,None,1,ZNF484
+55287|5MC,0.037068746407643856,Homo sapiens,5MC,other,BicR,Epithelium,Prostate,1,5MC
+65160|ZNF528,0.03720967281253632,Homo sapiens,ZNF528,,HEK293,Epithelium,Embryonic Kidney,1,ZNF528
+49012|CPSF3L,0.037965709420129466,Homo sapiens,CPSF3L,other,HeLa,Epithelium,Cervix,1,CPSF3L
+47739|LANA,0.038537659271678036,Homo sapiens,LANA,other,TIVE-LTC,T Lymphocyte,Blood,0,LANA
+1228|CCDC101,0.038833624338783485,Homo sapiens,CCDC101,cr,HeLa,Epithelium,Cervix,1,CCDC101
+49781|CHD7,0.03894164635429182,Homo sapiens,CHD7,cr,None,iPSC,None,1,CHD7
+77026|ZNF81,0.039372936170222965,Homo sapiens,ZNF81,tf,293T,None,None,1,ZNF81
+76472|CCNT1,0.039848566514842094,Homo sapiens,CCNT1,tf,LNCaP,Epithelium,Prostate,0,CCNT1
+69231|CENPT,0.03991784975674451,Homo sapiens,CENPT,other,HeLa,Epithelium,Cervix,1,CENPT
+42695|MTF1,0.040335607810532026,Homo sapiens,MTF1,cr,LoVo,None,Colon,0,MTF1
+77043|ZNF777,0.0406700640911072,Homo sapiens,ZNF777,tf,293T,None,None,1,ZNF777
+63395|ZNF488,0.04067198596561476,Homo sapiens,ZNF488,,HEK293,Epithelium,Embryonic Kidney,1,ZNF488
+63614|ZKSCAN1,0.040784926643227984,Homo sapiens,ZKSCAN1,tf,MCF-7,Epithelium,Breast,1,ZKSCAN1
+65101|GTF3A,0.04093360167368603,Homo sapiens,GTF3A,,HEK293,Epithelium,Embryonic Kidney,0,GTF3A
+1877|RBL2,0.04151669284952028,Homo sapiens,RBL2,both predicted transcription factor and chromatin regulator,IMR90,Fibroblast,Lung,1,RBL2
+76974|RPA1,0.04155748918749928,Homo sapiens,RPA1,other,HeLa,Epithelium,Cervix,0,RPA1
+65141|ZNF320,0.04228903078012918,Homo sapiens,ZNF320,,HEK293,Epithelium,Embryonic Kidney,1,ZNF320
+63773|ZNF264,0.04233513834050589,Homo sapiens,ZNF264,,HEK293,Epithelium,Embryonic Kidney,1,ZNF264
+43571|RING1,0.042462737778118695,Homo sapiens,RING1,cr,None,Fibroblast,Foreskin,1,RING1
+77264|DPF1,0.043416668684170434,Homo sapiens,DPF1,other,K562,Erythroblast,Bone Marrow,1,DPF1
+77076|ZNF614,0.04435869744267328,Homo sapiens,ZNF614,tf,293T,None,None,1,ZNF614
+62811|COPS2,0.045331894409768085,Homo sapiens,COPS2,,K562,Erythroblast,Bone Marrow,1,COPS2
+48127|MBD2,0.045408505053832315,Homo sapiens,MBD2,cr,MCF-7,Epithelium,Breast,1,MBD2
+64446|OVOL3,0.04566080663245719,Homo sapiens,OVOL3,,HEK293,Epithelium,Embryonic Kidney,1,OVOL3
+65136|ZNF184,0.04667555052119501,Homo sapiens,ZNF184,,HEK293,Epithelium,Embryonic Kidney,0,ZNF184
+52222|LMNA,0.04705712893325804,Homo sapiens,LMNA,not sure,HeLa,Epithelium,Cervix,1,LMNA
+39919|ICE1,0.04773244310236648,Homo sapiens,ICE1,other,HCT-116,None,Colon,1,ICE1
+77366|TIAM1,0.04827916715355158,Homo sapiens,TIAM1,other,SW480,Epithelium,Colon,1,TIAM1
+38796|ZFAT,0.048481718415829884,Homo sapiens,ZFAT,tf,LoVo,None,Colon,1,ZFAT
+63608|ZNF558,0.04905213290172773,Homo sapiens,ZNF558,,HEK293,Epithelium,Embryonic Kidney,1,ZNF558
+77086|ZNF566,0.04915165833657461,Homo sapiens,ZNF566,tf,293T,None,None,1,ZNF566
+59014|EP400,0.050078859831585776,Homo sapiens,EP400,cr,U2OS,None,Bone,0,EP400
+77095|ZNF548,0.05015866616085866,Homo sapiens,ZNF548,tf,293T,None,None,0,ZNF548
+65155|ZBTB48,0.05082675358794753,Homo sapiens,ZBTB48,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB48
+38807|ISL1,0.05211357665189655,Homo sapiens,ISL1,tf,LoVo,None,Colon,0,ISL1
+63007|ZNF8,0.05291888535078648,Homo sapiens,ZNF8,,HEK293,Epithelium,Embryonic Kidney,1,ZNF8
+64012|SCRT1,0.05322800897089506,Homo sapiens,SCRT1,,HEK293,Epithelium,Embryonic Kidney,1,SCRT1
+62680|CREB3,0.053475057285085226,Homo sapiens,CREB3,tf,K562,Erythroblast,Bone Marrow,1,CREB3
+76837|GCSAM,0.0537487514791855,Homo sapiens,GCSAM,other,HeLa,Epithelium,Cervix,1,GCSAM
+77178|ZNF114,0.05405828772918388,Homo sapiens,ZNF114,tf,293T,None,None,0,ZNF114
+77254|ZSCAN2,0.054274263981371945,Homo sapiens,ZSCAN2,tf,MCF-7,None,None,1,ZSCAN2
+8554|PCGF5,0.054684554509984135,Homo sapiens,PCGF5,predicted chromatin regulator,HEK293T,Epithelium,Embryonic Kidney,0,PCGF5
+47591|SOX4,0.054684554509984135,Homo sapiens,SOX4,tf,LN229,Glioblastoma cell,Brain,1,SOX4
+38649|EOMES,0.054830329353587816,Homo sapiens,EOMES,tf,LoVo,None,Colon,0,EOMES
+42860|PCF11,0.05497641118093263,Homo sapiens,PCF11,not sure,LoVo,None,Colon,0,PCF11
+42828|FOXJ2,0.05497641118093263,Homo sapiens,FOXJ2,tf,LoVo,None,Colon,0,FOXJ2
+45889|BDP1,0.055087774391378894,Homo sapiens,BDP1,tf,K562,Erythroblast,Bone Marrow,1,BDP1
+73936|ZNF641,0.05528372449503578,Homo sapiens,ZNF641,,293T,None,None,0,ZNF641
+77164|ZNF189,0.05535864579685839,Homo sapiens,ZNF189,other,293T,None,None,1,ZNF189
+38802|MEF2D,0.055435953480810866,Homo sapiens,MEF2D,tf,LoVo,None,Colon,0,MEF2D
+63459|MTA3,0.055456869770746264,Homo sapiens,MTA3,tf,MCF-7,Epithelium,Breast,1,MTA3
+46115|POU2F2,0.05577947966564945,Homo sapiens,POU2F2,tf,GM12878,B Lymphocyte,Blood,1,POU2F2
+57670|PCGF1,0.056079915453585136,Homo sapiens,PCGF1,cr,K562,Erythroblast,Bone Marrow,1,PCGF1
+62659|NBN,0.05678422114088265,Homo sapiens,NBN,tf,K562,Erythroblast,Bone Marrow,1,NBN
+51052|PIAS1,0.05742699900356081,Homo sapiens,PIAS1,other,VCaP,Epithelium,Prostate,1,PIAS1
+48598|CBX5,0.0575152063933696,Homo sapiens,CBX5,cr,MCF-7,Epithelium,Breast,1,CBX5
+45950|MAFF,0.05774933879515681,Homo sapiens,MAFF,tf,K562,Erythroblast,Bone Marrow,1,MAFF
+35703|UBE2I,0.057756048896577976,Homo sapiens,UBE2I,other,WI-38,Fibroblast,Lung,0,UBE2I
+76965|CNOT3,0.05789740038333016,Homo sapiens,CNOT3,tf,None,None,Snap-frozen tissue,1,CNOT3
+38815|MXD1,0.05805108110940031,Homo sapiens,MXD1,tf,LoVo,None,Colon,0,MXD1
+76665|PAX8,0.058348496716279376,Homo sapiens,PAX8,tf,KURAMOCHI,None,None,0,PAX8
+38783|SNAI1,0.05861496987384044,Homo sapiens,SNAI1,tf,LoVo,None,Colon,0,SNAI1
+63424|ZFP69B,0.05881252232384662,Homo sapiens,ZFP69B,,HEK293,Epithelium,Embryonic Kidney,1,ZFP69B
+58061|ZNF165,0.058837759470359074,Homo sapiens,ZNF165,tf,WHIM12,Epithelium,Breast,0,ZNF165
+38788|EMX1,0.058882385185848825,Homo sapiens,EMX1,tf,LoVo,None,Colon,0,EMX1
+49200|PDX1,0.05911972324357341,Homo sapiens,PDX1,tf,None,Embryonic Stem Cell,Embryo,1,PDX1
+64604|FEZF1,0.05972030628401063,Homo sapiens,FEZF1,,HEK293,Epithelium,Embryonic Kidney,1,FEZF1
+77155|ZNF248,0.060064382561151874,Homo sapiens,ZNF248,tf,293T,None,None,1,ZNF248
+1230|GTF3C1,0.060580125335750176,Homo sapiens,GTF3C1,tf,HeLa,Epithelium,Cervix,0,GTF3C1
+77113|ZNF468,0.06088226053593593,Homo sapiens,ZNF468,other,293T,None,None,1,ZNF468
+77114|ZNF460,0.061456696996581024,Homo sapiens,ZNF460,tf,293T,None,None,1,ZNF460
+55542|RAG1,0.061485940818760174,Homo sapiens,RAG1,cr,Ramos,Thymocyte,None,1,RAG1
+71279|KAT2A,0.061497722309599816,Homo sapiens,KAT2A,cr,BGC823,human gastric cancer cells,None,1,KAT2A
+45900|BACH1,0.06154689711509636,Homo sapiens,BACH1,tf,K562,Erythroblast,Bone Marrow,1,BACH1
+63117|ZNF83,0.062110988500562875,Homo sapiens,ZNF83,tf,K562,Erythroblast,Bone Marrow,1,ZNF83
+64291|ZBTB11,0.0621634129632947,Homo sapiens,ZBTB11,,K562,Erythroblast,Bone Marrow,1,ZBTB11
+63127|MNT,0.06281614762767714,Homo sapiens,MNT,tf,HepG2,Epithelium,Liver,1,MNT
+41307|ZFX,0.06504553690773343,Homo sapiens,ZFX,predicted transcription factor,NOMO-1,Myeloid Cell,None,1,ZFX
+63653|SP7,0.06536887604429452,Homo sapiens,SP7,,HEK293,Epithelium,Embryonic Kidney,1,SP7
+38661|CAMTA2,0.06585076860258943,Homo sapiens,CAMTA2,tf,LoVo,None,Colon,1,CAMTA2
+76520|BPTF,0.06600838617914179,Homo sapiens,BPTF,tf,None,Erythroid Cell,None,1,BPTF
+63599|DDX20,0.06691479226094499,Homo sapiens,DDX20,,K562,Erythroblast,Bone Marrow,1,DDX20
+73933|ZNF680,0.06745316577336861,Homo sapiens,ZNF680,,293T,None,None,1,ZNF680
+77130|ZNF398,0.06791400057964261,Homo sapiens,ZNF398,tf,293T,None,None,1,ZNF398
+77167|ZNF180,0.06986986586487133,Homo sapiens,ZNF180,tf,293T,None,None,1,ZNF180
+77055|ZNF714,0.07053543081290822,Homo sapiens,ZNF714,other,293T,None,None,1,ZNF714
+46333|FOXP2,0.07280118881658522,Homo sapiens,FOXP2,tf,PFSK-1,Neuron,Brain,1,FOXP2
+63611|ZKSCAN8,0.07283142234742325,Homo sapiens,ZKSCAN8,,K562,Erythroblast,Bone Marrow,1,ZKSCAN8
+77142|ZNF300,0.07287398687268418,Homo sapiens,ZNF300,other,293T,None,None,1,ZNF300
+73950|ZNF3,0.07333214007988602,Homo sapiens,ZNF3,tf,293T,None,None,1,ZNF3
+77051|ZNF737,0.07404093593979681,Homo sapiens,ZNF737,tf,293T,None,None,0,ZNF737
+38717|CREM,0.0747091677427523,Homo sapiens,CREM,tf,LoVo,None,Colon,1,CREM
+73339|MCM3,0.07521615029942035,Homo sapiens,MCM3,,None,None,None,1,MCM3
+64987|RFX1,0.07636572353665809,Homo sapiens,RFX1,tf,K562,Erythroblast,Bone Marrow,1,RFX1
+73090|RPA2,0.07673821981292575,Homo sapiens,RPA2,other,HeLa,Epithelium,Cervix,0,RPA2
+70927|SUPT5H,0.07769366714991302,Homo sapiens,SUPT5H,tf,BJAB,B Lymphocyte,None,1,SUPT5H
+77059|ZNF695,0.08287980432755454,Homo sapiens,ZNF695,tf,293T,None,None,1,ZNF695
+7527|HEY1,0.08323842900241024,Homo sapiens,HEY1,tf,K562,Erythroblast,Bone Marrow,1,HEY1
+51251|KDM1B,0.08426858201256321,Homo sapiens,KDM1B,cr,HepG2,Epithelium,Liver,0,KDM1B
+77143|ZNF28,0.08468082984889813,Homo sapiens,ZNF28,tf,293T,None,None,1,ZNF28
+64463|BCL11B,0.08480274494691875,Homo sapiens,BCL11B,,HEK293,Epithelium,Embryonic Kidney,1,BCL11B
+77065|ZNF674,0.08563104066503048,Homo sapiens,ZNF674,tf,293T,None,None,1,ZNF674
+36114|FANCD2,0.08761842150871046,Homo sapiens,FANCD2,predicted chromatin regulator,HEK293T,Epithelium,Embryonic Kidney,0,FANCD2
+65213|ZNF454,0.08783229305726309,Homo sapiens,ZNF454,,HEK293,Epithelium,Embryonic Kidney,0,ZNF454
+75164|KLF10,0.08886694148540669,Homo sapiens,KLF10,tf,A549,Epithelium,Lung,1,KLF10
+77028|ZNF805,0.08896907789304981,Homo sapiens,ZNF805,other,293T,None,None,1,ZNF805
+68802|OVOL2,0.08930792021151751,Homo sapiens,OVOL2,tf,HCE-T,Epithelium,Corneal Epithelium,0,OVOL2
+50899|LHX2,0.08955091518969878,Homo sapiens,LHX2,tf,6540 cells,Epithelium,None,1,LHX2
+73967|ZNF225,0.09025353367639456,Homo sapiens,ZNF225,other,293T,None,None,1,ZNF225
+64621|NRF1,0.09063055144881804,Homo sapiens,NRF1,tf,K562,Erythroblast,Bone Marrow,1,NRF1
+45897|ARID3A,0.0917901656107918,Homo sapiens,ARID3A,tf,K562,Erythroblast,Bone Marrow,1,ARID3A
+62525|ZNF2,0.0918917977142083,Homo sapiens,ZNF2,,HEK293,Epithelium,Embryonic Kidney,1,ZNF2
+65060|ZNF329,0.0930400305849049,Homo sapiens,ZNF329,,HEK293,Epithelium,Embryonic Kidney,1,ZNF329
+65085|ZNF134,0.0932324573031758,Homo sapiens,ZNF134,,HEK293,Epithelium,Embryonic Kidney,1,ZNF134
+47579|TTF1,0.09333977383032377,Homo sapiens,TTF1,tf,NCI-H441,Epithelium,Lung,1,TTF1
+38845|DBP,0.09334233514849503,Homo sapiens,DBP,tf,LoVo,None,Colon,0,DBP
+77168|ZNF17,0.09339892837370213,Homo sapiens,ZNF17,tf,293T,None,None,1,ZNF17
+63034|PRDM10,0.09366492008913252,Homo sapiens,PRDM10,,HEK293,Epithelium,Embryonic Kidney,1,PRDM10
+72432|GUCY1B3,0.09372466499524756,Homo sapiens,GUCY1B3,other,U87,glioma cancer cell line overexpressing sGC-beta1,None,1,GUCY1B3
+76421|MAML3,0.0939770915134307,Homo sapiens,MAML3,tf,SK-N-SH,Neuroblastoma cell,Brain,1,MAML3
+63808|HLF,0.09399024392733056,Homo sapiens,HLF,,HepG2,Epithelium,Liver,1,HLF
+1871|RB1,0.09435299757724393,Homo sapiens,RB1,tf,IMR90,Fibroblast,Lung,0,RB1
+38706|VEZF1,0.09481237738623777,Homo sapiens,VEZF1,tf,LoVo,None,Colon,1,VEZF1
+77057|ZNF701,0.09503258659055114,Homo sapiens,ZNF701,tf,293T,None,None,1,ZNF701
+77121|ZNF440,0.09516194804853056,Homo sapiens,ZNF440,tf,293T,None,None,1,ZNF440
+5888|LIN9,0.09560788642133687,Homo sapiens,LIN9,not sure,HeLa,Epithelium,Cervix,1,LIN9
+77094|ZNF550,0.09580561168931477,Homo sapiens,ZNF550,tf,293T,None,None,1,ZNF550
+77041|ZNF780A,0.09622063795020837,Homo sapiens,ZNF780A,tf,293T,None,None,1,ZNF780A
+63478|POLR2H,0.09949711610297013,Homo sapiens,POLR2H,,K562,Erythroblast,Bone Marrow,1,POLR2H
+65181|ZNF250,0.09984736819658152,Homo sapiens,ZNF250,tf,HEK293,Epithelium,Embryonic Kidney,1,ZNF250
+38792|MEIS3,0.1000234091132215,Homo sapiens,MEIS3,tf,LoVo,None,Colon,0,MEIS3
+63155|GABP,0.10041186162261888,Homo sapiens,GABP,,HepG2,Epithelium,Liver,1,GABP
+38694|E2F3,0.10251821890836604,Homo sapiens,E2F3,tf,LoVo,None,Colon,1,E2F3
+64093|CTBP1,0.10259859406142158,Homo sapiens,CTBP1,tf,MCF-7,Epithelium,Breast,1,CTBP1
+45381|CHD4,0.10286269051903796,Homo sapiens,CHD4,cr,K562,Erythroblast,Bone Marrow,0,CHD4
+8784|CHD3,0.10286269051903796,Homo sapiens,CHD3,cr,K562,Erythroblast,Bone Marrow,0,CHD3
+77177|ZNF124,0.1048455100787154,Homo sapiens,ZNF124,tf,293T,None,None,1,ZNF124
+63537|ZNF692,0.10581784032530306,Homo sapiens,ZNF692,,HEK293,Epithelium,Embryonic Kidney,1,ZNF692
+63363|C11orf30,0.10596329639480397,Homo sapiens,C11orf30,,K562,Erythroblast,Bone Marrow,1,C11orf30
+52549|SOX10,0.107197633595576,Homo sapiens,SOX10,tf,501-Mel,Melanoma Cell,None,1,SOX10
+70558|ZNF335,0.1079430360568412,Homo sapiens,ZNF335,tf,Jurkat,T Lymphocyte,Blood,1,ZNF335
+42820|DDIT3,0.10815447411738033,Homo sapiens,DDIT3,tf,LoVo,None,Colon,0,DDIT3
+38637|OTX1,0.10826029932246622,Homo sapiens,OTX1,tf,LoVo,None,Colon,0,OTX1
+54385|DKK1,0.10836621015232052,Homo sapiens,DKK1,not sure,DLD-1,Epithelium,Colon,0,DKK1
+42750|ATF7,0.1087176567941911,Homo sapiens,ATF7,tf,LoVo,None,Colon,0,ATF7
+43677|CDK2,0.10901537557079223,Homo sapiens,CDK2,not sure,T47D-MTVL,Epithelium,Mammary Gland,1,CDK2
+73412|SREBF2,0.10971303148524636,Homo sapiens,SREBF2,tf,PANC-1,None,None,1,SREBF2
+63112|HNRNPLL,0.11045185754566644,Homo sapiens,HNRNPLL,,HepG2,Epithelium,Liver,1,HNRNPLL
+34532|GCG,0.1104860189674438,Homo sapiens,GCG,not sure,HEK293T,Epithelium,Embryonic Kidney,0,GCG
+43678|PARP1,0.11094394069070274,Homo sapiens,PARP1,not sure,T47D-MTVL,Epithelium,Mammary Gland,0,PARP1
+65161|ZNF774,0.1114766818091416,Homo sapiens,ZNF774,,HEK293,Epithelium,Embryonic Kidney,0,ZNF774
+72609|HEXIM1,0.11159034021198094,Homo sapiens,HEXIM1,other,A375,Melanoma Cell,None,0,HEXIM1
+64495|ZNF781,0.11182237386904564,Homo sapiens,ZNF781,,HEK293,Epithelium,Embryonic Kidney,1,ZNF781
+65176|ZNF22,0.11217647562561683,Homo sapiens,ZNF22,,HEK293,Epithelium,Embryonic Kidney,1,ZNF22
+46288|BCLAF1,0.1122729629290566,Homo sapiens,BCLAF1,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,BCLAF1
+64648|ZNF639,0.11284287230739175,Homo sapiens,ZNF639,tf,K562,Erythroblast,Bone Marrow,1,ZNF639
+73928|ZNF778,0.1129461836022021,Homo sapiens,ZNF778,,293T,None,None,1,ZNF778
+70118|NEUROD1,0.11305268750789538,Homo sapiens,NEUROD1,tf,NCI-H524,None,None,1,NEUROD1
+49154|SFPQ,0.1134634858618267,Homo sapiens,SFPQ,not sure,MCF-7,Epithelium,Breast,1,SFPQ
+77126|ZNF430,0.11618652649806804,Homo sapiens,ZNF430,tf,293T,None,None,1,ZNF430
+63822|GTF2E2,0.11640017726756395,Homo sapiens,GTF2E2,tf,K562,Erythroblast,Bone Marrow,1,GTF2E2
+67766|IRF2,0.11882527154322532,Homo sapiens,IRF2,predicted transcription factor,None,Hematopoietic stem and progenitor cell,Bone Marrow,1,IRF2
+64009|ZNF589,0.11912828489502353,Homo sapiens,ZNF589,,K562,Erythroblast,Bone Marrow,1,ZNF589
+77131|ZNF383,0.1193475467694362,Homo sapiens,ZNF383,tf,293T,None,None,1,ZNF383
+68236|POU2F1,0.120098480887409,Homo sapiens,POU2F1,tf,LNCaP,Epithelium,Prostate,1,POU2F1
+68913|KDM5C,0.12020495370076012,Homo sapiens,KDM5C,cr,ZR-75-30,None,None,1,KDM5C
+77204|CTRL,0.12106234175562765,Homo sapiens,CTRL,other,HCT-116,Colon cancer cell,Colon,1,CTRL
+62514|ID3,0.12178055837041925,Homo sapiens,ID3,tf,K562,Erythroblast,Bone Marrow,1,ID3
+73937|ZNF610,0.12219840126990113,Homo sapiens,ZNF610,,293T,None,None,1,ZNF610
+63428|INSM2,0.12367537317920455,Homo sapiens,INSM2,,HEK293,Epithelium,Embryonic Kidney,1,INSM2
+67610|ZEB1,0.12375383389079753,Homo sapiens,ZEB1,tf,PANC-1,None,Pancreatic ductal,1,ZEB1
+65088|ZNF41,0.1238756810079934,Homo sapiens,ZNF41,,HEK293,Epithelium,Embryonic Kidney,1,ZNF41
+77023|ZNF860,0.12390782572256805,Homo sapiens,ZNF860,other,293T,None,None,0,ZNF860
+63936|YBX3,0.12448724570153424,Homo sapiens,YBX3,tf,K562,Erythroblast,Bone Marrow,1,YBX3
+42886|ZNF266,0.12623177007779884,Homo sapiens,ZNF266,predicted transcription factor,LoVo,None,Colon,0,ZNF266
+64144|NFRKB,0.12735600311221362,Homo sapiens,NFRKB,,K562,Erythroblast,Bone Marrow,1,NFRKB
+42693|MIXL1,0.12852404724924102,Homo sapiens,MIXL1,tf,LoVo,None,Colon,0,MIXL1
+62990|GLI4,0.13039797987278984,Homo sapiens,GLI4,,HEK293,Epithelium,Embryonic Kidney,1,GLI4
+77172|ZNF154,0.13058164982319298,Homo sapiens,ZNF154,tf,293T,None,None,1,ZNF154
+73957|ZNF324,0.13216528938362349,Homo sapiens,ZNF324,,293T,None,None,1,ZNF324
+42866|RLF,0.1322495633991837,Homo sapiens,RLF,not sure,LoVo,None,Colon,0,RLF
+76709|MGEA5,0.1337251054128874,Homo sapiens,MGEA5,other,BJAB,None,None,1,MGEA5
+64129|ILK,0.13397527601934694,Homo sapiens,ILK,,K562,Erythroblast,Bone Marrow,1,ILK
+77103|ZNF519,0.1353086943219733,Homo sapiens,ZNF519,tf,293T,None,None,1,ZNF519
+69219|SLC22A2,0.13729765182149062,Homo sapiens,SLC22A2,not sure,HBL1,B cell lymphoma,None,1,SLC22A2
+44757|DICER1,0.13828512308411595,Homo sapiens,DICER1,not sure,HEK293,Epithelium,Embryonic Kidney,0,DICER1
+46294|CEBPD,0.13926338921851278,Homo sapiens,CEBPD,tf,K562,Erythroblast,Bone Marrow,1,CEBPD
+43567|CBX6,0.1395390070541837,Homo sapiens,CBX6,cr,None,Fibroblast,Foreskin,1,CBX6
+63151|SRSF3,0.14032723944328745,Homo sapiens,SRSF3,,K562,Erythroblast,Bone Marrow,0,SRSF3
+2655|PAX3,0.1419537759487104,Homo sapiens,PAX3,tf,Rh4,None,Muscle,1,PAX3
+38641|ATF5,0.14376779970926162,Homo sapiens,ATF5,tf,LoVo,None,Colon,0,ATF5
+77038|ZNF785,0.14479382915824807,Homo sapiens,ZNF785,tf,293T,None,None,0,ZNF785
+"56245|TEAD1, TEAD4",0.14497234327455866,Homo sapiens,"TEAD1, TEAD4",tf,CClp1,None,None,1,"TEAD1, TEAD4"
+36359|SNAPC4,0.1451269364283529,Homo sapiens,SNAPC4,not sure,IMR90,Fibroblast,Lung,1,SNAPC4
+64348|ZNF644,0.14717713300959398,Homo sapiens,ZNF644,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,ZNF644
+63377|ZSCAN5A,0.14729297985232365,Homo sapiens,ZSCAN5A,,HEK293,Epithelium,Embryonic Kidney,1,ZSCAN5A
+45920|HMGN3,0.14730331613058822,Homo sapiens,HMGN3,tf,K562,Erythroblast,Bone Marrow,1,HMGN3
+73969|ZNF214,0.14747284702423608,Homo sapiens,ZNF214,,293T,None,None,0,ZNF214
+63011|ZNF697,0.14764509764054054,Homo sapiens,ZNF697,,HEK293,Epithelium,Embryonic Kidney,1,ZNF697
+77105|ZNF496,0.1481388446234711,Homo sapiens,ZNF496,tf,293T,None,None,0,ZNF496
+65202|ZNF37A,0.14923436010875107,Homo sapiens,ZNF37A,,HEK293,Epithelium,Embryonic Kidney,1,ZNF37A
+67424|SIX2,0.14958698036438015,Homo sapiens,SIX2,tf,None,Cortex,Embryonic Kidney,1,SIX2
+77077|ZNF613,0.1521384784626863,Homo sapiens,ZNF613,tf,293T,None,None,1,ZNF613
+65105|ZNF502,0.15408011140475847,Homo sapiens,ZNF502,,HEK293,Epithelium,Embryonic Kidney,1,ZNF502
+71776|PAX6,0.15440469879125135,Homo sapiens,PAX6,tf,None,Beta cell,None,1,PAX6
+65200|ZNF30,0.15546894333109973,Homo sapiens,ZNF30,,HEK293,Epithelium,Embryonic Kidney,1,ZNF30
+35296|ORC1,0.15651636433081173,Homo sapiens,ORC1,other,HeLa-S3,Epithelium,Cervix,1,ORC1
+63317|SCRT2,0.1581894030154743,Homo sapiens,SCRT2,,HEK293,Epithelium,Embryonic Kidney,1,SCRT2
+63068|ZBTB40,0.15827809534090315,Homo sapiens,ZBTB40,,K562,Erythroblast,Bone Marrow,1,ZBTB40
+38681|PHF20,0.15858201675210398,Homo sapiens,PHF20,cr,LoVo,None,Colon,0,PHF20
+77151|ZNF26,0.15876412437930093,Homo sapiens,ZNF26,tf,293T,None,None,1,ZNF26
+73945|ZNF486,0.1592381923990418,Homo sapiens,ZNF486,not sure,293T,None,None,1,ZNF486
+62666|HLTF,0.1624416938004553,Homo sapiens,HLTF,,K562,Erythroblast,Bone Marrow,1,HLTF
+63904|ZNF438,0.1628984282843281,Homo sapiens,ZNF438,,HEK293,Epithelium,Embryonic Kidney,1,ZNF438
+63264|PTTG1,0.16391440992683534,Homo sapiens,PTTG1,,K562,Erythroblast,Bone Marrow,1,PTTG1
+76669|DDX11,0.16487870207984184,Homo sapiens,DDX11,other,A549,Epithelium,Lung,0,DDX11
+33467|ELF5,0.16543245178992605,Homo sapiens,ELF5,tf,T47D,Epithelium,Mammary Gland,1,ELF5
+73948|ZNF419,0.16547648647473262,Homo sapiens,ZNF419,,293T,None,None,0,ZNF419
+38775|CIC,0.16563826359643413,Homo sapiens,CIC,tf,LoVo,None,Colon,0,CIC
+73939|ZNF582,0.16587313407534,Homo sapiens,ZNF582,,293T,None,None,1,ZNF582
+77046|ZNF764,0.16600693875234074,Homo sapiens,ZNF764,tf,293T,None,None,0,ZNF764
+38779|TEAD2,0.16675053741890766,Homo sapiens,TEAD2,tf,LoVo,None,Colon,1,TEAD2
+62660|KAT8,0.1677660606784992,Homo sapiens,KAT8,cr,K562,Erythroblast,Bone Marrow,1,KAT8
+43893|HOXC9,0.16802990674765034,Homo sapiens,HOXC9,tf,BE2-C,Neuroblast,Brain,1,HOXC9
+34535|EHMT2,0.1684976191959175,Homo sapiens,EHMT2,cr,HEK293T,Epithelium,Embryonic Kidney,0,EHMT2
+38781|NEUROG3,0.1690554033641306,Homo sapiens,NEUROG3,tf,LoVo,None,Colon,0,NEUROG3
+1080|SMAD2/3,0.16922521825119965,Homo sapiens,SMAD2/3,tf,H9,Embryonic Stem Cell,Embryo,1,SMAD2/3
+50036|NME2,0.16970107866380574,Homo sapiens,NME2,tf,A549,Epithelium,Lung,0,NME2
+49196|DDX5,0.17087714148093047,Homo sapiens,DDX5,predicted chromatin regulator,NTERA-2,None,Testis,1,DDX5
+38635|FOXD2,0.1713890875832254,Homo sapiens,FOXD2,tf,LoVo,None,Colon,1,FOXD2
+38858|MECOM,0.17324351934055146,Homo sapiens,MECOM,tf,LoVo,None,Colon,1,MECOM
+77174|ZNF135,0.17447746167977035,Homo sapiens,ZNF135,tf,293T,None,None,1,ZNF135
+44595|BRD2,0.17636604220706825,Homo sapiens,BRD2,predicted chromatin regulator,VCaP,Epithelium,Prostate,1,BRD2
+45960|STAT2,0.17713969293839216,Homo sapiens,STAT2,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,STAT2
+77193|HKR1,0.17827322021625408,Homo sapiens,HKR1,tf,293T,None,None,1,HKR1
+48799|ZNF750,0.17949460390833122,Homo sapiens,ZNF750,tf,None,Keratinocyte,Foreskin,1,ZNF750
+966|PRDM14,0.18002667606505018,Homo sapiens,PRDM14,tf,H1,Embryonic Stem Cell,Embryo,1,PRDM14
+42730|KLF6,0.1809178976258572,Homo sapiens,KLF6,tf,LoVo,None,Colon,0,KLF6
+77129|ZNF417,0.18230648160802565,Homo sapiens,ZNF417,tf,293T,None,None,1,ZNF417
+77034|ZNF791,0.1829596677615713,Homo sapiens,ZNF791,tf,293T,None,None,0,ZNF791
+72972|SRC,0.1847304536779048,Homo sapiens,SRC,not sure,None,None,Prostate,1,SRC
+77053|ZNF730,0.18522725910317955,Homo sapiens,ZNF730,other,293T,None,None,1,ZNF730
+62531|ZNF585B,0.1865374465025041,Homo sapiens,ZNF585B,,HEK293,Epithelium,Embryonic Kidney,1,ZNF585B
+35658|PBX1,0.1874987829325831,Homo sapiens,PBX1,tf,MCF7-LTED,Epithelium,Mammary Gland,1,PBX1
+65104|ZNF596,0.18767464826467167,Homo sapiens,ZNF596,,HEK293,Epithelium,Embryonic Kidney,0,ZNF596
+76548|CHAT,0.1888048790614588,Homo sapiens,CHAT,other,SH-SY5Y,Neuron,None,1,CHAT
+77138|ZNF324B,0.1908718088589704,Homo sapiens,ZNF324B,tf,293T,None,None,0,ZNF324B
+63593|SOX13,0.19111185944721185,Homo sapiens,SOX13,,HepG2,Epithelium,Liver,1,SOX13
+42688|LHX4,0.19132593947637624,Homo sapiens,LHX4,tf,LoVo,None,Colon,1,LHX4
+77050|ZNF749,0.19155352181992685,Homo sapiens,ZNF749,tf,293T,None,None,1,ZNF749
+65066|ZSCAN29,0.19315258956276246,Homo sapiens,ZSCAN29,,HEK293,Epithelium,Embryonic Kidney,1,ZSCAN29
+59170|SETD1A,0.198375767864285,Homo sapiens,SETD1A,predicted chromatin regulator,SEM,Pre-B Lymphocyte,None,1,SETD1A
+43550|C17orf96,0.2006525852941723,Homo sapiens,C17orf96,not sure,HEK293T,Epithelium,Embryonic Kidney,1,C17orf96
+77240|ZSCAN5B,0.20389896501345786,Homo sapiens,ZSCAN5B,tf,HEK293,HEK 293 Cell Line,None,1,ZSCAN5B
+62555|ZNF600,0.20395609656631694,Homo sapiens,ZNF600,,HEK293,Epithelium,Embryonic Kidney,1,ZNF600
+76831|SETX,0.20462007458316267,Homo sapiens,SETX,other,A549,Epithelium,Lung,1,SETX
+42847|STAG2,0.20527845268740247,Homo sapiens,STAG2,not sure,LoVo,None,Colon,1,STAG2
+76682|ASXL1,0.20721880547519886,Homo sapiens,ASXL1,tf,HEK293,None,None,1,ASXL1
+39924|ICE2,0.2073617888804753,Homo sapiens,ICE2,other,HCT-116,None,Colon,1,ICE2
+77125|ZNF431,0.2081769744307944,Homo sapiens,ZNF431,tf,293T,None,None,0,ZNF431
+1010|FOXH1,0.20908569319733794,Homo sapiens,FOXH1,tf,H9,Embryonic Stem Cell,Embryo,1,FOXH1
+38865|E2F2,0.2103960607229416,Homo sapiens,E2F2,tf,LoVo,None,Colon,1,E2F2
+65065|ZNF595,0.2109881688978702,Homo sapiens,ZNF595,,HEK293,Epithelium,Embryonic Kidney,1,ZNF595
+43668|DPPA2,0.2113059848932574,Homo sapiens,DPPA2,predicted chromatin regulator,HEK293T,Epithelium,Embryonic Kidney,0,DPPA2
+77039|ZNF783,0.2120797213942424,Homo sapiens,ZNF783,tf,293T,None,None,1,ZNF783
+38695|RBCK1,0.2144504389341822,Homo sapiens,RBCK1,tf,LoVo,None,Colon,1,RBCK1
+58464|ARID1B,0.21655772020524008,Homo sapiens,ARID1B,predicted transcription factor,HepG2,Epithelium,Liver,0,ARID1B
+38689|CREB3L2,0.2172426656825543,Homo sapiens,CREB3L2,tf,LoVo,None,Colon,0,CREB3L2
+1226|TRRAP,0.21740900033298427,Homo sapiens,TRRAP,cr,HeLa,Epithelium,Cervix,1,TRRAP
+77061|ZNF682,0.2206806660206568,Homo sapiens,ZNF682,tf,293T,None,None,1,ZNF682
+77078|ZNF611,0.2211802706348288,Homo sapiens,ZNF611,tf,293T,None,None,1,ZNF611
+"52212|HBG1, HBG2",0.22125652441513088,Homo sapiens,"HBG1, HBG2",other,HEK293T,Epithelium,Embryonic Kidney,0,"HBG1, HBG2"
+70103|HIST1H1B,0.22125652441513088,Homo sapiens,HIST1H1B,predicted chromatin regulator,HeLa,Epithelium,Cervix,0,HIST1H1B
+42697|NEUROD2,0.2215329769249372,Homo sapiens,NEUROD2,tf,LoVo,None,Colon,0,NEUROD2
+42709|ATF6,0.2215329769249372,Homo sapiens,ATF6,tf,LoVo,None,Colon,0,ATF6
+64551|GTF2A2,0.22162318901769967,Homo sapiens,GTF2A2,,K562,Erythroblast,Bone Marrow,1,GTF2A2
+38725|TFE3,0.2218096267702208,Homo sapiens,TFE3,tf,LoVo,None,Colon,0,TFE3
+43685|KDM4C,0.22208647385224628,Homo sapiens,KDM4C,cr,KYSE-150,Epitheloid Cell,Esophagus,0,KDM4C
+5130|ATRX,0.2234265543394244,Homo sapiens,ATRX,cr,None,Erythroblast,Blood,0,ATRX
+33853|SF1,0.22365376991076455,Homo sapiens,SF1,not sure,H295R,Epithelium,Adrenal Gland,1,SF1
+45627|ESRRA,0.22458534965383176,Homo sapiens,ESRRA,tf,GM12878,B Lymphocyte,Blood,1,ESRRA
+62841|SP3,0.2259851947359965,Homo sapiens,SP3,tf,HEK293,Epithelium,Embryonic Kidney,1,SP3
+65078|ZNF317,0.2261607962402269,Homo sapiens,ZNF317,,HEK293,Epithelium,Embryonic Kidney,1,ZNF317
+73956|ZNF331,0.2282725405513329,Homo sapiens,ZNF331,,293T,None,None,1,ZNF331
+77156|ZNF235,0.22848168951349584,Homo sapiens,ZNF235,tf,293T,None,None,1,ZNF235
+38655|HOXC6,0.233164288742729,Homo sapiens,HOXC6,tf,LoVo,None,Colon,0,HOXC6
+38642|ZNF236,0.2333690037596352,Homo sapiens,ZNF236,tf,LoVo,None,Colon,0,ZNF236
+77124|ZNF432,0.2337302752163565,Homo sapiens,ZNF432,tf,293T,None,None,1,ZNF432
+5891|MYBL2,0.23398006826241824,Homo sapiens,MYBL2,tf,HeLa,Epithelium,Cervix,0,MYBL2
+76970|LRWD1,0.23398007568548,Homo sapiens,LRWD1,cr,U2OS,Osteosarcoma cell,None,1,LRWD1
+76671|SMARCA1,0.23407950262750146,Homo sapiens,SMARCA1,cr,LNCaP,Epithelium,Prostate,0,SMARCA1
+68774|TOP1,0.2345431523696063,Homo sapiens,TOP1,not sure,HCT-116,Colon cancer cell,Colon,1,TOP1
+41630|POLR3GL,0.2371888107494406,Homo sapiens,POLR3GL,tf,IMR90,Fibroblast,Lung,1,POLR3GL
+64022|KLF13,0.2372535282590112,Homo sapiens,KLF13,tf,K562,Erythroblast,Bone Marrow,1,KLF13
+38863|NFATC3,0.2383953760459012,Homo sapiens,NFATC3,tf,LoVo,None,Colon,0,NFATC3
+72700|NUP98,0.2386078016715608,Homo sapiens,NUP98,other,HEK293FT,None,Kidney,1,NUP98
+77083|ZNF571,0.2404209395417201,Homo sapiens,ZNF571,tf,293T,None,None,1,ZNF571
+77021|ZNF880,0.2442387115020652,Homo sapiens,ZNF880,other,293T,None,None,0,ZNF880
+77154|ZNF254,0.2473003785384412,Homo sapiens,ZNF254,tf,293T,None,None,1,ZNF254
+58948|SMN1,0.247821189754838,Homo sapiens,SMN1,not sure,HEK293,Epithelium,Embryonic Kidney,1,SMN1
+63634|ZNF101,0.2482489423210999,Homo sapiens,ZNF101,,HEK293,Epithelium,Embryonic Kidney,1,ZNF101
+77165|ZNF182,0.2489482662214155,Homo sapiens,ZNF182,tf,293T,None,None,1,ZNF182
+65212|ZNF513,0.2492528888028556,Homo sapiens,ZNF513,,HEK293,Epithelium,Embryonic Kidney,1,ZNF513
+42850|GRHL1,0.2493244413152292,Homo sapiens,GRHL1,predicted transcription factor,LoVo,None,Colon,1,GRHL1
+77024|ZNF846,0.25092614537658003,Homo sapiens,ZNF846,other,293T,None,None,1,ZNF846
+64553|HIC1,0.2511801864618576,Homo sapiens,HIC1,,HEK293,Epithelium,Embryonic Kidney,1,HIC1
+73981|PRDM9,0.2527572433945431,Homo sapiens,PRDM9,predicted transcription factor,293T,None,None,0,PRDM9
+42749|ARNTL,0.2532174336949809,Homo sapiens,ARNTL,predicted transcription factor,LoVo,None,Colon,1,ARNTL
+63449|DEAF1,0.2544758338049228,Homo sapiens,DEAF1,,K562,Erythroblast,Bone Marrow,1,DEAF1
+63814|L3MBTL2,0.2558658537302828,Homo sapiens,L3MBTL2,predicted chromatin regulator,K562,Erythroblast,Bone Marrow,1,L3MBTL2
+63825|GLIS2,0.2559289995330335,Homo sapiens,GLIS2,tf,HEK293,Epithelium,Embryonic Kidney,1,GLIS2
+35268|SNAPC1,0.2562784812921094,Homo sapiens,SNAPC1,not sure,MCF-10A,Epithelium,Breast,1,SNAPC1
+77072|ZNF620,0.2577662802249875,Homo sapiens,ZNF620,tf,293T,None,None,0,ZNF620
+76528|EPC1,0.2605652239483515,Homo sapiens,EPC1,tf,K562,Lymphoblast,None,1,EPC1
+77025|ZNF823,0.2606240597053932,Homo sapiens,ZNF823,tf,293T,None,None,1,ZNF823
+76586|SIX1,0.2612527001919342,Homo sapiens,SIX1,other,None,Cortex,Kidney,1,SIX1
+77127|ZNF429,0.2639037209351056,Homo sapiens,ZNF429,other,293T,None,None,1,ZNF429
+33035|AHR,0.2645804700300096,Homo sapiens,AHR,tf,MCF-7,Epithelium,Breast,1,AHR
+36237|XRN2,0.2665318790212889,Homo sapiens,XRN2,not sure,HeLa,Epithelium,Cervix,0,XRN2
+77259|WDHD1,0.26683923623186034,Homo sapiens,WDHD1,tf,MCF-7,None,None,1,WDHD1
+62801|PTRF,0.2675024892710889,Homo sapiens,PTRF,,K562,Erythroblast,Bone Marrow,1,PTRF
+77075|ZNF615,0.26794180785969485,Homo sapiens,ZNF615,tf,293T,None,None,1,ZNF615
+55405|KMT2D,0.26858356706109504,Homo sapiens,KMT2D,cr,OCI-Ly7,B cell lymphoma,Blood,1,KMT2D
+63992|ETS2,0.2711653058322763,Homo sapiens,ETS2,tf,K562,Erythroblast,Bone Marrow,1,ETS2
+5562|RAC3,0.2731342116098975,Homo sapiens,RAC3,cr,H3396,Epithelium,Mammary Gland,1,RAC3
+65195|ZNF224,0.2736046642003421,Homo sapiens,ZNF224,,HEK293,Epithelium,Embryonic Kidney,1,ZNF224
+77139|ZNF311,0.27361315800441355,Homo sapiens,ZNF311,other,293T,None,None,1,ZNF311
+69877|CCR5,0.27426069027855016,Homo sapiens,CCR5,other,None,Th1,None,1,CCR5
+38648|GLI1,0.2748350883926253,Homo sapiens,GLI1,tf,LoVo,None,Colon,0,GLI1
+42872|THAP4,0.2748350883926253,Homo sapiens,THAP4,tf,LoVo,None,Colon,0,THAP4
+76940|SRPK2,0.2752662709238918,Homo sapiens,SRPK2,other,MCF-10A,Epithelium,None,1,SRPK2
+36238|TTF2,0.27541006504915344,Homo sapiens,TTF2,tf,HeLa,Epithelium,Cervix,0,TTF2
+76572|CENPC,0.2754100760715722,Homo sapiens,CENPC,other,HeLa,Epithelium,Cervix,1,CENPC
+42830|GZF1,0.2754100760715722,Homo sapiens,GZF1,tf,LoVo,None,Colon,0,GZF1
+77099|ZNF530,0.2762048508356266,Homo sapiens,ZNF530,tf,293T,None,None,1,ZNF530
+45891|ZC3H11A,0.27711094440003403,Homo sapiens,ZC3H11A,other,K562,Erythroblast,Bone Marrow,0,ZC3H11A
+77153|ZNF25,0.2772191621237863,Homo sapiens,ZNF25,tf,293T,None,None,0,ZNF25
+38827|FOXG1,0.2776777361098367,Homo sapiens,FOXG1,tf,LoVo,None,Colon,1,FOXG1
+64761|POLR2AphosphoS5,0.27774769351216305,Homo sapiens,POLR2AphosphoS5,,None,Neuron,None,1,POLR2AphosphoS5
+62900|ZNF346,0.27886028252395995,Homo sapiens,ZNF346,,HEK293,Epithelium,Embryonic Kidney,1,ZNF346
+46000|E2F4,0.2811081622792612,Homo sapiens,E2F4,tf,MCF-10A,Epithelium,Breast,1,E2F4
+1227|C17orf49,0.2829574980559589,Homo sapiens,C17orf49,cr,HeLa,Epithelium,Cervix,1,C17orf49
+77111|ZNF480,0.2834847937619238,Homo sapiens,ZNF480,tf,293T,None,None,1,ZNF480
+64289|ZSCAN23,0.2894500009089451,Homo sapiens,ZSCAN23,,HEK293,Epithelium,Embryonic Kidney,1,ZSCAN23
+42704|NR4A2,0.2904871634233711,Homo sapiens,NR4A2,tf,LoVo,None,Colon,1,NR4A2
+43669|TET3,0.2921331942615225,Homo sapiens,TET3,cr,HEK293T,Epithelium,Embryonic Kidney,0,TET3
+38860|CASP8AP2,0.2923781192809311,Homo sapiens,CASP8AP2,tf,LoVo,None,Colon,1,CASP8AP2
+76858|IRAK4,0.2936071387386586,Homo sapiens,IRAK4,other,SEM,B cell precursor,None,1,IRAK4
+77256|ZXDC,0.29398151350307866,Homo sapiens,ZXDC,tf,MCF-7,None,None,1,ZXDC
+38750|ZNF407,0.2942351411265081,Homo sapiens,ZNF407,tf,LoVo,None,Colon,1,ZNF407
+45942|ZNF274,0.29662431719158155,Homo sapiens,ZNF274,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,ZNF274
+62793|ZNF394,0.29669786970369805,Homo sapiens,ZNF394,,HEK293,Epithelium,Embryonic Kidney,1,ZNF394
+77082|ZNF573,0.297642565344851,Homo sapiens,ZNF573,tf,293T,None,None,1,ZNF573
+65187|ZNF146,0.2988115746127528,Homo sapiens,ZNF146,,HEK293,Epithelium,Embryonic Kidney,1,ZNF146
+54380|LMTK3,0.3005705867939282,Homo sapiens,LMTK3,not sure,MCF-7,Epithelium,Breast,1,LMTK3
+76995|GLI2,0.3012379222765531,Homo sapiens,GLI2,tf,THP-1,None,None,1,GLI2
+62618|KLF17,0.30264481125757803,Homo sapiens,KLF17,,HEK293,Epithelium,Embryonic Kidney,1,KLF17
+77122|ZNF439,0.3066350440395719,Homo sapiens,ZNF439,tf,293T,None,None,0,ZNF439
+77140|ZNF304,0.30720556588384085,Homo sapiens,ZNF304,other,293T,None,None,1,ZNF304
+64360|ZNF788,0.3095570526706756,Homo sapiens,ZNF788,,HEK293,Epithelium,Embryonic Kidney,1,ZNF788
+38736|NKX2-2,0.3144143809294075,Homo sapiens,NKX2-2,tf,LoVo,None,Colon,1,NKX2-2
+77137|ZNF333,0.3151316349077843,Homo sapiens,ZNF333,tf,293T,None,None,1,ZNF333
+65180|ZNF35,0.3161783359259257,Homo sapiens,ZNF35,,HEK293,Epithelium,Embryonic Kidney,1,ZNF35
+34400|MECP2,0.3179752145703409,Homo sapiens,MECP2,cr,HCT-116,None,Colon,1,MECP2
+51549|ZFP42,0.3187914643750476,Homo sapiens,ZFP42,tf,HUES64,Embryonic Stem Cell,Embryo,1,ZFP42
+38838|LHX3,0.32031820077008744,Homo sapiens,LHX3,tf,LoVo,None,Colon,0,LHX3
+76684|CDKN1B,0.32370882459136663,Homo sapiens,CDKN1B,other,MM1.S,B Lymphocyte,Blood,1,CDKN1B
+65183|ZNF33A,0.32371943205417025,Homo sapiens,ZNF33A,,HEK293,Epithelium,Embryonic Kidney,0,ZNF33A
+76675|HP1BP3,0.32399846377166625,Homo sapiens,HP1BP3,other,HeLa,None,None,0,HP1BP3
+65109|ZBTB12,0.32399846377166625,Homo sapiens,ZBTB12,,HEK293,Epithelium,Embryonic Kidney,0,ZBTB12
+50249|CTBP2,0.3242047473647384,Homo sapiens,CTBP2,tf,LNCaP,Epithelium,Prostate,1,CTBP2
+42699|NHLH1,0.32457805380163485,Homo sapiens,NHLH1,predicted transcription factor,LoVo,None,Colon,0,NHLH1
+8813|KDM5A,0.3248680122903837,Homo sapiens,KDM5A,cr,H1,Embryonic Stem Cell,Embryo,0,KDM5A
+38822|HOXA7,0.3248680122903837,Homo sapiens,HOXA7,tf,LoVo,None,Colon,0,HOXA7
+77363|ZNF516,0.325448245546643,Homo sapiens,ZNF516,tf,MCF-7,None,Breast,1,ZNF516
+77081|ZNF585A,0.32551238125445764,Homo sapiens,ZNF585A,tf,293T,None,None,1,ZNF585A
+56997|DACOR1,0.32637298706422324,Homo sapiens,DACOR1,other,None,None,Colon,1,DACOR1
+63632|ZNF501,0.3287966361786435,Homo sapiens,ZNF501,,HEK293,Epithelium,Embryonic Kidney,1,ZNF501
+63464|MBD1_isoform1,0.3304249107192566,Homo sapiens,MBD1_isoform1,,HepG2,Epithelium,Liver,1,MBD1_isoform1
+62550|TFDP1,0.33058657225334664,Homo sapiens,TFDP1,tf,K562,Erythroblast,Bone Marrow,1,TFDP1
+47711|SOX11,0.33196327884064186,Homo sapiens,SOX11,tf,GRANTA-519,B Lymphocyte,None,1,SOX11
+76941|SRPK1,0.33319210742585,Homo sapiens,SRPK1,other,MCF-10A,Epithelium,None,1,SRPK1
+45637|SUPT20H,0.3365377710097728,Homo sapiens,SUPT20H,other,GM12878,B Lymphocyte,Blood,0,SUPT20H
+77048|ZNF75D,0.3390124433408124,Homo sapiens,ZNF75D,tf,293T,None,None,1,ZNF75D
+77145|ZNF285,0.3494320040250261,Homo sapiens,ZNF285,other,293T,None,None,0,ZNF285
+52718|DYRK1A,0.35049641302033585,Homo sapiens,DYRK1A,not sure,HeLa,Epithelium,Cervix,0,DYRK1A
+36350|PTPN11,0.35069328973825986,Homo sapiens,PTPN11,other,A549,Epithelium,Lung,0,PTPN11
+42689|LHX5,0.3526654294781978,Homo sapiens,LHX5,tf,LoVo,None,Colon,1,LHX5
+42700|NKX2-8,0.35445070351509794,Homo sapiens,NKX2-8,tf,LoVo,None,Colon,0,NKX2-8
+63618|ZNF280D,0.35696147044789284,Homo sapiens,ZNF280D,predicted transcription factor,HEK293,Epithelium,Embryonic Kidney,1,ZNF280D
+62946|ZNF766,0.3612904958340341,Homo sapiens,ZNF766,,K562,Erythroblast,Bone Marrow,1,ZNF766
+63686|ZBTB8A,0.36313673173198996,Homo sapiens,ZBTB8A,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB8A
+38747|TOX4,0.36341200441112,Homo sapiens,TOX4,tf,LoVo,None,Colon,0,TOX4
+65143|ZNF354A,0.3655967150710397,Homo sapiens,ZNF354A,,HEK293,Epithelium,Embryonic Kidney,0,ZNF354A
+73925|ZNF84,0.366388310728516,Homo sapiens,ZNF84,predicted transcription factor,293T,None,None,1,ZNF84
+77150|ZNF273,0.3680201667606943,Homo sapiens,ZNF273,tf,293T,None,None,1,ZNF273
+77102|ZNF525,0.3682308378241481,Homo sapiens,ZNF525,other,293T,None,None,1,ZNF525
+42718|HHEX,0.3708997302351207,Homo sapiens,HHEX,tf,LoVo,None,Colon,0,HHEX
+42867|SKI,0.3709146290739752,Homo sapiens,SKI,predicted chromatin regulator,LoVo,None,Colon,0,SKI
+38803|XBP1,0.3712018174529301,Homo sapiens,XBP1,tf,LoVo,None,Colon,0,XBP1
+38745|PITX1,0.3712018214653605,Homo sapiens,PITX1,tf,LoVo,None,Colon,0,PITX1
+77116|ZNF44,0.3720205992858221,Homo sapiens,ZNF44,tf,293T,None,None,1,ZNF44
+77058|ZNF69,0.3732909121438597,Homo sapiens,ZNF69,tf,293T,None,None,0,ZNF69
+77181|ZNF100,0.3738998660372982,Homo sapiens,ZNF100,other,293T,None,None,1,ZNF100
+65215|ZNF784,0.3746722958105826,Homo sapiens,ZNF784,,HEK293,Epithelium,Embryonic Kidney,0,ZNF784
+77159|ZNF212,0.37508138330793983,Homo sapiens,ZNF212,tf,293T,None,None,1,ZNF212
+38722|DLX4,0.3751715441484437,Homo sapiens,DLX4,tf,LoVo,None,Colon,0,DLX4
+65059|ZFP82,0.3797379003065269,Homo sapiens,ZFP82,,HEK293,Epithelium,Embryonic Kidney,0,ZFP82
+44131|SRCAP,0.3808843474546551,Homo sapiens,SRCAP,cr,None,T Lymphocyte,Blood,1,SRCAP
+1|BTAF1,0.3813000975590868,Homo sapiens,BTAF1,tf,HeLa,Epithelium,Cervix,0,BTAF1
+38820|BARX2,0.3824105911941692,Homo sapiens,BARX2,tf,LoVo,None,Colon,1,BARX2
+42752|BARX1,0.3824123717380424,Homo sapiens,BARX1,tf,LoVo,None,Colon,1,BARX1
+35107|DOT1L,0.3831410886527493,Homo sapiens,DOT1L,cr,NCCIT,None,Embryo,0,DOT1L
+77518|H3K18me1,0.38577351487909184,Homo sapiens,H3K18me1,,U2OS,None,Bone,1,H3K18me1
+77141|ZNF302,0.38684619419866745,Homo sapiens,ZNF302,tf,293T,None,None,1,ZNF302
+64706|ZSCAN16,0.38726977736965534,Homo sapiens,ZSCAN16,,HEK293,Epithelium,Embryonic Kidney,1,ZSCAN16
+70096|TET2,0.3876771344978556,Homo sapiens,TET2,cr,293T,None,None,1,TET2
+68798|SATB1,0.3897956421913712,Homo sapiens,SATB1,tf,SH-SY5Y,Neuron,None,1,SATB1
+52171|PRDM11,0.3911989141916269,Homo sapiens,PRDM11,tf,U-2932,B Lymphocyte,None,0,PRDM11
+68572|POU3F2,0.3960806152685943,Homo sapiens,POU3F2,tf,None,Neural Progenitor Cell,None,1,POU3F2
+77104|ZNF506,0.3968416098852853,Homo sapiens,ZNF506,tf,293T,None,None,1,ZNF506
+8560|RYBP,0.3969469242930557,Homo sapiens,RYBP,tf,HEK293T,Epithelium,Embryonic Kidney,1,RYBP
+42742|PPARA,0.3970930863214637,Homo sapiens,PPARA,tf,LoVo,None,Colon,0,PPARA
+42765|HOXC8,0.4002431634229111,Homo sapiens,HOXC8,tf,LoVo,None,Colon,0,HOXC8
+65146|ZBTB14,0.4020810838068918,Homo sapiens,ZBTB14,,HEK293,Epithelium,Embryonic Kidney,1,ZBTB14
+77189|ZFP69,0.4066749591614888,Homo sapiens,ZFP69,tf,293T,None,None,1,ZFP69
+77088|ZNF564,0.4091978954995958,Homo sapiens,ZNF564,tf,293T,None,None,1,ZNF564
+63398|ZFP37,0.4093342866461879,Homo sapiens,ZFP37,,HEK293,Epithelium,Embryonic Kidney,1,ZFP37
+42721|HOXA5,0.4099057555810526,Homo sapiens,HOXA5,tf,LoVo,None,Colon,0,HOXA5
+48577|KDM6B,0.41065953008475947,Homo sapiens,KDM6B,cr,CUTLL1,T Lymphocyte,Blood,1,KDM6B
+77163|ZNF19,0.4112670350446197,Homo sapiens,ZNF19,tf,293T,None,None,1,ZNF19
+55217|MAP2K1,0.4136687342896614,Homo sapiens,MAP2K1,not sure,HeLa,Epithelium,Cervix,1,MAP2K1
+42694|MSC,0.4136687342896614,Homo sapiens,MSC,tf,LoVo,None,Colon,0,MSC
+38821|HIVEP1,0.41394965091280267,Homo sapiens,HIVEP1,tf,LoVo,None,Colon,0,HIVEP1
+77270|ZNF410,0.414181563793664,Homo sapiens,ZNF410,tf,K562,Erythroblast,Bone Marrow,1,ZNF410
+42804|ZBTB10,0.4160981642987983,Homo sapiens,ZBTB10,tf,LoVo,None,Colon,1,ZBTB10
+77152|ZNF267,0.41675394697116397,Homo sapiens,ZNF267,tf,293T,None,None,1,ZNF267
+65125|PRDM6,0.4174674855306335,Homo sapiens,PRDM6,,HEK293,Epithelium,Embryonic Kidney,1,PRDM6
+77234|FOXR2,0.4185718479897821,Homo sapiens,FOXR2,tf,MDA-MB-468,None,Breast,0,FOXR2
+38726|HBP1,0.420185697555609,Homo sapiens,HBP1,tf,LoVo,None,Colon,1,HBP1
+55466|NELFA,0.4271491453345964,Homo sapiens,NELFA,not sure,HeLa,Epithelium,Cervix,0,NELFA
+45878|GTF2F1,0.4311861446429648,Homo sapiens,GTF2F1,tf,K562,Erythroblast,Bone Marrow,1,GTF2F1
+77162|ZNF205,0.4318438069445811,Homo sapiens,ZNF205,tf,293T,None,None,1,ZNF205
+64174|ZNF580,0.43345903293622096,Homo sapiens,ZNF580,,HEK293,Epithelium,Embryonic Kidney,1,ZNF580
+42724|HOXD11,0.4345257798278081,Homo sapiens,HOXD11,tf,LoVo,None,Colon,0,HOXD11
+77040|ZNF782,0.4408061466692511,Homo sapiens,ZNF782,tf,293T,None,None,0,ZNF782
+7486|HDAC8,0.4412203673071622,Homo sapiens,HDAC8,cr,K562,Erythroblast,Bone Marrow,1,HDAC8
+45877|XRCC4,0.4440761481845701,Homo sapiens,XRCC4,tf,K562,Erythroblast,Bone Marrow,0,XRCC4
+71840|EWSR1,0.4527916950904117,Homo sapiens,EWSR1,tf,VCaP,Epithelium,Prostate,1,EWSR1
+8556|CBX2,0.4527916955045752,Homo sapiens,CBX2,cr,HEK293T,Epithelium,Embryonic Kidney,0,CBX2
+8820|RBBP5,0.4543786269056387,Homo sapiens,RBBP5,cr,H1,Embryonic Stem Cell,Embryo,1,RBBP5
+70759|OGT,0.4555734180667975,Homo sapiens,OGT,other,HEK293,HEK 293 Cell Line,None,1,OGT
+2972|ATF7IP,0.4593527369642582,Homo sapiens,ATF7IP,cr,WM262,Melanocyte,Skin,1,ATF7IP
+76416|PMEL,0.4602484560454097,Homo sapiens,PMEL,other,None,None,None,1,PMEL
+51550|SALL4,0.4604956875613175,Homo sapiens,SALL4,tf,HUES64,Embryonic Stem Cell,Embryo,0,SALL4
+64916|CBX1,0.4627246106377125,Homo sapiens,CBX1,cr,K562,Erythroblast,Bone Marrow,1,CBX1
+77096|ZNF543,0.4627379796435582,Homo sapiens,ZNF543,tf,293T,None,None,1,ZNF543
+38808|BARHL1,0.46470473067067297,Homo sapiens,BARHL1,tf,LoVo,None,Colon,0,BARHL1
+56435|TOP2B,0.4700306940506728,Homo sapiens,TOP2B,predicted chromatin regulator,MCF-7,Epithelium,Breast,0,TOP2B
+76686|CCND2,0.4703161519329661,Homo sapiens,CCND2,other,MM1.S,B Lymphocyte,Blood,1,CCND2
+42888|ZNF395,0.4777669599032468,Homo sapiens,ZNF395,predicted transcription factor,LoVo,None,Colon,0,ZNF395
+38791|HOXA10,0.4798667954173726,Homo sapiens,HOXA10,tf,LoVo,None,Colon,0,HOXA10
+77144|ZNF287,0.4799126827573244,Homo sapiens,ZNF287,tf,293T,None,None,1,ZNF287
+77090|ZNF561,0.4805888089449034,Homo sapiens,ZNF561,tf,293T,None,None,1,ZNF561
+65089|ZNF136,0.4821672685683418,Homo sapiens,ZNF136,,HEK293,Epithelium,Embryonic Kidney,1,ZNF136
+77179|ZNF10,0.4825138521872346,Homo sapiens,ZNF10,tf,293T,None,None,1,ZNF10
+38830|FEV,0.4832830215699096,Homo sapiens,FEV,tf,LoVo,None,Colon,1,FEV
+76470|MBD3L2,0.4840317459444257,Homo sapiens,MBD3L2,other,None,None,None,0,MBD3L2
+44029|PALB2,0.4878908825552404,Homo sapiens,PALB2,predicted transcription factor,MCF-10A,Epithelium,Breast,1,PALB2
+42701|NKX6-1,0.4888377367508019,Homo sapiens,NKX6-1,tf,LoVo,None,Colon,0,NKX6-1
+38744|RAX2,0.4893628931009896,Homo sapiens,RAX2,tf,LoVo,None,Colon,0,RAX2
+42849|FOXO4,0.4893628931009896,Homo sapiens,FOXO4,tf,LoVo,None,Colon,0,FOXO4
+38798|ZBED4,0.4901506604317981,Homo sapiens,ZBED4,tf,LoVo,None,Colon,0,ZBED4
+74573|SPIN1,0.4911558574223729,Homo sapiens,SPIN1,other,T778,None,None,1,SPIN1
+63766|ZNF414,0.4912005452905011,Homo sapiens,ZNF414,,HEK293,Epithelium,Embryonic Kidney,1,ZNF414
+38585|TAF3,0.497171694347725,Homo sapiens,TAF3,cr,None,Epithelium,Colon,1,TAF3
+8816|KDM4A,0.4991259797092815,Homo sapiens,KDM4A,cr,H1,Embryonic Stem Cell,Embryo,1,KDM4A
+77067|ZNF662,0.5036447704150913,Homo sapiens,ZNF662,tf,293T,None,None,1,ZNF662
+2110|PRAME,0.5039615075063607,Homo sapiens,PRAME,not sure,K562,Erythroblast,Bone Marrow,1,PRAME
+49156|COIL,0.5044301111726429,Homo sapiens,COIL,other,HeLa,Epithelium,Cervix,1,COIL
+42690|LHX6,0.5087523804659502,Homo sapiens,LHX6,tf,LoVo,None,Colon,0,LHX6
+45809|BRCA1,0.5114173766492859,Homo sapiens,BRCA1,predicted chromatin regulator,HepG2,Epithelium,Liver,1,BRCA1
+68379|DUX4,0.5164668125226203,Homo sapiens,DUX4,other,LHCN-M2,Myoblast,Skeletal Muscle,1,DUX4
+76457|USP7,0.5168132755109672,Homo sapiens,USP7,tf,MDA-MB-231,Epithelium,Mammary Gland,1,USP7
+49742|SSU72,0.5170970850831678,Homo sapiens,SSU72,other,H1,Embryonic Stem Cell,Embryo,1,SSU72
+77157|ZNF223,0.5171549244719653,Homo sapiens,ZNF223,other,293T,None,None,1,ZNF223
+65166|ZNF322,0.5210643690160248,Homo sapiens,ZNF322,,HEK293,Epithelium,Embryonic Kidney,1,ZNF322
+68963|CBFA2T2,0.5227680011624256,Homo sapiens,CBFA2T2,tf,NCCIT,Embryonal carcinoma cell,None,1,CBFA2T2
+45787|SMARCC2,0.528172492156592,Homo sapiens,SMARCC2,cr,HeLa-S3,Epithelium,Cervix,1,SMARCC2
+77080|ZNF587,0.5319457003037996,Homo sapiens,ZNF587,tf,293T,None,None,1,ZNF587
+77146|ZNF284,0.5324262994541433,Homo sapiens,ZNF284,tf,293T,None,None,1,ZNF284
+62769|ZNF71,0.5325911730383771,Homo sapiens,ZNF71,,HEK293,Epithelium,Embryonic Kidney,1,ZNF71
+38688|NKX2-5,0.5356209487385682,Homo sapiens,NKX2-5,tf,LoVo,None,Colon,0,NKX2-5
+63098|SMAD5,0.5371231012146088,Homo sapiens,SMAD5,tf,GM12878,B Lymphocyte,Blood,1,SMAD5
+4631|KAT5,0.5372287962055313,Homo sapiens,KAT5,cr,None,T Lymphocyte,Blood,1,KAT5
+77119|ZNF442,0.538277099156405,Homo sapiens,ZNF442,tf,293T,None,None,1,ZNF442
+77133|ZNF343,0.5389760501359597,Homo sapiens,ZNF343,tf,293T,None,None,1,ZNF343
+77060|ZNF684,0.5407584859328486,Homo sapiens,ZNF684,tf,293T,None,None,1,ZNF684
+65073|ZNF280A,0.5435634696718944,Homo sapiens,ZNF280A,,HEK293,Epithelium,Embryonic Kidney,1,ZNF280A
+45799|PPARGC1A,0.5491039081636945,Homo sapiens,PPARGC1A,tf,HepG2,Epithelium,Liver,1,PPARGC1A
+76498|ZMYND8,0.5495894424407443,Homo sapiens,ZMYND8,cr,ZR-75-30,None,None,1,ZMYND8
+46327|SIN3A,0.5525754369143434,Homo sapiens,SIN3A,tf,MCF-7,Epithelium,Breast,1,SIN3A
+77115|ZNF45,0.5555252859067547,Homo sapiens,ZNF45,other,293T,None,None,0,ZNF45
+76495|BRPF3,0.5570571830864119,Homo sapiens,BRPF3,other,RKO,Epithelium,Colon,1,BRPF3
+42717|HEYL,0.5571878379679035,Homo sapiens,HEYL,tf,LoVo,None,Colon,1,HEYL
+38761|RFX2,0.5576927877012381,Homo sapiens,RFX2,tf,LoVo,None,Colon,1,RFX2
+62620|CHAMP1,0.558678719888651,Homo sapiens,CHAMP1,,K562,Erythroblast,Bone Marrow,1,CHAMP1
+77045|ZNF765,0.5619416264017593,Homo sapiens,ZNF765,other,293T,None,None,1,ZNF765
+44144|PHF6,0.5631249968526434,Homo sapiens,PHF6,predicted chromatin regulator,Jurkat,T Lymphocyte,Blood,1,PHF6
+77192|RBAK,0.5634133748675731,Homo sapiens,RBAK,tf,293T,None,None,1,RBAK
+9211|THAP1,0.5685552289750312,Homo sapiens,THAP1,tf,HeLa,Epithelium,Cervix,1,THAP1
+77079|ZNF605,0.5691522262438616,Homo sapiens,ZNF605,other,293T,None,None,1,ZNF605
+50434|ELK3,0.5704924314222825,Homo sapiens,ELK3,tf,None,Endothelial Cell,Umbilical Vein,1,ELK3
+77035|ZNF790,0.5727522922593171,Homo sapiens,ZNF790,tf,293T,None,None,0,ZNF790
+77085|ZNF567,0.5769475749328816,Homo sapiens,ZNF567,tf,293T,None,None,1,ZNF567
+77120|ZNF441,0.5793231805952646,Homo sapiens,ZNF441,tf,293T,None,None,1,ZNF441
+77132|ZNF354B,0.5801932356124616,Homo sapiens,ZNF354B,tf,293T,None,None,1,ZNF354B
+77056|ZNF705G,0.5801932361244182,Homo sapiens,ZNF705G,other,293T,None,None,0,ZNF705G
+58463|ARID1A,0.5806537596463052,Homo sapiens,ARID1A,predicted transcription factor,HepG2,Epithelium,Liver,0,ARID1A
+55206|EGFR,0.5813443358249443,Homo sapiens,EGFR,not sure,HeLa,Epithelium,Cervix,1,EGFR
+77089|ZNF562,0.5813591662631112,Homo sapiens,ZNF562,tf,293T,None,None,1,ZNF562
+1218|GATAD1,0.5817572800660082,Homo sapiens,GATAD1,predicted chromatin regulator,HeLa,Epithelium,Cervix,1,GATAD1
+53089|HOXB7,0.5840651366745179,Homo sapiens,HOXB7,tf,BT-474,Epithelium,Mammary Gland,1,HOXB7
+72703|NUP98-HOXA9,0.5905426923305862,Homo sapiens,NUP98-HOXA9,other,HEK293FT,None,Kidney,1,NUP98-HOXA9
+42869|TCFL5,0.5920581630711238,Homo sapiens,TCFL5,tf,LoVo,None,Colon,0,TCFL5
+38823|HES4,0.5928425539683428,Homo sapiens,HES4,tf,LoVo,None,Colon,0,HES4
+42763|HOXB6,0.5948408114168722,Homo sapiens,HOXB6,tf,LoVo,None,Colon,1,HOXB6
+73757|MEN1,0.5949756327076611,Homo sapiens,MEN1,tf,T47D,None,Breast,1,MEN1
+38647|ETV7,0.5994978085917698,Homo sapiens,ETV7,tf,LoVo,None,Colon,1,ETV7
+77054|ZNF716,0.6012669240506927,Homo sapiens,ZNF716,tf,293T,None,None,1,ZNF716
+38826|ZIC2,0.6066812365790129,Homo sapiens,ZIC2,tf,LoVo,None,Colon,0,ZIC2
+38656|MSX1,0.6075391025727148,Homo sapiens,MSX1,tf,LoVo,None,Colon,0,MSX1
+63301|NKRF,0.6077174682871114,Homo sapiens,NKRF,,K562,Erythroblast,Bone Marrow,1,NKRF
+77136|ZNF334,0.6077397854690569,Homo sapiens,ZNF334,tf,293T,None,None,1,ZNF334
+77187|ZIK1,0.6081136563765157,Homo sapiens,ZIK1,tf,293T,None,None,1,ZIK1
+76968|MBOAT4,0.6082384351521932,Homo sapiens,MBOAT4,other,HeLa,Epithelium,Cervix,0,MBOAT4
+63187|SIX4,0.6086363589065166,Homo sapiens,SIX4,tf,MCF-7,Epithelium,Breast,1,SIX4
+77087|ZNF565,0.6092036674468203,Homo sapiens,ZNF565,tf,293T,None,None,1,ZNF565
+77161|ZNF211,0.6107890360315782,Homo sapiens,ZNF211,tf,293T,None,None,1,ZNF211
+77186|ZIM2,0.6131412592736176,Homo sapiens,ZIM2,tf,293T,None,None,0,ZIM2
+64177|TAF7,0.6158263499180889,Homo sapiens,TAF7,predicted transcription factor,K562,Erythroblast,Bone Marrow,1,TAF7
+1881|SNAPC2,0.6168599095579277,Homo sapiens,SNAPC2,not sure,IMR90,Fibroblast,Lung,0,SNAPC2
+42811|BBX,0.6172564949196465,Homo sapiens,BBX,tf,LoVo,None,Colon,0,BBX
+42821|DMRT2,0.6172564949196465,Homo sapiens,DMRT2,tf,LoVo,None,Colon,0,DMRT2
+52109|CGGBP1,0.6172564949196465,Homo sapiens,CGGBP1,tf,1064Sk,Epidermal cell,Foreskin,0,CGGBP1
+42809|ARNTL2,0.6172564949196465,Homo sapiens,ARNTL2,tf,LoVo,None,Colon,0,ARNTL2
+42879|ZBTB39,0.6172564949196465,Homo sapiens,ZBTB39,tf,LoVo,None,Colon,0,ZBTB39
+35559|SFMBT1,0.6172564949196465,Homo sapiens,SFMBT1,other,HeLa-S3,Epithelium,Cervix,1,SFMBT1
+42827|FOXF2,0.6172564949196465,Homo sapiens,FOXF2,predicted transcription factor,LoVo,None,Colon,0,FOXF2
+42855|MYBL1,0.6172564949196465,Homo sapiens,MYBL1,tf,LoVo,None,Colon,0,MYBL1
+42772|MXD3,0.6194928270515739,Homo sapiens,MXD3,tf,LoVo,None,Colon,1,MXD3
+64303|E2F5,0.6225975517358352,Homo sapiens,E2F5,,K562,Erythroblast,Bone Marrow,1,E2F5
+77074|ZNF616,0.6250770271316554,Homo sapiens,ZNF616,tf,293T,None,None,1,ZNF616
+65069|ZNF490,0.6255567833598311,Homo sapiens,ZNF490,,HEK293,Epithelium,Embryonic Kidney,1,ZNF490
+65064|ZNF34,0.6267237224109303,Homo sapiens,ZNF34,,HEK293,Epithelium,Embryonic Kidney,0,ZNF34
+77029|ZNF7,0.6273709490205094,Homo sapiens,ZNF7,tf,293T,None,None,0,ZNF7
+77091|ZNF557,0.6286469648047173,Homo sapiens,ZNF557,tf,293T,None,None,1,ZNF557
+38764|ZNF706,0.6325220166684479,Homo sapiens,ZNF706,tf,LoVo,None,Colon,0,ZNF706
+38752|DMRT1,0.6325220173971997,Homo sapiens,DMRT1,tf,LoVo,None,Colon,0,DMRT1
+76529|MBTD1,0.637960987393494,Homo sapiens,MBTD1,other,K562,Lymphoblast,None,1,MBTD1
+77185|ZKSCAN2,0.6388457409816929,Homo sapiens,ZKSCAN2,tf,293T,None,None,1,ZKSCAN2
+65157|ZNF260,0.6406786885095523,Homo sapiens,ZNF260,,HEK293,Epithelium,Embryonic Kidney,1,ZNF260
+77073|ZNF619,0.6442615395506296,Homo sapiens,ZNF619,tf,293T,None,None,0,ZNF619
+2400|TDRD3,0.6505461617987582,Homo sapiens,TDRD3,cr,MCF-7,Epithelium,Breast,1,TDRD3
+45630|WRNIP1,0.6514504988708602,Homo sapiens,WRNIP1,predicted chromatin regulator,GM12878,B Lymphocyte,Blood,1,WRNIP1
+55210|MAPK1,0.654857892303689,Homo sapiens,MAPK1,predicted chromatin regulator,HeLa,Epithelium,Cervix,1,MAPK1
+39008|H3Pan,0.6555276787699287,Homo sapiens,H3Pan,other,A549,Epithelium,Lung,0,H3Pan
+49198|F2RL1,0.6631577271999661,Homo sapiens,F2RL1,not sure,HEK293,Epithelium,Embryonic Kidney,0,F2RL1
+42656|FOXF1,0.6631577271999661,Homo sapiens,FOXF1,predicted transcription factor,LoVo,None,Colon,0,FOXF1
+42651|EVX1,0.6631577271999661,Homo sapiens,EVX1,tf,LoVo,None,Colon,0,EVX1
+43548|C10orf12,0.6631577271999661,Homo sapiens,C10orf12,not sure,HEK293T,Epithelium,Embryonic Kidney,0,C10orf12
+42669|HOXA11,0.6631577271999661,Homo sapiens,HOXA11,tf,LoVo,None,Colon,0,HOXA11
+42675|HOXD4,0.6631577271999661,Homo sapiens,HOXD4,tf,LoVo,None,Colon,0,HOXD4
+42677|ID4,0.6631577271999661,Homo sapiens,ID4,predicted transcription factor,LoVo,None,Colon,0,ID4
+42672|HOXB5,0.6631577271999661,Homo sapiens,HOXB5,tf,LoVo,None,Colon,0,HOXB5
+38799|GMEB1,0.6674930414325335,Homo sapiens,GMEB1,tf,LoVo,None,Colon,1,GMEB1
+73949|ZNF418,0.6676624303908185,Homo sapiens,ZNF418,,293T,None,None,1,ZNF418
+77063|ZNF681,0.6692629877517341,Homo sapiens,ZNF681,tf,293T,None,None,1,ZNF681
+64092|KLF8,0.6757334665876438,Homo sapiens,KLF8,,HEK293,Epithelium,Embryonic Kidney,1,KLF8
+77033|ZNF793,0.6926127427996618,Homo sapiens,ZNF793,other,293T,None,None,1,ZNF793
+38643|ERF,0.6944338198709228,Homo sapiens,ERF,tf,LoVo,None,Colon,0,ERF
+42670|HOXB1,0.6968937391775514,Homo sapiens,HOXB1,tf,LoVo,None,Colon,0,HOXB1
+42736|NCOA3,0.6968937391775514,Homo sapiens,NCOA3,cr,LoVo,None,Colon,0,NCOA3
+55365|LOXL1,0.6968937391775514,Homo sapiens,LOXL1,other,None,None,Schlemm's canal,0,LOXL1
+42674|HOXD13,0.6968937391775514,Homo sapiens,HOXD13,tf,LoVo,None,Colon,0,HOXD13
+38828|BTF3,0.6968937391775514,Homo sapiens,BTF3,tf,LoVo,None,Colon,0,BTF3
+42663|HESX1,0.6968937391775514,Homo sapiens,HESX1,tf,LoVo,None,Colon,1,HESX1
+42808|ADNP2,0.6968937391775514,Homo sapiens,ADNP2,tf,LoVo,None,Colon,1,ADNP2
+76550|POLB,0.6968937391775514,Homo sapiens,POLB,other,MCF-7,MCF 7 Cells,None,1,POLB
+38837|MSX2,0.6968937391775514,Homo sapiens,MSX2,tf,LoVo,None,Colon,0,MSX2
+42856|NFE2L3,0.6968937391775514,Homo sapiens,NFE2L3,tf,LoVo,None,Colon,0,NFE2L3
+1348|SMC4,0.6968937391775514,Homo sapiens,SMC4,predicted chromatin regulator,HeLa,Epithelium,Cervix,0,SMC4
+42678|IKZF5,0.6968937391775514,Homo sapiens,IKZF5,tf,LoVo,None,Colon,0,IKZF5
+42676|HOXD9,0.6968937391775514,Homo sapiens,HOXD9,tf,LoVo,None,Colon,0,HOXD9
+52587|WIZ,0.6968937391775514,Homo sapiens,WIZ,other,HEK293T,Epithelium,Embryonic Kidney,1,WIZ
+42683|ISL2,0.6968937391775514,Homo sapiens,ISL2,tf,LoVo,None,Colon,0,ISL2
+41412|ERCC2,0.6987946985230992,Homo sapiens,ERCC2,tf,HT1080,None,Connective Tissue,1,ERCC2
+5194|HMGN1,0.7041192042190253,Homo sapiens,HMGN1,both predicted transcription factor and chromatin regulator,None,T Lymphocyte,Blood,1,HMGN1
+38817|HOXA1,0.7044256725728504,Homo sapiens,HOXA1,tf,LoVo,None,Colon,1,HOXA1
+73930|ZNF708,0.7052752740711284,Homo sapiens,ZNF708,,293T,None,None,1,ZNF708
+77108|ZNF485,0.7073146434625814,Homo sapiens,ZNF485,other,293T,None,None,1,ZNF485
+42852|HOXC13,0.7141204448198245,Homo sapiens,HOXC13,tf,LoVo,None,Colon,0,HOXC13
+38686|SOX3,0.7149671611556954,Homo sapiens,SOX3,predicted transcription factor,LoVo,None,Colon,0,SOX3
+1225|GLYR1,0.7166641737443391,Homo sapiens,GLYR1,cr,HeLa,Epithelium,Cervix,1,GLYR1
+77022|ZNF879,0.7176473405728114,Homo sapiens,ZNF879,tf,293T,None,None,1,ZNF879
+77018|ZNF93,0.723180726881347,Homo sapiens,ZNF93,tf,293T,None,None,1,ZNF93
+2638|EBNA1BP2,0.7237362842351894,Homo sapiens,EBNA1BP2,not sure,Raji,B Lymphocyte,Blood,1,EBNA1BP2
+64786|ZNF687,0.7240485789917004,Homo sapiens,ZNF687,,MCF-7,Epithelium,Breast,1,ZNF687
+42671|HOXB2,0.7241237886045705,Homo sapiens,HOXB2,tf,LoVo,None,Colon,0,HOXB2
+42652|FERD3L,0.7241237886045705,Homo sapiens,FERD3L,tf,LoVo,None,Colon,0,FERD3L
+42871|TFCP2,0.7241237886045705,Homo sapiens,TFCP2,tf,LoVo,None,Colon,0,TFCP2
+56895|MAP1LC3A,0.7241237886045705,Homo sapiens,MAP1LC3A,other,IMR90,Fibroblast,Lung,0,MAP1LC3A
+69821|MDM2,0.7241237886045705,Homo sapiens,MDM2,cr,H1299,Epithelium,Lung,1,MDM2
+65156|ZSCAN22,0.7310466883181079,Homo sapiens,ZSCAN22,,HEK293,Epithelium,Embryonic Kidney,1,ZSCAN22
+49481|RPE,0.7311398996501897,Homo sapiens,RPE,other,None,Retinal pigment cell,None,1,RPE
+36356|POLR2B,0.7324554932813743,Homo sapiens,POLR2B,tf,IMR90,Fibroblast,Lung,1,POLR2B
+63030|t-IgG-control,0.7351566960785342,Homo sapiens,t-IgG-control,,None,None,Liver,0,t-IgG-control
+77265|ZNF75A,0.7353234054629026,Homo sapiens,ZNF75A,tf,K562,Erythroblast,Bone Marrow,0,ZNF75A
+38812|ASCL2,0.7367544889798228,Homo sapiens,ASCL2,tf,LoVo,None,Colon,1,ASCL2
+77171|ZNF157,0.7370307684139707,Homo sapiens,ZNF157,tf,293T,None,None,1,ZNF157
+77093|ZNF552,0.7396126845144941,Homo sapiens,ZNF552,tf,293T,None,None,1,ZNF552
+65071|KLF12,0.7411478722647099,Homo sapiens,KLF12,,HEK293,Epithelium,Embryonic Kidney,1,KLF12
+77064|ZNF675,0.7464609217380298,Homo sapiens,ZNF675,tf,293T,None,None,1,ZNF675
+38728|CASZ1,0.7470894284768461,Homo sapiens,CASZ1,tf,LoVo,None,Colon,0,CASZ1
+51613|THAP11,0.7524011302828097,Homo sapiens,THAP11,tf,HUES64,Embryonic Stem Cell,Embryo,1,THAP11
+77188|ZFP90,0.7536992588612565,Homo sapiens,ZFP90,tf,293T,None,None,1,ZFP90
+64688|H2AFZ,0.7543858945508854,Homo sapiens,H2AFZ,,DOHH-2,None,None,1,H2AFZ
+36364|SNAPC5,0.7554306870321227,Homo sapiens,SNAPC5,not sure,IMR90,Fibroblast,Lung,1,SNAPC5
+42759|ELF2,0.7571017245435239,Homo sapiens,ELF2,tf,LoVo,None,Colon,0,ELF2
+77190|ZFP1,0.7600429428813582,Homo sapiens,ZFP1,tf,293T,None,None,1,ZFP1
+73924|ZNF85,0.7621501276849479,Homo sapiens,ZNF85,,293T,None,None,1,ZNF85
+42711|DR1,0.7645965715314533,Homo sapiens,DR1,tf,LoVo,None,Colon,1,DR1
+58136|ARID3B,0.7669637439341983,Homo sapiens,ARID3B,predicted transcription factor,OECM1,None,Head and neck,1,ARID3B
+2976|SETDB1,0.7719768700662483,Homo sapiens,SETDB1,cr,WM451-lu,Melanocyte,Skin,1,SETDB1
+41411|ERCC3,0.7790868805622255,Homo sapiens,ERCC3,predicted chromatin regulator,HT1080,None,Connective Tissue,1,ERCC3
+77092|ZNF555,0.7806581649193401,Homo sapiens,ZNF555,tf,293T,None,None,1,ZNF555
+77020|ZNF891,0.7828152599414859,Homo sapiens,ZNF891,other,293T,None,None,0,ZNF891
+42862|PRDM4,0.7844572726309507,Homo sapiens,PRDM4,tf,LoVo,None,Colon,0,PRDM4
+42666|HIVEP3,0.7844572726309507,Homo sapiens,HIVEP3,tf,LoVo,None,Colon,0,HIVEP3
+46251|MBD4,0.7848048135723729,Homo sapiens,MBD4,cr,HepG2,Epithelium,Liver,1,MBD4
+49953|KDM3A,0.7865461646480698,Homo sapiens,KDM3A,cr,Jurkat,T Lymphocyte,Blood,1,KDM3A
+77112|ZNF479,0.7907598043361865,Homo sapiens,ZNF479,tf,293T,None,None,1,ZNF479
+5677|NKX3-1,0.7923059105782808,Homo sapiens,NKX3-1,tf,LNCaP,Epithelium,Prostate,1,NKX3-1
+38645|NPAT,0.7965544216207636,Homo sapiens,NPAT,tf,LoVo,None,Colon,1,NPAT
+38840|ALX4,0.8000417841036236,Homo sapiens,ALX4,tf,LoVo,None,Colon,0,ALX4
+77175|ZNF133,0.8001896500367494,Homo sapiens,ZNF133,tf,293T,None,None,1,ZNF133
+77052|ZNF736,0.8011388584878032,Homo sapiens,ZNF736,other,293T,None,None,0,ZNF736
+53165|ALKBH3,0.805969551104514,Homo sapiens,ALKBH3,other,PC-3,Epithelium,Prostate,1,ALKBH3
+69557|ASH1L,0.8200471548151261,Homo sapiens,ASH1L,cr,MV4-11,Leukemia Cell,None,1,ASH1L
+42758|E2F8,0.820892922066317,Homo sapiens,E2F8,tf,LoVo,None,Colon,0,E2F8
+63903|ZXDB,0.8232062026104771,Homo sapiens,ZXDB,,HEK293,Epithelium,Embryonic Kidney,1,ZXDB
+39915|ELL,0.8263813763370798,Homo sapiens,ELL,predicted chromatin regulator,HCT-116,None,Colon,0,ELL
+72433|SMARCA2,0.8267323116897819,Homo sapiens,SMARCA2,cr,LNCaP,Epithelium,Prostate,0,SMARCA2
+38708|HOXA2,0.8285284256676144,Homo sapiens,HOXA2,tf,LoVo,None,Colon,0,HOXA2
+77031|ZNF799,0.82979534815048,Homo sapiens,ZNF799,tf,293T,None,None,1,ZNF799
+45890|HCFC1,0.8325813393918289,Homo sapiens,HCFC1,tf,K562,Erythroblast,Bone Marrow,1,HCFC1
+77101|ZNF527,0.8385361812532965,Homo sapiens,ZNF527,tf,293T,None,None,0,ZNF527
+2|GAPDH,0.8391692978426394,Homo sapiens,GAPDH,not sure,HeLa,Epithelium,Cervix,0,GAPDH
+77084|ZNF570,0.8406123136713928,Homo sapiens,ZNF570,tf,293T,None,None,1,ZNF570
+38666|ZBTB7B,0.8436911852238362,Homo sapiens,ZBTB7B,tf,LoVo,None,Colon,1,ZBTB7B
+38800|RORA,0.8442664551005158,Homo sapiens,RORA,tf,LoVo,None,Colon,0,RORA
+65081|ZIM3,0.8457869760767098,Homo sapiens,ZIM3,,HEK293,Epithelium,Embryonic Kidney,1,ZIM3
+63123|MBD1_isoform2,0.845791618042496,Homo sapiens,MBD1_isoform2,,HepG2,Epithelium,Liver,1,MBD1_isoform2
+46188|SIX5,0.8461829088687064,Homo sapiens,SIX5,predicted transcription factor,H1,Embryonic Stem Cell,Embryo,1,SIX5
+43555|CBX4,0.8510604929825126,Homo sapiens,CBX4,cr,HEK293T,Epithelium,Embryonic Kidney,1,CBX4
+43305|CDK6,0.8512020468438601,Homo sapiens,CDK6,predicted transcription factor,None,None,None,1,CDK6
+36764|ZNF76,0.8513401287861235,Homo sapiens,ZNF76,predicted transcription factor,FLP76,Epithelium,Embryonic Kidney,1,ZNF76
+38849|MEIS2,0.8585188365306704,Homo sapiens,MEIS2,tf,LoVo,None,Colon,0,MEIS2
+77123|ZNF433,0.8601179345239315,Homo sapiens,ZNF433,tf,293T,None,None,1,ZNF433
+77068|ZNF649,0.8605759996546716,Homo sapiens,ZNF649,tf,293T,None,None,1,ZNF649
+73926|ZNF816,0.8618835591968004,Homo sapiens,ZNF816,,293T,None,None,1,ZNF816
+49184|EGFA-T1,0.8674395777527226,Homo sapiens,EGFA-T1,other,HeLa,Epithelium,Cervix,0,EGFA-T1
+42722|HOXA6,0.8718355715560402,Homo sapiens,HOXA6,tf,LoVo,None,Colon,1,HOXA6
+77069|ZNF627,0.8736939117215787,Homo sapiens,ZNF627,tf,293T,None,None,1,ZNF627
+76854|CDCA2,0.8738492440425009,Homo sapiens,CDCA2,other,HeLa,Epithelium,Cervix,1,CDCA2
+42660|FOXQ1,0.8832989695417741,Homo sapiens,FOXQ1,tf,LoVo,None,Colon,0,FOXQ1
+74673|RUVBL1,0.8840548935945993,Homo sapiens,RUVBL1,cr,HepG2,Epithelium,Liver,1,RUVBL1
+69364|MYCN,0.8858762022460756,Homo sapiens,MYCN,tf,SK-N-BE(2)-C,Neuroblastoma cell,None,1,MYCN
+49193|CSNK2A1,0.8858978264800437,Homo sapiens,CSNK2A1,other,LNCaP,Epithelium,Prostate,1,CSNK2A1
+38644|HSF4,0.8903683262602297,Homo sapiens,HSF4,tf,LoVo,None,Colon,0,HSF4
+65057|TGIF2,0.8957979205325595,Homo sapiens,TGIF2,tf,HepG2,Epithelium,Liver,1,TGIF2
+42889|ZNF581,0.9030483206054516,Homo sapiens,ZNF581,predicted transcription factor,LoVo,None,Colon,0,ZNF581
+57945|SOX15,0.9039709638592344,Homo sapiens,SOX15,tf,CP-A,Epithelium,Esophagus,0,SOX15
+38780|LMX1B,0.9140590294739848,Homo sapiens,LMX1B,tf,LoVo,None,Colon,0,LMX1B
+42831|HAND1,0.9140590354304898,Homo sapiens,HAND1,not sure,LoVo,None,Colon,0,HAND1
+64106|KDM4B,0.9149005185248796,Homo sapiens,KDM4B,cr,K562,Erythroblast,Bone Marrow,1,KDM4B
+8563|GPS2,0.9169297930713484,Homo sapiens,GPS2,not sure,HEK293T,Epithelium,Embryonic Kidney,1,GPS2
+38709|GLIS3,0.9172970122323548,Homo sapiens,GLIS3,tf,LoVo,None,Colon,0,GLIS3
+49448|EGLN2,0.9179352792547452,Homo sapiens,EGLN2,other,T47D,Epithelium,Mammary Gland,1,EGLN2
+42774|NFYC,0.9185472042322708,Homo sapiens,NFYC,tf,LoVo,None,Colon,1,NFYC
+8555|PCGF6,0.9186103447507006,Homo sapiens,PCGF6,cr,HEK293T,Epithelium,Embryonic Kidney,0,PCGF6
+38719|DLX1,0.9255224055646462,Homo sapiens,DLX1,tf,LoVo,None,Colon,1,DLX1
+51332|ASH2L,0.9270926972322974,Homo sapiens,ASH2L,cr,VCaP,Epithelium,Prostate,1,ASH2L
+77135|ZNF337,0.9277670262574768,Homo sapiens,ZNF337,tf,293T,None,None,1,ZNF337
+65196|ZNF586,0.9306912104181304,Homo sapiens,ZNF586,,HEK293,Epithelium,Embryonic Kidney,1,ZNF586
+77037|ZNF786,0.9350096608794152,Homo sapiens,ZNF786,tf,293T,None,None,1,ZNF786
+48692|H3F3B,0.93579643977884,Homo sapiens,H3F3B,other,None,Spermatid,None,1,H3F3B
+38754|GLI3,0.9431032240898966,Homo sapiens,GLI3,tf,LoVo,None,Colon,0,GLI3
+53077|RBP2,0.9431142170994524,Homo sapiens,RBP2,other,U937,None,Pleura,1,RBP2
+8800|SAP30,0.9442144287350812,Homo sapiens,SAP30,not sure,K562,Erythroblast,Bone Marrow,1,SAP30
+42720|HOXA4,0.9466329124180388,Homo sapiens,HOXA4,tf,LoVo,None,Colon,1,HOXA4
+65063|ZNF574,0.9478166274103822,Homo sapiens,ZNF574,,HEK293,Epithelium,Embryonic Kidney,1,ZNF574
+51838|MRE11A,0.9486806851412714,Homo sapiens,MRE11A,not sure,LNCaP,Epithelium,Prostate,1,MRE11A
+8482|KAT7,0.9492167166268574,Homo sapiens,KAT7,cr,RKO,Epithelium,Colon,1,KAT7
+4930|TAFII,0.9515236030275734,Homo sapiens,TAFII,not sure,H1,Embryonic Stem Cell,Embryo,0,TAFII
+62905|DIDO1,0.9523038328891424,Homo sapiens,DIDO1,,K562,Erythroblast,Bone Marrow,1,DIDO1
+77271|L3MBTL4,0.9555301458886084,Homo sapiens,L3MBTL4,tf,HepG2,Epithelium,Liver,1,L3MBTL4
+36226|DCP1A,0.9601497716874291,Homo sapiens,DCP1A,tf,HEK293,Epithelium,Embryonic Kidney,1,DCP1A
+77147|ZNF283,0.9642622321141288,Homo sapiens,ZNF283,other,293T,None,None,1,ZNF283
+62889|ZNF518A,0.9643567128300898,Homo sapiens,ZNF518A,,HEK293,Epithelium,Embryonic Kidney,1,ZNF518A
+45803|GRP20,0.966668115296486,Homo sapiens,GRP20,other,HepG2,Epithelium,Liver,1,GRP20
+42865|RFX7,0.9697472552148518,Homo sapiens,RFX7,tf,LoVo,None,Colon,0,RFX7
+65102|ZSCAN31,0.9719272728545404,Homo sapiens,ZSCAN31,,HEK293,Epithelium,Embryonic Kidney,1,ZSCAN31
+38856|ATOH1,0.974791896682702,Homo sapiens,ATOH1,tf,LoVo,None,Colon,1,ATOH1
+76567|ZNF618,0.9761952351855606,Homo sapiens,ZNF618,tf,293T,None,None,1,ZNF618
+76468|PHF2,0.9765329468840817,Homo sapiens,PHF2,tf,None,N8-CTx,None,1,PHF2
+77332|SP140,0.9766300288191196,Homo sapiens,SP140,tf,None,Macrophage,None,1,SP140
+34479|NFKBIA,0.9770923910451546,Homo sapiens,NFKBIA,other,None,Keratinocyte,Foreskin,0,NFKBIA
+50456|AUTS2,0.9813762243095848,Homo sapiens,AUTS2,not sure,293T-Rex,None,None,1,AUTS2
+77158|ZNF222,0.9832507757986121,Homo sapiens,ZNF222,other,293T,None,None,1,ZNF222
+76568|UHRF2,0.9871065356783764,Homo sapiens,UHRF2,other,293T,None,None,1,UHRF2
+77044|ZNF776,0.994056442723687,Homo sapiens,ZNF776,tf,293T,None,None,1,ZNF776
+70928|RBBP4,0.9952530876008234,Homo sapiens,RBBP4,cr,T98G,Glioblastoma cell,None,1,RBBP4
+72878|MYF5,0.9964675887501784,Homo sapiens,MYF5,tf,Rh18,rhabdomyosarcoma,None,1,MYF5
+42762|GMEB2,0.99739890508588,Homo sapiens,GMEB2,tf,LoVo,None,Colon,1,GMEB2
+8564|TBL1X,0.9982355179683976,Homo sapiens,TBL1X,cr,HEK293T,Epithelium,Embryonic Kidney,1,TBL1X
+76999|PITX3,0.9988187343067964,Homo sapiens,PITX3,tf,SH-SY5Y,Neuron,Midbrain,1,PITX3
+76859|IRAK1,0.9988305621048376,Homo sapiens,IRAK1,other,HEK293,Epithelium,Embryonic Kidney,1,IRAK1
+2685|ZNF711,0.9994195844302506,Homo sapiens,ZNF711,predicted transcription factor,SH-SY5Y,None,Bone Marrow,1,ZNF711
+41572|ING2,0.9998230322492796,Homo sapiens,ING2,predicted chromatin regulator,RKO,Epithelium,Colon,1,ING2
+41573|ING5,0.9998696508401604,Homo sapiens,ING5,predicted chromatin regulator,RKO,Epithelium,Colon,1,ING5
+72855|TRAF7,0.9999049972547729,Homo sapiens,TRAF7,other,None,None,meningioma,1,TRAF7
+53323|INTS3,0.9999615389308067,Homo sapiens,INTS3,predicted transcription factor,HeLa,Epithelium,Cervix,1,INTS3
+50210|DDX21,0.9999883421862772,Homo sapiens,DDX21,predicted chromatin regulator,HEK293,Epithelium,Embryonic Kidney,1,DDX21
+38496|RBL1,0.9999961068333149,Homo sapiens,RBL1,both predicted transcription factor and chromatin regulator,IMR90,Fibroblast,Lung,1,RBL1
+42858|NKX2-3,1.0,Homo sapiens,NKX2-3,tf,LoVo,None,Colon,0,NKX2-3
+42835|HOXD1,1.0,Homo sapiens,HOXD1,tf,LoVo,None,Colon,0,HOXD1
+42861|PLAG1,1.0,Homo sapiens,PLAG1,tf,LoVo,None,Colon,0,PLAG1
+42748|AHCTF1,1.0,Homo sapiens,AHCTF1,tf,LoVo,None,Colon,0,AHCTF1
+38810|NFATC4,1.0,Homo sapiens,NFATC4,tf,LoVo,None,Colon,0,NFATC4
+42682|IRX5,1.0,Homo sapiens,IRX5,tf,LoVo,None,Colon,0,IRX5
+42681|IRF8,1.0,Homo sapiens,IRF8,tf,LoVo,None,Colon,0,IRF8
+42795|CAMTA1,1.0,Homo sapiens,CAMTA1,tf,LoVo,None,Colon,0,CAMTA1
+42857|NFIB,1.0,Homo sapiens,NFIB,predicted transcription factor,LoVo,None,Colon,0,NFIB
+38769|TFEB,1.0,Homo sapiens,TFEB,tf,LoVo,None,Colon,0,TFEB
+42740|NR2E3,1.0,Homo sapiens,NR2E3,tf,LoVo,None,Colon,0,NR2E3
+38676|HMGA1,1.0,Homo sapiens,HMGA1,tf,LoVo,None,Colon,0,HMGA1
+42824|ELF4,1.0,Homo sapiens,ELF4,tf,LoVo,None,Colon,0,ELF4
+42826|FOXC1,1.0,Homo sapiens,FOXC1,tf,LoVo,None,Colon,0,FOXC1
+42739|NR1I2,1.0,Homo sapiens,NR1I2,tf,LoVo,None,Colon,0,NR1I2
+42764|HOXB8,1.0,Homo sapiens,HOXB8,tf,LoVo,None,Colon,0,HOXB8
+38859|CEBPE,1.0,Homo sapiens,CEBPE,tf,LoVo,None,Colon,0,CEBPE
+42647|BHLHE41,1.0,Homo sapiens,BHLHE41,tf,LoVo,None,Colon,0,BHLHE41
+42841|MEOX2,1.0,Homo sapiens,MEOX2,tf,LoVo,None,Colon,0,MEOX2
+42649|CREB3L1,1.0,Homo sapiens,CREB3L1,tf,LoVo,None,Colon,0,CREB3L1
+42766|ID1,1.0,Homo sapiens,ID1,tf,LoVo,None,Colon,0,ID1
+42818|CREBL2,1.0,Homo sapiens,CREBL2,tf,LoVo,None,Colon,0,CREBL2
+38660|TGIF1,1.0,Homo sapiens,TGIF1,tf,LoVo,None,Colon,0,TGIF1
+42837|KCMF1,1.0,Homo sapiens,KCMF1,not sure,LoVo,None,Colon,0,KCMF1
+58996|TAF15,1.0,Homo sapiens,TAF15,not sure,HEK293,Epithelium,Embryonic Kidney,0,TAF15
+42839|LCOR,1.0,Homo sapiens,LCOR,tf,LoVo,None,Colon,0,LCOR
+42665|HIC2,1.0,Homo sapiens,HIC2,tf,LoVo,None,Colon,0,HIC2
+38748|PAX2,1.0,Homo sapiens,PAX2,tf,LoVo,None,Colon,0,PAX2
+42803|UBP1,1.0,Homo sapiens,UBP1,tf,LoVo,None,Colon,0,UBP1
+42776|NR1D1,1.0,Homo sapiens,NR1D1,tf,LoVo,None,Colon,0,NR1D1
+38711|TRPS1,1.0,Homo sapiens,TRPS1,tf,LoVo,None,Colon,0,TRPS1
+76829|PGBD5,1.0,Homo sapiens,PGBD5,other,G-401,None,Kidney,0,PGBD5
+42769|JAZF1,1.0,Homo sapiens,JAZF1,not sure,LoVo,None,Colon,0,JAZF1
+397|IGF1R,1.0,Homo sapiens,IGF1R,not sure,DFB,Melanocyte,Skin,0,IGF1R
+42853|IRX2,1.0,Homo sapiens,IRX2,tf,LoVo,None,Colon,0,IRX2
+42661|HES5,1.0,Homo sapiens,HES5,tf,LoVo,None,Colon,0,HES5
+42662|HES7,1.0,Homo sapiens,HES7,tf,LoVo,None,Colon,0,HES7

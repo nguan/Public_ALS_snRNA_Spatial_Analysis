@@ -1,0 +1,131 @@
++ source /project/dev/qqin/miniconda3/bin/activate base
+++ _CONDA_ROOT=/project/dev/qqin/miniconda3
+++ . /project/dev/qqin/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/project/dev/qqin/miniconda3/bin/conda
++++ CONDA_EXE=/project/dev/qqin/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/project/dev/qqin/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/project/dev/qqin/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n x ']'
++++ '[' -n '' ']'
++++++ dirname /project/dev/qqin/miniconda3/bin/conda
+++++ dirname /project/dev/qqin/miniconda3/bin
++++ PATH=/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate base
+++ '[' 2 -lt 1 ']'
+++ local cmd=activate
+++ shift
+++ case "$cmd" in
+++ __conda_activate activate base
+++ '[' -n '' ']'
+++ local cmd=activate
+++ shift
+++ local ask_conda
+++ OLDPATH=/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ __add_sys_prefix_to_path
+++ '[' -n '' ']'
++++ dirname /project/dev/qqin/miniconda3/bin/conda
+++ SYSP=/project/dev/qqin/miniconda3/bin
++++ dirname /project/dev/qqin/miniconda3/bin
+++ SYSP=/project/dev/qqin/miniconda3
+++ '[' -n '' ']'
+++ PATH=/project/dev/qqin/miniconda3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
++++ PS1=
++++ /project/dev/qqin/miniconda3/bin/conda shell.posix activate base
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/project/dev/qqin/miniconda3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/project/dev/qqin/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/project/dev/qqin/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/project/dev/qqin/miniconda3/bin/python'\'''
+++ PATH=/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/project/dev/qqin/miniconda3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/project/dev/qqin/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/project/dev/qqin/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/project/dev/qqin/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/project/dev/qqin/miniconda3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/project/dev/qqin/miniconda3/bin:/project/dev/qqin/miniconda3/condabin:/project/Cistrome/LISA/lisa_web_orchid/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/project/dev/qqin/miniconda3
++++ CONDA_PREFIX=/project/dev/qqin/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/project/dev/qqin/miniconda3/bin/conda
++++ CONDA_EXE=/project/dev/qqin/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/project/dev/qqin/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/project/dev/qqin/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ /project/dev/qqin/miniconda3/bin/python /project/Cistrome/LISA/lisa_web/plotly_scatter.py /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs1.txt_motif_cauchy_combine_raw.csv /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_gs2.txt_motif_cauchy_combine_raw.csv /project/Cistrome/LISA/lisa_web/upload/Microglia_ALS_vs_Ctrl_BA4_2026_12_11_2117300.158__hg38_motif Combined_LISA_Model_Motif ALS_vs._Ctrl_Up_BA4 Ctrl_vs._ALS_Up_BA4
+                        pval  edition  ...       id            name
+MC00232|MEF2A   3.841849e-10      NaN  ...  MC00232   MC00232|MEF2A
+MS00139|POU3F1  9.613613e-10      NaN  ...  MS00139  MS00139|POU3F1
+M01480|Obox5    2.909051e-09      NaN  ...   M01480    M01480|Obox5
+MS00317|HLF     7.222754e-09      NaN  ...  MS00317     MS00317|HLF
+UP00078|ARID3A  1.085224e-08      NaN  ...  UP00078  UP00078|ARID3A
+
+[5 rows x 31 columns]
+                       pval  edition  ...       id           name
+MC00180|Sfpi1  6.711987e-10      NaN  ...  MC00180  MC00180|Sfpi1
+MC00506|Spi1   6.711987e-10      NaN  ...  MC00506   MC00506|Spi1
+MC00395|Sfpi1  6.711987e-10      NaN  ...  MC00395  MC00395|Sfpi1
+MC00151|SPI1   1.187900e-09      NaN  ...  MC00151   MC00151|SPI1
+MC00513|SFPI1  2.390203e-08      NaN  ...  MC00513  MC00513|SFPI1
+
+[5 rows x 31 columns]
+                        pval  edition  ...       id            name
+MC00232|MEF2A   3.841849e-10      NaN  ...  MC00232   MC00232|MEF2A
+MS00139|POU3F1  9.613613e-10      NaN  ...  MS00139  MS00139|POU3F1
+M01480|Obox5    2.909051e-09      NaN  ...   M01480    M01480|Obox5
+MS00317|HLF     7.222754e-09      NaN  ...  MS00317     MS00317|HLF
+UP00078|ARID3A  1.085224e-08      NaN  ...  UP00078  UP00078|ARID3A
+
+[5 rows x 31 columns]
+                        pval  edition  ...       id            name
+MC00232|MEF2A   3.841849e-10      NaN  ...  MC00232   MC00232|MEF2A
+MS00139|POU3F1  9.613613e-10      NaN  ...  MS00139  MS00139|POU3F1
+M01480|Obox5    2.909051e-09      NaN  ...   M01480    M01480|Obox5
+MS00317|HLF     7.222754e-09      NaN  ...  MS00317     MS00317|HLF
+UP00078|ARID3A  1.085224e-08      NaN  ...  UP00078  UP00078|ARID3A
+
+[5 rows x 31 columns]
+                    pval_x  edition_x  ...    id_y            name_y
+M00041|ATF2::JUN  0.141395        NaN  ...  M00041  M00041|ATF2::JUN
+M00062|IRF1       0.000045        NaN  ...  M00062       M00062|IRF1
+M00072|TFCP2      0.273145        NaN  ...  M00072      M00072|TFCP2
+M00082|RUNX1      0.000099        NaN  ...  M00082      M00082|RUNX1
+M00085|ZBTB6      0.000015        NaN  ...  M00085      M00085|ZBTB6
+
+[5 rows x 62 columns]
+10.35700567191193
+10.090463816679982
