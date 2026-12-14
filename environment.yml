@@ -1,0 +1,16 @@
+name: python3.13
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - scanpy
+  - python=3.13
+  - ipykernel
+  - jupyterlab
+  - harmonypy
+  - python-igraph
+  - pip
+  - pip:
+      - decoupler==2.3.1
+      - pyscenic==0.12.1
