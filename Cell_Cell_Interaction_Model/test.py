@@ -1,15 +1,23 @@
+from importlib import import_module
+
 import numpy as np
 import pandas as pd
 import anndata as ad
 
-from model import compute_interaction_scores
-from model_fit import fit_differential_ccc
+from Model import compute_interaction_scores
+
+try:
+    from Model_fit import fit_differential_ccc
+except ModuleNotFoundError as exc:
+    if exc.name != "Model_fit":
+        raise
+    fit_differential_ccc = import_module("Model_fit-2").fit_differential_ccc
 
 
 def generate_synthetic_snrna(n_donors_per_cond: int = 6, seed: int = 42):
     """
     Creates a synthetic snRNA-seq AnnData object with:
-      - 6 Ctrl donors and 6 Disease donors
+      - 6 Ctrl and 6 Disease donors by default, with Sex balanced across groups
       - 2 brain regions per donor (BA4 and BA9) -> 24 samples total
       - Microglia and Neurons per sample
       - 1 true upregulated Disease L-R pair ('CX3CL1_CX3CR1')
@@ -34,6 +42,7 @@ def generate_synthetic_snrna(n_donors_per_cond: int = 6, seed: int = 42):
     for cond in ["Ctrl", "Disease"]:
         for d in range(n_donors_per_cond):
             donor_id = f"{cond}_Donor_{d+1}"
+            sex = ("F", "M")[d % 2]
             donor_shift = rng.normal(0, 0.15)  # Donor-level random intercept
 
             for region in ["BA4", "BA9"]:
@@ -41,7 +50,8 @@ def generate_synthetic_snrna(n_donors_per_cond: int = 6, seed: int = 42):
                 sample_meta_records.append(
                     {
                         "sample_id": sample_id,
-                        "Donor_ID": donor_id,
+                        "Donor": donor_id,
+                        "Sex": sex,
                         "Condition": cond,
                         "Region": region,
                     }
@@ -81,6 +91,7 @@ def generate_synthetic_snrna(n_donors_per_cond: int = 6, seed: int = 42):
 
     X_full = np.vstack(expr_rows)
     obs_df = pd.DataFrame(obs_records)
+    obs_df.index = obs_df.index.astype(str)
     var_df = pd.DataFrame(index=all_genes)
     adata = ad.AnnData(X=X_full, obs=obs_df, var=var_df)
     sample_meta = pd.DataFrame(sample_meta_records)
@@ -106,7 +117,12 @@ if __name__ == "__main__":
         sample_meta=sample_meta,
         ref_condition="Ctrl",
         target_condition="Disease",
+        donor_col="Donor",
+        region_col="Region",
+        extra_covariates=["Sex"],
     )
+    if res_default.empty:
+        raise RuntimeError("No interaction models were fitted in the per-neuron mode.")
     print(res_default.head(5).to_string(index=False))
 
     # --- Mode 2: Microglia-to-Neuron Ratio Weighted (mic_neu_ratio=True) ---
@@ -123,5 +139,10 @@ if __name__ == "__main__":
         sample_meta=sample_meta,
         ref_condition="Ctrl",
         target_condition="Disease",
+        donor_col="Donor",
+        region_col="Region",
+        extra_covariates=["Sex"],
     )
+    if res_ratio.empty:
+        raise RuntimeError("No interaction models were fitted in the ratio-weighted mode.")
     print(res_ratio.head(5).to_string(index=False))
